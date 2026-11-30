@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "strand": "latein/wortschatz",
+  "pages": [
+    {
+      "path": "lesen-lernen-ordnen/aussprache/",
+      "title": "Aussprache und Betonung",
+      "competencies": [
+        "aussprache-und-betonung"
+      ]
+    },
+    {
+      "path": "lesen-lernen-ordnen/vokabeln-lernen/",
+      "title": "Vokabeln lernen",
+      "competencies": [
+        "vokabeln-lernen"
+      ]
+    },
+    {
+      "path": "lesen-lernen-ordnen/wortarten/",
+      "title": "Wortarten",
+      "competencies": [
+        "wortarten"
+      ]
+    },
+    {
+      "path": "lesen-lernen-ordnen/wortfamilien-und-sachfelder/",
+      "title": "Wortfamilien und Sachfelder",
+      "competencies": [
+        "wortfelder-und-sachfelder"
+      ]
+    },
+    {
+      "path": "lesen-lernen-ordnen/lautgesetze/",
+      "title": "Lautgesetze",
+      "competencies": [
+        "lautgesetze"
+      ]
+    },
+    {
+      "path": "vorsilben-und-bedeutung/praefixe/",
+      "title": "Wortbildung mit Präfixen",
+      "competencies": [
+        "wortbildung-praefixe"
+      ]
+    },
+    {
+      "path": "vorsilben-und-bedeutung/bedeutung-im-kontext/",
+      "title": "Wortbedeutung im Kontext",
+      "competencies": [
+        "bedeutung-im-kontext"
+      ]
+    }
+  ]
+}
