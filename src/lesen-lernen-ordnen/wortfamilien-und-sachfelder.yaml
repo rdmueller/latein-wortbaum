@@ -54,7 +54,7 @@ blocks:
         alt: |
           Zwei Bäume. Der große Baum ist die Familie capere mit den Blättern capere, captīvus und captīvitās. Der kleine
           Baum ist die Familie dūcere mit den Blättern dūcere, dux und ductor. Unten an jedem Baum steht seine Wurzel:
-          cap-, cep-, capt- und dūc-, duct-.
+          cap-, cēp-, capt- und dūc-, duc-, duct-.
         caption: Jede Wortfamilie wächst aus einer eigenen Wurzel. Wortfelder und Sachfelder dagegen verbinden Blätter verschiedener Bäume.
         source: eigene Zeichnung
         licence: CC-BY-4.0
@@ -63,8 +63,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Zwei Wörter, die ähnlich klingen, sind nicht automatisch verwandt. Prüfe, ob auch die Bedeutungen
-              zusammenpassen und ob die Längen gleich sind.
+              Zwei Wörter, die ähnlich klingen, sind nicht automatisch verwandt. Gleicher Klang reicht nicht: Prüfe,
+              ob auch die Bedeutungen zusammenpassen.
   - type: section
     id: uebung
     title: Übung
@@ -97,7 +97,7 @@ blocks:
           - text: "cernere (wahrnehmen)"
             correct: false
             info: "cernere hat den Kern cern-. Es gehört zum Wortfeld sehen, nicht zur Familie von capere."
-        explanation: "Zur Familie gehört, wer den Kern cap-, cep- oder capt- hat und in der Bedeutung zu fassen und fangen passt."
+        explanation: "Zur Familie gehört, wer den Kern cap-, cēp- oder capt- hat und in der Bedeutung zu fassen und fangen passt."
       - type: language-task
         id: ordnen-ergaenzen
         languages: { source: de, target: la }

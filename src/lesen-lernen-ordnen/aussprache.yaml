@@ -10,8 +10,8 @@ blocks:
       - type: text
         text: |
           Auf dieser Seite pflanzt du deinen Wortbaum. Seine Wurzel ist der Klang: Wer ein Wort richtig liest und
-          betont, kann es sich besser merken. Am Ende kannst du jedes lateinische Wort richtig aussprechen und
-          betonen, wenn die langen Vokale markiert sind.
+          betont, kann es sich besser merken. Am Ende kannst du fast jedes lateinische Wort richtig aussprechen
+          und betonen, wenn die langen Vokale markiert sind.
       - type: single-choice
         id: aussprache-cicero
         text: "Ein berühmter Römer heißt Cicerō. Wie haben die Römer selbst seinen Namen ausgesprochen?"
@@ -54,7 +54,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Viele Schulen nutzen die Schulaussprache: c vor e, i, ae und oe wie „z“, ae wie „ä“. Beides ist richtig.
+              Viele Schulen nutzen die Schulaussprache: c vor e, i, ae und oe wie „z“, ae wie „ä“, oe wie „ö“, ti vor
+              einem Vokal wie „zi“. Beides ist richtig.
               Betonung und Längen sind in beiden gleich, und darauf kommt es auf dieser Seite an.
   - type: section
     id: regel
@@ -82,11 +83,11 @@ blocks:
         image: images/baum-aussprache.svg
         alt: |
           Ein junger Baum mit einem Blatt. Auf dem Blatt steht capere, daneben KA-pe-re. Unten die Wurzel mit der
-          Beschriftung cap-, cep-, capt-. Neben der Wurzel zeigen Schallwellen, dass sie klingt.
+          Beschriftung cap-, cēp-, capt-. Neben der Wurzel zeigen Schallwellen, dass sie klingt.
         caption: |
           Das erste Blatt: *capere* („fassen“). Die vorletzte Silbe *pe* hat keinen Strich und ist kurz, also betonst
-          du die drittletzte: KA-pe-re. In der Wurzel steckt der Kern *cap-*, der in verwandten Wörtern als *cep-* oder
-          *capt-* wiederkehrt. Ihn triffst du später wieder.
+          du die drittletzte: KA-pe-re. In der Wurzel steckt der Kern *cap-*, der in verwandten Formen als *cēp-* (*cēpī*)
+          oder *capt-* (*captum*) wiederkehrt. Ihn triffst du später wieder.
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: note
@@ -106,14 +107,14 @@ blocks:
         options:
           - text: fe
             correct: false
-            info: "Die drittletzte Silbe ist nur betont, wenn die vorletzte kurz ist. Nach dem e folgen hier zwei Konsonanten."
+            info: "Die drittletzte Silbe ist nur betont, wenn die vorletzte kurz ist. Nach dem e folgen hier mehrere Konsonanten."
           - text: nes
             correct: true
-            info: "Nach dem e folgen s und t. Zwei Konsonanten machen die vorletzte Silbe lang, also ist sie betont."
+            info: "Nach dem e folgen s, t und r. Das s schließt die vorletzte Silbe, damit ist sie lang und betont."
           - text: tra
             correct: false
             info: "Die letzte Silbe ist bei lateinischen Wörtern fast nie betont. Schau auf die vorletzte."
-        explanation: "fe-NES-tra: Zwei Konsonanten machen die vorletzte Silbe lang."
+        explanation: "fe-NES-tra: Das s schließt die vorletzte Silbe und macht sie lang."
       - type: matching
         id: betonung-zuordnen
         text: Welcher Fall der Paenultima-Regel gilt? Ordne jedem Wort den Grund für seine Betonung zu.
@@ -177,7 +178,7 @@ blocks:
         explanation: "ma-GIS-ter, FĒ-mi-na, Rō-MĀ-nus, LE-ge-re, au-DĪ-re."
       - type: true-false
         id: aussprache-servus
-        text: "In servus (Diener) sprichst du das v wie ein deutsches f."
+        text: "In servus (Sklave) sprichst du das v wie ein deutsches f."
         answer: false
         explanation: "Lateinisches v klingt immer wie ein deutsches w: „ser-wus“."
   - type: section

@@ -24,7 +24,7 @@ blocks:
             info: "Ein Beispielsatz kann helfen, gehört aber nicht zu den Angaben, die du lernen musst."
           - text: Die Betonung des Wortes
             correct: false
-            info: "dux hat nur eine Silbe. Die Betonung ergibt sich bei jedem Wort aus der Paenultima-Regel."
+            info: "dux hat nur eine Silbe. Die Betonung ergibt sich fast immer aus der Paenultima-Regel."
         explanation: "Zu dux gehören der Genitiv ducis und das Geschlecht m. (männlich). Beides kannst du nicht raten."
   - type: section
     id: lernangaben
@@ -63,14 +63,14 @@ blocks:
           - target: magnus
             forms: [magna, magnum]
             source: groß
-            note: "Adjektiv: drei Endungen"
+            note: "Adjektiv: Endungen für die drei Geschlechter"
           - target: bene
             source: gut (wie etwas geschieht)
             note: Ändert sich nie, also nur das Wort
       - type: text
         text: |
           Ein **Substantiv** lernst du mit dem Genitiv und dem Geschlecht: m. (männlich), f. (weiblich), n. (sächlich).
-          Ein **Verb** lernst du mit seinen Stammformen. Ein **Adjektiv** lernst du mit drei Endungen, je eine für jedes
+          Ein **Verb** lernst du mit seinen Stammformen. Ein **Adjektiv** lernst du meist mit drei Endungen, je eine für jedes
           Geschlecht. Wozu du diese Formen brauchst, lernst du später in der Formenlehre. Lerne sie von Anfang an mit,
           dann musst du nie nachlernen.
       - type: definition
@@ -79,8 +79,8 @@ blocks:
       - type: figure
         image: images/baum-vokabeln-lernen.svg
         alt: |
-          Der Wortbaum mit den Blättern capere und dux, beide hervorgehoben. Blass daneben die Blätter captivus und
-          ducere. Rechts steht ein zweiter, kleiner Baum mit der Wurzel dūc-, duct-.
+          Der Wortbaum mit den Blättern capere und dux, beide hervorgehoben. Blass daneben die Blätter captīvus und
+          dūcere. Rechts steht ein zweiter, kleiner Baum mit der Wurzel dūc-, duc-, duct-.
         caption: Die ersten Blätter wachsen. Jedes Blatt ist eine Vokabel mit allen Lernangaben.
         source: eigene Zeichnung
         licence: CC-BY-4.0
@@ -91,7 +91,7 @@ blocks:
       - type: text
         text: |
           Dein Kopf vergisst, was du nur einmal lernst. Er behält, was du oft und verteilt wiederholst. Dabei hilft ein
-          Karteikasten mit fünf Fächern: Vorn steht die lateinische Vokabel, hinten die Bedeutung.
+          Karteikasten mit fünf Fächern.
       - type: example
         title: Der Karteikasten mit fünf Fächern
         blocks:
@@ -101,7 +101,8 @@ blocks:
               - Wusstest du eine Karte, wandert sie ein Fach weiter nach hinten.
               - Wusstest du sie nicht, muss sie zurück in Fach 1, egal wo sie war.
               - Je weiter hinten das Fach, desto seltener wiederholst du es.
-              - Lies jede Vokabel laut und richtig betont, mit allen Lernangaben.
+              - Vorn stehen das lateinische Wort und seine Lernangaben, hinten die Bedeutung. Lies die Vorderseite laut
+                und richtig betont.
   - type: section
     id: uebung
     title: Übung
@@ -149,13 +150,13 @@ blocks:
           - text: "vidēre, videō – sehen"
             correct: false
             info: "Bei diesem Verb fehlen zwei Stammformen."
-        explanation: "Vollständig ist eine Karte, wenn alle Lernangaben ihrer Wortart dastehen: Genitiv und Geschlecht, Stammformen oder drei Endungen."
+        explanation: "Vollständig ist eine Karte, wenn alle Lernangaben ihrer Wortart dastehen: Genitiv und Geschlecht, Stammformen oder die Endungen."
       - type: ordering
         id: karteikasten-schritte
         text: Wie arbeitest du mit einer Karte aus dem Karteikasten? Bring die Schritte in die richtige Reihenfolge.
         items:
           - Die lateinische Seite laut und richtig betont lesen.
-          - Bedeutung und Lernangaben aus dem Kopf sagen.
+          - Die Bedeutung aus dem Kopf sagen.
           - Die Karte umdrehen und vergleichen.
           - Die Karte ins nächste Fach stellen oder zurück in Fach 1.
         explanation: Erst aus dem Kopf antworten, dann prüfen. Nur so merkst du, was du wirklich weißt.

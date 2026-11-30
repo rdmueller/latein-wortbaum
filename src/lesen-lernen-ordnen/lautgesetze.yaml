@@ -24,7 +24,7 @@ blocks:
             info: "afferre heißt herbeibringen. Die Bedeutung heran kommt von ad, nur der Klang hat sich verändert."
           - text: Ein Schreibfehler, der sich durchgesetzt hat.
             correct: false
-            info: "Die Römer haben so gesprochen. Die Schreibung zeigt, wie das Wort klang."
+            info: "Die Römer haben so gesprochen. Die Schreibung zeigt meistens, wie das Wort klang."
         explanation: "Das d hat sich an das folgende f angepasst. So etwas heißt Assimilation."
   - type: section
     id: gesetze
@@ -38,18 +38,19 @@ blocks:
         explanation: Ein kurzer Vokal im Wortinneren wird nach einer Vorsilbe oft zu i.
       - type: definition
         term: Rhotazismus
-        explanation: Ein s zwischen zwei Vokalen wird zu r.
+        explanation: In alter Zeit wurde ein s zwischen zwei Vokalen zu r. Deshalb wechseln manche Wörter zwischen s und r.
       - type: table
         caption: So verändert sich der Klang
         header: [Lautgesetz, Was passiert, Beispiel]
         rows:
           - [Assimilation, d wird vor f zu f, "*ad* + *ferre* → *afferre*"]
-          - [Vokalschwächung, kurzes a wird zu i, "*facere* → *ef-ficere* (bewirken)"]
-          - [Rhotazismus, s zwischen Vokalen wird r, "*genus*, *generis* (Art); *flōs*, *flōris* (Blume)"]
+          - [Vokalschwächung, kurzes a wird zu i, "*ex* + *facere* → *efficere* (bewirken)"]
+          - [Rhotazismus, altes s zwischen Vokalen wurde r, "*genus*, *generis* (Art); *flōs*, *flōris* (Blume)"]
       - type: text
         text: |
-          Beim Rhotazismus siehst du das r in der Lernangabe: Der Genitiv hat nach dem alten s noch einen Vokal. Im
-          ersten Wort steht das s am Ende und bleibt.
+          Beim Rhotazismus siehst du das r in der Lernangabe: Der Genitiv hat nach dem alten s noch einen Vokal. In
+          der Grundform (*genus*, *flōs*) steht das s am Ende und bleibt. Jüngere Wörter wie *rosa* haben das s
+          behalten.
       - type: figure
         image: images/baum-lautgesetze.svg
         alt: |
@@ -75,7 +76,7 @@ blocks:
           - left: "mōs, mōris (Sitte)"
             right: Rhotazismus
         distractors: [Paenultima-Regel]
-        explanation: "impōnere: n gleicht sich dem p an und wird m. retinēre: das e von tenēre wird zu i. mōris: das s zwischen Vokalen wird r."
+        explanation: "impōnere: n gleicht sich dem p an und wird m. retinēre: das e von tenēre wird zu i. mōris: das alte s zwischen Vokalen wurde r."
       - type: language-task
         id: laut-grundwort
         languages: { source: de, target: la }
@@ -105,7 +106,7 @@ blocks:
         options:
           - text: Das s stand dort zwischen zwei Vokalen und wurde zu r.
             correct: true
-            info: "Rhotazismus: Nach dem alten s folgt im Genitiv ein Vokal, also wurde es r."
+            info: "Rhotazismus: Nach dem alten s folgt im Genitiv ein Vokal, also wurde es zu r."
           - text: corporis ist ein anderes Wort als corpus.
             correct: false
             info: "Beide Formen stehen in einer Lernangabe. Es ist dasselbe Wort."

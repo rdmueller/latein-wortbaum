@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wortarten
-description: "Die sieben Wortarten an der Lernangabe erkennen und unterscheiden."
+description: "Sieben wichtige Wortarten an der Lernangabe erkennen und unterscheiden."
 competencies: [wortarten]
 blocks:
   - type: section
@@ -18,7 +18,7 @@ blocks:
         options:
           - text: "magnus, magna, magnum"
             correct: true
-            info: "Drei Endungen, eine für jedes Geschlecht: So sieht die Lernangabe eines Adjektivs aus."
+            info: "Drei Endungen, eine für jedes Geschlecht: So sieht die Lernangabe der meisten Adjektive aus."
           - text: "vocāre, vocō, vocāvī, vocātum"
             correct: false
             info: "Ein Infinitiv mit Stammformen: Das ist ein Verb."
@@ -31,17 +31,17 @@ blocks:
         explanation: "Die Lernangabe verrät die Wortart: Verben haben Stammformen, Adjektive drei Endungen."
   - type: section
     id: wortarten
-    title: Sieben Wortarten und ihre Merkmale
+    title: Sieben wichtige Wortarten und ihre Merkmale
     blocks:
       - type: definition
         term: Wortart
-        explanation: Eine Gruppe von Wörtern, die im Satz dieselbe Aufgabe haben und sich gleich verhalten, zum Beispiel Verben oder Substantive.
+        explanation: Eine Gruppe von Wörtern, die sich in ihrer Form gleich verhalten und Ähnliches bezeichnen, zum Beispiel Verben oder Substantive.
       - type: table
         caption: Woran du die Wortart erkennst
         header: [Wortart, Merkmal in der Lernangabe, Beispiel]
         rows:
           - [Substantiv, Genitiv und Geschlecht, "*porta, portae* f. (Tor)"]
-          - [Adjektiv, drei Endungen, "*magnus, magna, magnum* (groß)"]
+          - [Adjektiv, Endungen für die drei Geschlechter, "*magnus, magna, magnum* (groß)"]
           - [Verb, Infinitiv und Stammformen, "*laudāre, laudō, laudāvī, laudātum* (loben)"]
           - [Pronomen, steht für ein Substantiv, "*ego* (ich), *nōs* (wir)"]
           - [Adverb, "unveränderlich; sagt, wie, wann oder wo", "*saepe* (oft), *diū* (lange)"]
@@ -50,7 +50,7 @@ blocks:
       - type: text
         text: |
           Die ersten vier Wortarten verändern ihre Form im Satz. Darum brauchen sie Lernangaben. Adverb, Präposition
-          und Konjunktion ändern sich nie: Du lernst nur das Wort und seine Bedeutung.
+          und Konjunktion bleiben im Satz gleich: Du lernst nur das Wort und seine Bedeutung.
       - type: figure
         image: images/baum-wortarten.svg
         alt: |
@@ -65,8 +65,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              *servus* (Diener) endet auf -us und ist ein Substantiv. *magnus* endet auch auf -us und ist ein Adjektiv.
-              Und *bonus* (gut) beschreibt ein Ding: ein guter Freund. *bene* (gut) sagt, wie etwas geschieht: gut
+              *servus* (Sklave, Diener) endet auf -us und ist ein Substantiv. *magnus* endet auch auf -us und ist ein Adjektiv.
+              Und *bonus* (gut) beschreibt eine Person oder Sache: ein guter Freund. *bene* (gut) sagt, wie etwas geschieht: gut
               arbeiten. Erst die Lernangabe zeigt sicher, welche Wortart ein Wort hat.
   - type: section
     id: uebung
@@ -76,7 +76,7 @@ blocks:
         id: wortart-zuordnen
         text: Ordne jeder Vokabel ihre Wortart zu.
         pairs:
-          - left: "servus, servī m. (Diener)"
+          - left: "servus, servī m. (Sklave)"
             right: Substantiv
           - left: "bonus, bona, bonum (gut)"
             right: Adjektiv
@@ -104,14 +104,14 @@ blocks:
             info: "ego ist ein Pronomen. Pronomen verändern ihre Form."
           - text: et
             correct: false
-            info: "et ist eine Konjunktion. Konjunktionen ändern sich nie."
+            info: "et ist eine Konjunktion. Konjunktionen bleiben immer gleich."
           - text: diū
             correct: false
-            info: "diū ist ein Adverb. Adverbien ändern sich nie."
+            info: "diū ist ein Adverb. Adverbien bleiben im Satz gleich."
           - text: ad
             correct: false
-            info: "ad ist eine Präposition. Präpositionen ändern sich nie."
-        explanation: Substantiv, Adjektiv, Verb und Pronomen verändern ihre Form; Adverb, Präposition und Konjunktion nie.
+            info: "ad ist eine Präposition. Präpositionen bleiben immer gleich."
+        explanation: Substantiv, Adjektiv, Verb und Pronomen verändern ihre Form im Satz; Adverb, Präposition und Konjunktion nicht.
       - type: language-task
         id: wortart-benennen
         languages: { source: la, target: de }
@@ -123,7 +123,7 @@ blocks:
             target: Adjektiv
             mistakes:
               - answer: Substantiv
-                message: "Zähl die Formen in der Lernangabe. Welche Wortart hat drei Endungen?"
+                message: "Zähl die Formen in der Lernangabe. Welche Wortart hat eine Endung für jedes Geschlecht?"
           - source: "liber, librī m. (Buch)"
             target: Substantiv
             mistakes:

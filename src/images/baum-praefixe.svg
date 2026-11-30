@@ -2,9 +2,9 @@
 <title>Der Wortbaum: Zweige mit Präfixen</title>
 <rect width="640" height="480" fill="#fbfaf4"/>
 <path d="M0 378 H640" stroke="#b7a98a" stroke-width="2"/>
-<g opacity="0.35"><path d="M200 378 q-40 22 -86 30 M200 378 q40 22 86 30 M200 378 v34" stroke="#7a5230" stroke-width="7" fill="none"/><text x="200" y="436" text-anchor="middle">Wurzel: cap- · cep- · capt-</text></g>
+<g opacity="0.35"><path d="M200 378 q-40 22 -86 30 M200 378 q40 22 86 30 M200 378 v34" stroke="#7a5230" stroke-width="7" fill="none"/><text x="200" y="436" text-anchor="middle">Wurzel: cap- · cēp- · capt-</text></g>
 <rect x="186" y="222" width="28" height="156" fill="#7a5230" rx="4"/>
-<g opacity="0.35"><path d="M520 378 q-24 18 -54 24 M520 378 q24 18 54 24" stroke="#7a5230" stroke-width="5" fill="none"/><text x="520" y="416" text-anchor="middle">Wurzel: dūc- · duct-</text></g>
+<g opacity="0.35"><path d="M520 378 q-24 18 -54 24 M520 378 q24 18 54 24" stroke="#7a5230" stroke-width="5" fill="none"/><text x="520" y="416" text-anchor="middle">dūc- · duc- · duct-</text></g>
 <rect x="510" y="262" width="20" height="116" fill="#7a5230" rx="3"/>
 <path d="M200 230 Q200 102 200 81" stroke="#7a5230" stroke-width="5" fill="none" opacity="0.35"/>
 <path d="M195 250 Q136.5 158 78 137" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>

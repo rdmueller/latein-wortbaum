@@ -70,7 +70,7 @@ function tree(page) {
   // Hauptbaum capere
   parts.push(
     `<g opacity="${rootOp}"><path d="M200 378 q-40 22 -86 30 M200 378 q40 22 86 30 M200 378 v34" stroke="#7a5230" stroke-width="7" fill="none"/>` +
-      `<text x="200" y="${ROOT_Y}" text-anchor="middle"${rootHi ? ' font-weight="bold"' : ""}>${esc(page.rootLabel ?? "Wurzel: cap- · cep- · capt-")}</text></g>`,
+      `<text x="200" y="${ROOT_Y}" text-anchor="middle"${rootHi ? ' font-weight="bold"' : ""}>${esc(page.rootLabel ?? "Wurzel: cap- · cēp- · capt-")}</text></g>`,
   );
   if (page.sound)
     parts.push(
@@ -83,7 +83,7 @@ function tree(page) {
     const sOp = hi.has("sapling-root") ? 1 : 0.35;
     parts.push(
       `<g opacity="${sOp}"><path d="M520 378 q-24 18 -54 24 M520 378 q24 18 54 24" stroke="#7a5230" stroke-width="5" fill="none"/>` +
-        `<text x="520" y="${ROOT_Y - 20}" text-anchor="middle">Wurzel: dūc- · duct-</text></g>`,
+        `<text x="520" y="${ROOT_Y - 20}" text-anchor="middle">dūc- · duc- · duct-</text></g>`,
     );
     parts.push(`<rect x="510" y="262" width="20" height="116" fill="#7a5230" rx="3"/>`);
   }
