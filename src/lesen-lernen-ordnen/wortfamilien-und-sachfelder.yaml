@@ -1,0 +1,133 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wortfamilien und Sachfelder
+description: "Vokabeln nach Wortfamilien, Wortfeldern und Sachfeldern ordnen."
+competencies: [wortfelder-und-sachfelder]
+blocks:
+  - type: section
+    id: einstieg
+    title: Welche Wörter sind verwandt?
+    blocks:
+      - type: text
+        text: |
+          Du erkennst jetzt die Wortart eines Wortes. Nun wachsen an deinem Baum die Äste: Wörter, die zusammengehören.
+          Am Ende kannst du Vokabeln auf drei Arten ordnen und so leichter lernen.
+      - type: single-choice
+        id: ordnen-verwandt
+        text: Welche zwei Wörter sind miteinander verwandt?
+        options:
+          - text: "amīcus (Freund) und amor (Liebe)"
+            correct: true
+            info: "Beide sind von amāre (lieben) abgeleitet und haben denselben Kern am-."
+          - text: "liber (Buch) und līber (frei)"
+            correct: false
+            info: "Die beiden klingen fast gleich, haben aber verschiedene Herkunft. Das i ist bei līber lang, bei liber kurz."
+          - text: "bellum (Krieg) und mīles (Soldat)"
+            correct: false
+            info: "Beide haben mit Krieg zu tun, aber sie haben keinen gemeinsamen Kern."
+        explanation: "Verwandte Wörter haben einen gemeinsamen Kern. Gleicher Klang oder dasselbe Thema reichen nicht."
+  - type: section
+    id: ordnen
+    title: Drei Arten, Wörter zu ordnen
+    blocks:
+      - type: definition
+        term: Wortfamilie
+        explanation: Wörter mit demselben Kern, der Wurzel. Sie können verschiedene Wortarten haben.
+      - type: definition
+        term: Wortfeld
+        explanation: Wörter derselben Wortart mit ähnlicher Bedeutung, auch ohne gemeinsame Wurzel.
+      - type: definition
+        term: Sachfeld
+        explanation: Wörter verschiedener Wortarten, die zu einem Thema gehören.
+      - type: table
+        caption: Wortfamilie, Wortfeld und Sachfeld
+        header: [Ordnung, Was verbindet die Wörter?, Beispiel]
+        rows:
+          - [Wortfamilie, dieselbe Wurzel, "*amāre* (lieben), *amīcus* (Freund), *amor* (Liebe)"]
+          - [
+              Wortfeld,
+              ähnliche Bedeutung und dieselbe Wortart,
+              "*vidēre* (sehen), *spectāre* (betrachten), *cernere* (wahrnehmen)",
+            ]
+          - [Sachfeld, dasselbe Thema, "*bellum* (Krieg), *mīles* (Soldat), *pugnāre* (kämpfen)"]
+      - type: figure
+        image: images/baum-wortfamilien-und-sachfelder.svg
+        alt: |
+          Zwei Bäume. Der große Baum ist die Familie capere mit den Blättern capere, captīvus und captīvitās. Der kleine
+          Baum ist die Familie dūcere mit den Blättern dūcere, dux und ductor. Unten an jedem Baum steht seine Wurzel:
+          cap-, cep-, capt- und dūc-, duct-.
+        caption: Jede Wortfamilie wächst aus einer eigenen Wurzel. Wortfelder und Sachfelder dagegen verbinden Blätter verschiedener Bäume.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: note
+        title: Vorsicht, Scheinverwandte
+        blocks:
+          - type: text
+            text: |
+              Zwei Wörter, die ähnlich klingen, sind nicht automatisch verwandt. Prüfe, ob auch die Bedeutungen
+              zusammenpassen und ob die Längen gleich sind.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: ordnen-art
+        text: Ordne jeder Wortgruppe die Art zu, wie sie geordnet ist.
+        pairs:
+          - left: "dīcere (sagen), narrāre (erzählen), clāmāre (rufen)"
+            right: Wortfeld
+          - left: "amīcus (Freund), amīca (Freundin), amīcitia (Freundschaft)"
+            right: Wortfamilie
+          - left: "domus (Haus), mēnsa (Tisch), habitāre (wohnen)"
+            right: Sachfeld
+        distractors: [Wortart]
+        explanation: "dīcere, narrāre, clāmāre: drei Verben mit ähnlicher Bedeutung. amīcus, amīca, amīcitia: ein Kern amīc-. domus, mēnsa, habitāre: verschiedene Wortarten zum Thema Wohnen."
+      - type: multiple-choice
+        id: ordnen-familie-capere
+        text: Welche Wörter gehören zur Wortfamilie von capere (fassen, fangen)?
+        options:
+          - text: "captīvus (gefangen)"
+            correct: true
+            info: "Wer gefangen ist, wurde gefasst: captīvus hat den Kern capt- wie die Stammform captum."
+          - text: "captīvitās (Gefangenschaft)"
+            correct: true
+            info: "captīvitās ist von captīvus abgeleitet und gehört deshalb auch zur Familie."
+          - text: "clāmāre (rufen)"
+            correct: false
+            info: "clāmāre beginnt auch mit c, hat aber den Kern clām- und eine ganz andere Bedeutung."
+          - text: "cernere (wahrnehmen)"
+            correct: false
+            info: "cernere hat den Kern cern-. Es gehört zum Wortfeld sehen, nicht zur Familie von capere."
+        explanation: "Zur Familie gehört, wer den Kern cap-, cep- oder capt- hat und in der Bedeutung zu fassen und fangen passt."
+      - type: language-task
+        id: ordnen-ergaenzen
+        languages: { source: de, target: la }
+        mode: choice
+        task: Welches Wort passt in die Gruppe?
+        items:
+          - source: Sachfeld Haus
+            target: "domus, ātrium, [mēnsa]"
+            distractors: [[mīles, spectāre]]
+          - source: Sachfeld Krieg
+            target: "bellum, arma, [hostis]"
+            distractors: [[amor, fenestra]]
+          - source: Wortfamilie von amāre (lieben)
+            target: "amīcus, amor, [amīcitia]"
+            distractors: [[arma, mēnsa]]
+          - source: Wortfeld sehen
+            target: "vidēre, spectāre, [cernere]"
+            distractors: [[clāmāre, habitāre]]
+        explanation: "mēnsa (Tisch) gehört ins Haus, hostis (Feind) in den Krieg. amīcitia hat den Kern amīc-. cernere ist ein Verb des Sehens."
+      - type: true-false
+        id: ordnen-liber
+        text: "liber (Buch) und līberī (Kinder) gehören zur selben Wortfamilie."
+        answer: false
+        explanation: "līberī (Kinder) gehört zu līber (frei), mit langem ī. liber (Buch) mit kurzem i hat eine andere Herkunft."
+  - type: section
+    id: weiter
+    title: Was du jetzt kannst
+    blocks:
+      - type: text
+        text: |
+          An deinem Baum wachsen zwei Äste, zwei Wortfamilien. Du kannst Wörter nach Familie, Wortfeld und Sachfeld
+          ordnen. Als Nächstes hörst du genauer auf den Klang der Wurzel: Warum heißt es *accipere* und nicht
+          *adcapere*?
