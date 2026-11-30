@@ -256,7 +256,7 @@ Keine Wiederholungsseiten, kein `ahead` (alle `requires` stehen auf früheren Se
       change: change the pattern first.
       Creator: Musterseite: Ja, freigegeben. Erste Version = nur Kapitel 1 (5-6); Kapitel 2 und 3 als Inkremente increment/7-8 und increment/9-10 erst nach Go. Zusätzlich fachlicher Prüfer als Sub-Agent je Seite bzw. vor dem PR. Nicht mergen.
 - [x] Seite lesen-lernen-ordnen/vokabeln-lernen: Vokabelkarte mit Lernangaben (vocabulary), Karteikasten, Lernangaben ergänzen (gap), Baum mit ersten Blättern
-- [ ] Seite lesen-lernen-ordnen/wortarten: Blattfarben-Tabelle, Merkmale an der Lernangabe, Wortarten zuordnen, Baum mit gefärbten Blättern
+- [x] Seite lesen-lernen-ordnen/wortarten: Blattfarben-Tabelle, Merkmale an der Lernangabe, Wortarten zuordnen, Baum mit gefärbten Blättern
 - [ ] Seite lesen-lernen-ordnen/wortfamilien-und-sachfelder: Ast, Wortfeld, Sachfeld unterscheiden und sortieren, Falle liber/līber, Baum mit ersten Ästen
 - [ ] Seite lesen-lernen-ordnen/lautgesetze: Assimilation, Vokalschwächung, Rhotazismus benennen und umkehren; Kapitel-Rückblick mit ganzem Baum von Kapitel 1
 - [ ] Seite vorsilben-und-bedeutung/praefixe: Präfix-Tabelle, Verben zerlegen und bauen (capere, dūcere, facere → efficere), Bedeutungsverschiebung incipere, Baum mit Präfix-Zweigen
