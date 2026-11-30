@@ -2,3 +2,19 @@
 title: Lesen, lernen, ordnen
 summary: Wörter richtig lesen und betonen, Vokabeln mit allen Angaben lernen, Wortarten erkennen, Wörter ordnen und den Klang der Wurzel hören.
 pages: [aussprache, vokabeln-lernen, wortarten, wortfamilien-und-sachfelder, lautgesetze]
+selfAssessment:
+  pages:
+    - exercises:
+        - /lesen-lernen-ordnen/aussprache/#betonung-taberna
+        - /lesen-lernen-ordnen/aussprache/#betonung-silbe-schreiben
+        - /lesen-lernen-ordnen/vokabeln-lernen/#angabe-vollstaendig
+    - exercises:
+        - /lesen-lernen-ordnen/vokabeln-lernen/#karteikasten-fach
+        - /lesen-lernen-ordnen/wortarten/#wortart-zuordnen
+        - /lesen-lernen-ordnen/wortarten/#wortart-benennen
+    - exercises:
+        - /lesen-lernen-ordnen/wortfamilien-und-sachfelder/#ordnen-art
+        - /lesen-lernen-ordnen/wortfamilien-und-sachfelder/#ordnen-familie-vocare
+    - exercises:
+        - /lesen-lernen-ordnen/lautgesetze/#laut-benennen
+        - /lesen-lernen-ordnen/lautgesetze/#laut-grundwort

@@ -141,7 +141,7 @@ getippt. Jede falsche Option hat ein `info` mit Grund, jede `language-task` 1–
 1. Baustein auf der Karte suchen (`map/latein.yaml`), `requires` prüfen; fehlt einer, Vorschlag an lernapps/apps.
 2. Ordner `src/<kapitel>/` mit `chapter.yaml`, in `src/app.yaml` unter `chapters` eintragen.
 3. Je Baustein eine Seite nach „Content structure“, Übungen aus „Exercise patterns“.
-4. Neue Wörter in `scripts/woerter.txt`, jedes auf Wiktionary prüfen.
+4. Neue Wörter in `scripts/woerter.txt`, jedes auf Wiktionary prüfen. 1 bis 3 Übungen je Seite in `selfAssessment` des `chapter.yaml` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
 5. Den Baum in `scripts/wortbaum.mjs` um einen Datensatz erweitern, `node scripts/wortbaum.mjs` ausführen.
 6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`, Commit.
 
