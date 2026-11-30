@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -92,6 +92,13 @@ Keine Wiederholungsseiten, kein `ahead` (alle `requires` stehen auf früheren Se
 - en.wiktionary.org: Lemmata mit Längen (capiō, accipiō, recipiō, incipiō, excipiō, captīvus, captīvitās, captiō, efficiō, dūcō, dux, ductor; geprüft am 30.11.2026). Die übrigen Wörter prüfe ich in Code einzeln.
 - Nicht geprüft: Lehrpläne selbst (laut Skill bei einer Strang-App nicht nötig).
 
+
+### Prüfungen in Code (Kapitel 1)
+
+- Lernenden-Check Musterseite: Zizero-Widerspruch, fehlende Trennregel, „ohne Strich = kurz“, Zuordnung mit Wörtern des Regelkastens, Großschreibung betonter Silben – behoben.
+- Fachprüfung (Latein-Lehrkraft-Rolle): Längen-Regel für Verwandtschaft falsch (behoben), Wurzel *duc-* fehlte (behoben), fehlende Makrons in einem Alt-Text (behoben), Rhotazismus als heute gültige Regel (behoben: „in alter Zeit“, *rosa*), Adjektiv „drei Endungen“ zu absolut (behoben: „meist“), dazu Glossen und Formulierungen (Wortart-Definition, *servus*, *cēp-*, Schulaussprache *oe*, *ti*).
+- Lernenden-Check ganze App: *Rōma* in der Zuordnung mehrdeutig (→ *deus*), Muta-cum-liquida-Versprechen gebrochen (*fenestra* → *taberna*), Übungen als Kopie des Textes (neue Wörter: *sagitta*, *ancilla*, *cēna*, *amīcus*, *Rōmānus*, *vidēre*, *excipere*, *incipere*), Bild verriet Lösung (Aufgabe jetzt zu *vocāre*/*vōx*), unerklärte Wörter in der Auswahl (neuer Vokabelblock), Äste vs. Bäume vereinheitlicht, Übergang Seite 4 → 5 (*afferre*), Lizenz-Abzeichen über der Legende, Baum-Schrift zu klein, Tabellen zu breit bei 360 px – alles behoben.
+- Laufzeit-Grenzen, nicht änderbar: Zuordnung und Reihenfolge melden nur „x von y richtig“; „Hilfe“ erscheint erst mit eingeschaltetem KI-Tutor.
 
 ## Explore
 
@@ -264,11 +271,11 @@ Keine Wiederholungsseiten, kein `ahead` (alle `requires` stehen auf früheren Se
 - [x] (skipped: erste Version nur Kapitel 1, Stufe 5-6, auf Wunsch des Creators; Kapitel 2 und 3 folgen als Inkremente increment/7-8 und increment/9-10 nach Go) Seite nachsilben-und-neue-woerter/suffixe: -tor, -tās, -iō, -ōsus, Grundwort über 4. Stammform, captiō ↔ capiō, Baum mit Suffix-Zweigen
 - [x] (skipped: erste Version nur Kapitel 1, Stufe 5-6, auf Wunsch des Creators; Kapitel 2 und 3 folgen als Inkremente increment/7-8 und increment/9-10 nach Go) Seite nachsilben-und-neue-woerter/unbekannte-woerter: drei Schritte Wurzel → Zweige → Zusammenhang, neue Wörter erschließen, ganzer Baum als Rückblick der App
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit

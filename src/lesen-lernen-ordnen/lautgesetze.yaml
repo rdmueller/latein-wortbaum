@@ -41,15 +41,15 @@ blocks:
         explanation: In alter Zeit wurde ein s zwischen zwei Vokalen zu r. Deshalb wechseln manche Wörter zwischen s und r.
       - type: table
         caption: So verändert sich der Klang
-        header: [Lautgesetz, Was passiert, Beispiel]
+        header: [Gesetz und was passiert, Beispiel]
         rows:
-          - [Assimilation, d wird vor f zu f, "*ad* + *ferre* → *afferre*"]
-          - [Vokalschwächung, kurzes a wird zu i, "*ex* + *facere* → *efficere* (bewirken)"]
-          - [Rhotazismus, altes s zwischen Vokalen wurde r, "*genus*, *generis* (Art); *flōs*, *flōris* (Blume)"]
+          - ["**Assimilation**: d wird vor f zu f", "*afferre* aus *ad* + *ferre*"]
+          - ["**Vokalschwächung**: kurzes e wird zu i", "*retinēre* aus *re* + *tenēre*"]
+          - ["**Rhotazismus**: altes s zwischen Vokalen wurde r", "*genus, generis* (Art); *flōs, flōris* (Blume)"]
       - type: text
         text: |
           Beim Rhotazismus siehst du das r in der Lernangabe: Der Genitiv hat nach dem alten s noch einen Vokal. In
-          der Grundform (*genus*, *flōs*) steht das s am Ende und bleibt. Jüngere Wörter wie *rosa* haben das s
+          der ersten Form der Lernangabe (*genus*, *flōs*) steht das s am Ende und bleibt. Jüngere Wörter wie *rosa* haben das s
           behalten.
       - type: figure
         image: images/baum-lautgesetze.svg
@@ -71,12 +71,12 @@ blocks:
         pairs:
           - left: "in + pōnere → impōnere (hineinlegen)"
             right: Assimilation
-          - left: "re + tenēre → retinēre (festhalten)"
+          - left: "in + capere → incipere (anfangen)"
             right: Vokalschwächung
           - left: "mōs, mōris (Sitte)"
             right: Rhotazismus
         distractors: [Paenultima-Regel]
-        explanation: "impōnere: n gleicht sich dem p an und wird m. retinēre: das e von tenēre wird zu i. mōris: das alte s zwischen Vokalen wurde r."
+        explanation: "impōnere: n gleicht sich dem p an und wird m. incipere: das a von capere wird zu i. mōris: das alte s zwischen Vokalen wurde r."
       - type: language-task
         id: laut-grundwort
         languages: { source: de, target: la }
@@ -84,12 +84,12 @@ blocks:
         form: { accents: ok }
         task: "Welches Verb ohne Vorsilbe steckt darin? Schreibe seinen Infinitiv. Längenzeichen musst du nicht tippen."
         items:
-          - cue: "efficere (bewirken)"
+          - cue: "efficere (bewirken), aus ex und einem Verb"
             target: facere
             mistakes:
               - answer: ficere
                 message: "fic- ist der geschwächte Kern. Wie klang er, bevor eine Vorsilbe davorkam?"
-          - cue: "incipere (anfangen)"
+          - cue: "excipere (aufnehmen)"
             target: capere
             mistakes:
               - answer: cipere
@@ -99,7 +99,7 @@ blocks:
             mistakes:
               - answer: cipere
                 message: "cip- ist der geschwächte Kern. Das i war vorher ein a."
-        explanation: "ef-ficere kommt von facere, in-cipere und re-cipere kommen von capere."
+        explanation: "efficere kommt von ex + facere: Das x gleicht sich dem f an, das a wird zu i. excipere und recipere kommen von capere."
       - type: single-choice
         id: laut-corpus
         text: "Die Lernangabe von Körper lautet corpus, corporis n. Warum steht im Genitiv ein r?"
@@ -116,17 +116,17 @@ blocks:
         explanation: "corpus, corporis zeigt den Rhotazismus wie genus, generis."
       - type: true-false
         id: laut-vokal
-        text: "Wenn aus capere nach einer Vorsilbe -cipere wird, ist das eine Assimilation."
+        text: "In afferre wirkt eine Vokalschwächung."
         answer: false
-        explanation: "Hier ändert sich ein Vokal: a wird zu i. Das ist Vokalschwächung. Assimilation betrifft Konsonanten."
+        explanation: "In afferre (ad + ferre) ändert sich kein Vokal, nur das d wird zu f. Das ist Assimilation. Vokalschwächung betrifft Vokale."
   - type: section
     id: weiter
-    title: Dein Baum nach dem ersten Kapitel
+    title: Dein Baum am Ende von „Lesen, lernen, ordnen“
     blocks:
       - type: figure
         image: images/baum-kapitel-1.svg
         alt: |
-          Der Wortbaum nach Kapitel 1. Der große Baum der Familie capere mit den Blättern capere, ac-cipere, captīvus
+          Der Wortbaum am Ende dieses Teils. Der große Baum der Familie capere mit den Blättern capere, ac-cipere, captīvus
           und captīvitās. Der kleine Baum der Familie dūcere mit dūcere, dux und ductor. Die Blätter sind nach Wortart
           gefärbt und geformt, unten eine Legende.
         caption: So weit ist dein Wortbaum gewachsen.

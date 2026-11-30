@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Du erkennst jetzt die Wortart eines Wortes. Nun wachsen an deinem Baum die Äste: Wörter, die zusammengehören.
-          Am Ende kannst du Vokabeln auf drei Arten ordnen und so leichter lernen.
+          Du erkennst jetzt die Wortart eines Wortes. Nun siehst du, welche Blätter an einem Baum zusammenhängen: Wörter
+          einer Familie. Am Ende kannst du Vokabeln auf drei Arten ordnen und so leichter lernen.
       - type: single-choice
         id: ordnen-verwandt
         text: Welche zwei Wörter sind miteinander verwandt?
@@ -30,8 +30,11 @@ blocks:
     title: Drei Arten, Wörter zu ordnen
     blocks:
       - type: definition
+        term: Wurzel
+        explanation: "Der gemeinsame Kern verwandter Wörter, zum Beispiel cap- in capere und captīvus."
+      - type: definition
         term: Wortfamilie
-        explanation: Wörter mit demselben Kern, der Wurzel. Sie können verschiedene Wortarten haben.
+        explanation: Wörter mit derselben Wurzel. Sie können verschiedene Wortarten haben.
       - type: definition
         term: Wortfeld
         explanation: Wörter derselben Wortart mit ähnlicher Bedeutung, auch ohne gemeinsame Wurzel.
@@ -46,7 +49,7 @@ blocks:
           - [
               Wortfeld,
               ähnliche Bedeutung und dieselbe Wortart,
-              "*vidēre* (sehen), *spectāre* (betrachten), *cernere* (wahrnehmen)",
+              "*vidēre*, *spectāre*, *cernere* (sehen, schauen, erkennen)",
             ]
           - [Sachfeld, dasselbe Thema, "*bellum* (Krieg), *mīles* (Soldat), *pugnāre* (kämpfen)"]
       - type: figure
@@ -55,7 +58,7 @@ blocks:
           Zwei Bäume. Der große Baum ist die Familie capere mit den Blättern capere, captīvus und captīvitās. Der kleine
           Baum ist die Familie dūcere mit den Blättern dūcere, dux und ductor. Unten an jedem Baum steht seine Wurzel:
           cap-, cēp-, capt- und dūc-, duc-, duct-.
-        caption: Jede Wortfamilie wächst aus einer eigenen Wurzel. Wortfelder und Sachfelder dagegen verbinden Blätter verschiedener Bäume.
+        caption: Jede Wortfamilie ist ein eigener Baum mit eigener Wurzel. Zur Familie von *capere* gehören *captīvus* und *captīvitās*, zur Familie von *dūcere* („führen“) gehören *dux* und *ductor* („Anführer“).
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: note
@@ -65,6 +68,39 @@ blocks:
             text: |
               Zwei Wörter, die ähnlich klingen, sind nicht automatisch verwandt. Gleicher Klang reicht nicht: Prüfe,
               ob auch die Bedeutungen zusammenpassen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: domus
+            forms: [domūs]
+            gender: f
+            source: Haus
+          - target: ātrium
+            forms: [ātriī]
+            gender: n
+            source: Halle, Atrium
+          - target: mēnsa
+            forms: [mēnsae]
+            gender: f
+            source: Tisch
+          - target: arma
+            forms: [armōrum]
+            gender: n
+            source: Waffen
+            note: nur Mehrzahl
+          - target: hostis
+            forms: [hostis]
+            gender: m
+            source: Feind
+          - target: schola
+            forms: [scholae]
+            gender: f
+            source: Schule
+          - target: liber
+            forms: [librī]
+            gender: m
+            source: Buch
   - type: section
     id: uebung
     title: Übung
@@ -81,23 +117,20 @@ blocks:
             right: Sachfeld
         distractors: [Wortart]
         explanation: "dīcere, narrāre, clāmāre: drei Verben mit ähnlicher Bedeutung. amīcus, amīca, amīcitia: ein Kern amīc-. domus, mēnsa, habitāre: verschiedene Wortarten zum Thema Wohnen."
-      - type: multiple-choice
-        id: ordnen-familie-capere
-        text: Welche Wörter gehören zur Wortfamilie von capere (fassen, fangen)?
+      - type: single-choice
+        id: ordnen-familie-vocare
+        text: Welches Wort gehört zur Wortfamilie von vocāre (rufen)?
         options:
-          - text: "captīvus (gefangen)"
+          - text: "vōx (Stimme)"
             correct: true
-            info: "Wer gefangen ist, wurde gefasst: captīvus hat den Kern capt- wie die Stammform captum."
-          - text: "captīvitās (Gefangenschaft)"
-            correct: true
-            info: "captīvitās ist von captīvus abgeleitet und gehört deshalb auch zur Familie."
+            info: "vōx und vocāre haben dieselbe Wurzel voc-. Mit der Stimme ruft man."
           - text: "clāmāre (rufen)"
             correct: false
-            info: "clāmāre beginnt auch mit c, hat aber den Kern clām- und eine ganz andere Bedeutung."
-          - text: "cernere (wahrnehmen)"
+            info: "clāmāre bedeutet fast dasselbe, hat aber eine andere Wurzel. Es gehört zum selben Wortfeld, nicht zur Familie."
+          - text: "vidēre (sehen)"
             correct: false
-            info: "cernere hat den Kern cern-. Es gehört zum Wortfeld sehen, nicht zur Familie von capere."
-        explanation: "Zur Familie gehört, wer den Kern cap-, cēp- oder capt- hat und in der Bedeutung zu fassen und fangen passt."
+            info: "vidēre beginnt auch mit v, hat aber die Wurzel vid- und eine andere Bedeutung."
+        explanation: "Zur Familie gehört ein Wort mit derselben Wurzel. Dass das o in vōx lang und in vocāre kurz ist, ändert daran nichts."
       - type: language-task
         id: ordnen-ergaenzen
         languages: { source: de, target: la }
@@ -113,21 +146,21 @@ blocks:
           - source: Wortfamilie von amāre (lieben)
             target: "amīcus, amor, [amīcitia]"
             distractors: [[arma, mēnsa]]
-          - source: Wortfeld sehen
-            target: "vidēre, spectāre, [cernere]"
-            distractors: [[clāmāre, habitāre]]
-        explanation: "mēnsa (Tisch) gehört ins Haus, hostis (Feind) in den Krieg. amīcitia hat den Kern amīc-. cernere ist ein Verb des Sehens."
+          - source: Sachfeld Schule
+            target: "magister, schola, [liber]"
+            distractors: [[hostis, arma]]
+        explanation: "mēnsa (Tisch) gehört ins Haus, hostis (Feind) in den Krieg. amīcitia hat den Kern amīc-. liber (Buch) gehört in die Schule."
       - type: true-false
-        id: ordnen-liber
-        text: "liber (Buch) und līberī (Kinder) gehören zur selben Wortfamilie."
-        answer: false
-        explanation: "līberī (Kinder) gehört zu līber (frei), mit langem ī. liber (Buch) mit kurzem i hat eine andere Herkunft."
+        id: ordnen-dux
+        text: "dux (Anführer) und dūcere (führen) gehören zur selben Wortfamilie, obwohl das u einmal kurz und einmal lang ist."
+        answer: true
+        explanation: "Beide haben die Wurzel duc- und passen in der Bedeutung zusammen: Der Anführer führt. Verschiedene Längen kommen in einer Familie oft vor."
   - type: section
     id: weiter
     title: Was du jetzt kannst
     blocks:
       - type: text
         text: |
-          An deinem Baum wachsen zwei Äste, zwei Wortfamilien. Du kannst Wörter nach Familie, Wortfeld und Sachfeld
-          ordnen. Als Nächstes hörst du genauer auf den Klang der Wurzel: Warum heißt es *accipere* und nicht
-          *adcapere*?
+          Jetzt stehen zwei Wortfamilien da, jede als eigener Baum. Du kannst Wörter nach Familie, Wortfeld und
+          Sachfeld ordnen. Als Nächstes hörst du genauer auf den Klang der Wurzel: Warum heißt es *afferre* und nicht
+          *adferre*?

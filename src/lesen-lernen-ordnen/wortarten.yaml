@@ -38,26 +38,27 @@ blocks:
         explanation: Eine Gruppe von Wörtern, die sich in ihrer Form gleich verhalten und Ähnliches bezeichnen, zum Beispiel Verben oder Substantive.
       - type: table
         caption: Woran du die Wortart erkennst
-        header: [Wortart, Merkmal in der Lernangabe, Beispiel]
+        header: [Wortart und Merkmal, Beispiel]
         rows:
-          - [Substantiv, Genitiv und Geschlecht, "*porta, portae* f. (Tor)"]
-          - [Adjektiv, Endungen für die drei Geschlechter, "*magnus, magna, magnum* (groß)"]
-          - [Verb, Infinitiv und Stammformen, "*laudāre, laudō, laudāvī, laudātum* (loben)"]
-          - [Pronomen, steht für ein Substantiv, "*ego* (ich), *nōs* (wir)"]
-          - [Adverb, "unveränderlich; sagt, wie, wann oder wo", "*saepe* (oft), *diū* (lange)"]
-          - [Präposition, unveränderlich; steht vor einem Substantiv, "*in* (in), *ad* (zu)"]
-          - [Konjunktion, unveränderlich; verbindet Wörter oder Sätze, "*et* (und), *nam* (denn)"]
+          - ["**Substantiv**: Genitiv und Geschlecht", "*porta, portae* f. (Tor)"]
+          - ["**Adjektiv**: meist drei Endungen", "*magnus, magna, magnum* (groß)"]
+          - ["**Verb**: Infinitiv und Stammformen", "*laudāre, laudō, laudāvī, laudātum*"]
+          - ["**Pronomen**: steht für ein Substantiv", "*ego* (ich), *nōs* (wir)"]
+          - ["**Adverb**: unveränderlich; sagt, wie, wann oder wo", "*saepe* (oft), *diū* (lange)"]
+          - ["**Präposition**: unveränderlich; steht vor einem Substantiv", "*in* (in), *ad* (zu)"]
+          - ["**Konjunktion**: unveränderlich; verbindet Wörter oder Sätze", "*et* (und), *nam* (denn)"]
       - type: text
         text: |
-          Die ersten vier Wortarten verändern ihre Form im Satz. Darum brauchen sie Lernangaben. Adverb, Präposition
-          und Konjunktion bleiben im Satz gleich: Du lernst nur das Wort und seine Bedeutung.
+          Die ersten vier Wortarten verändern ihre Form im Satz. Bei Substantiv, Adjektiv und Verb zeigen das die
+          Lernangaben; die Formen der Pronomen lernst du später. Adverb, Präposition und Konjunktion bleiben im Satz
+          gleich: Du lernst nur das Wort und seine Bedeutung.
       - type: figure
         image: images/baum-wortarten.svg
         alt: |
           Der Wortbaum mit fünf farbigen Blättern. Verben sind runde grüne Blätter: capere, dūcere. Substantive sind
           eckige rote Blätter: captīvitās, dux. Das Adjektiv captīvus ist ein gelbes Blatt mit abgerundeten Ecken.
-          Unten erklärt eine Legende Farbe und Form.
-        caption: Farbe und Form eines Blattes zeigen die Wortart. Die Legende unten sagt, welche wofür steht.
+          Unten links erklärt eine Legende Farbe und Form.
+        caption: Farbe und Form eines Blattes zeigen die Wortart. Neu sind *dūcere* („führen“), *captīvus* („gefangen“) und *captīvitās* („Gefangenschaft“). Die übrigen Wortarten wachsen nicht im Baum.
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: note
@@ -65,9 +66,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              *servus* (Sklave, Diener) endet auf -us und ist ein Substantiv. *magnus* endet auch auf -us und ist ein Adjektiv.
-              Und *bonus* (gut) beschreibt eine Person oder Sache: ein guter Freund. *bene* (gut) sagt, wie etwas geschieht: gut
-              arbeiten. Erst die Lernangabe zeigt sicher, welche Wortart ein Wort hat.
+              *servus* (Sklave, Diener) endet auf -us und ist ein Substantiv. *magnus* endet auch auf -us und ist ein
+              Adjektiv. Erst die Lernangabe zeigt sicher, welche Wortart ein Wort hat.
   - type: section
     id: uebung
     title: Übung
@@ -76,7 +76,7 @@ blocks:
         id: wortart-zuordnen
         text: Ordne jeder Vokabel ihre Wortart zu.
         pairs:
-          - left: "servus, servī m. (Sklave)"
+          - left: "servus, servī m. (Sklave, Diener)"
             right: Substantiv
           - left: "bonus, bona, bonum (gut)"
             right: Adjektiv
@@ -88,29 +88,30 @@ blocks:
             right: Konjunktion
           - left: "sine (ohne)"
             right: Präposition
+        distractors: [Pronomen]
         explanation: "servus: Genitiv und Geschlecht. bonus: drei Endungen. clāmāre: Stammformen. saepe sagt, wie oft. sed verbindet. sine steht vor einem Substantiv."
       - type: multiple-choice
         id: wortart-veraenderlich
         text: Welche dieser Wörter verändern ihre Form im Satz?
         options:
-          - text: porta
+          - text: amīcus
             correct: true
-            info: "porta ist ein Substantiv. Substantive verändern ihre Form."
-          - text: magnus
+            info: "amīcus ist ein Substantiv. Substantive verändern ihre Form."
+          - text: Rōmānus
             correct: true
-            info: "magnus ist ein Adjektiv. Adjektive verändern ihre Form."
-          - text: ego
+            info: "Rōmānus ist ein Adjektiv. Adjektive verändern ihre Form."
+          - text: vidēre
             correct: true
-            info: "ego ist ein Pronomen. Pronomen verändern ihre Form."
-          - text: et
+            info: "vidēre ist ein Verb. Verben verändern ihre Form."
+          - text: sed
             correct: false
-            info: "et ist eine Konjunktion. Konjunktionen bleiben immer gleich."
-          - text: diū
+            info: "sed ist eine Konjunktion. Konjunktionen bleiben immer gleich."
+          - text: saepe
             correct: false
-            info: "diū ist ein Adverb. Adverbien bleiben im Satz gleich."
-          - text: ad
+            info: "saepe ist ein Adverb. Adverbien bleiben im Satz gleich."
+          - text: sine
             correct: false
-            info: "ad ist eine Präposition. Präpositionen bleiben immer gleich."
+            info: "sine ist eine Präposition. Präpositionen bleiben immer gleich."
         explanation: Substantiv, Adjektiv, Verb und Pronomen verändern ihre Form im Satz; Adverb, Präposition und Konjunktion nicht.
       - type: language-task
         id: wortart-benennen
@@ -156,4 +157,5 @@ blocks:
       - type: text
         text: |
           Die Blätter deines Baums haben ihre Farben: Du erkennst die Wortart an der Lernangabe und weißt, welche
-          Wortarten sich verändern. Als Nächstes wachsen die Äste: Du ordnest Wörter nach Wortfamilien und Sachfeldern.
+          Wortarten sich verändern. Als Nächstes siehst du, welche Blätter zusammengehören: Du
+          ordnest Wörter nach Wortfamilien und Sachfeldern.

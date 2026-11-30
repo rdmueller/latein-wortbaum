@@ -38,6 +38,14 @@ blocks:
           Ein Vokal ist lang oder kurz. Ein Strich über dem Vokal zeigt, dass er lang ist: *ā, ē, ī, ō, ū*. Ohne Strich
           ist er kurz. Einen langen Vokal sprichst du gedehnt wie das a in „Bahn“, einen kurzen knapp wie das a in
           „Bank“.
+      - type: note
+        title: Zwei Aussprachen sind richtig
+        blocks:
+          - type: text
+            text: |
+              Viele Schulen nutzen die Schulaussprache: c vor e, i, ae und oe wie „z“, ae wie „ä“, oe wie „ö“, ti vor
+              einem Vokal wie „zi“. Beides ist richtig.
+              Betonung und Längen sind in beiden gleich, und darauf kommt es auf dieser Seite an.
       - type: table
         caption: Laute im klassischen Latein
         header: [Schreibung, so sprichst du, Beispiel]
@@ -49,21 +57,16 @@ blocks:
           - [v, wie w in Wasser, "*vōx* (Stimme)"]
           - [qu, wie kw, "*aqua* (Wasser)"]
           - [s, "scharf wie in Haus, nie wie in Sonne", "*rosa* (Rose)"]
-      - type: note
-        title: Zwei Aussprachen sind richtig
-        blocks:
-          - type: text
-            text: |
-              Viele Schulen nutzen die Schulaussprache: c vor e, i, ae und oe wie „z“, ae wie „ä“, oe wie „ö“, ti vor
-              einem Vokal wie „zi“. Beides ist richtig.
-              Betonung und Längen sind in beiden gleich, und darauf kommt es auf dieser Seite an.
+      - type: definition
+        term: Doppellaut
+        explanation: Zwei Vokale, die zusammen eine Silbe bilden, zum Beispiel ae, oe und au.
   - type: section
     id: regel
     title: Erst Silben trennen, dann betonen
     blocks:
       - type: text
         text: |
-          Jeder Vokal und jeder Doppellaut (ae, oe, au) bildet eine Silbe. Steht ein Konsonant zwischen zwei Vokalen,
+          Jeder Vokal und jeder Doppellaut bildet eine Silbe. Steht ein Konsonant zwischen zwei Vokalen,
           gehört er zur nächsten Silbe: *a-mī-cus*. Stehen zwei Konsonanten dazwischen, trennst du zwischen ihnen:
           *pu-el-la*, *ma-gis-ter*.
       - type: definition
@@ -74,7 +77,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              1. **Zwei Silben:** Betont ist die erste. *RŌ-ma*, *CAE-lum*.
+              1. **Zwei Silben:** Betont ist immer die erste, egal ob lang oder kurz. *RŌ-ma*, *DE-us* (Gott).
               2. **Die Paenultima ist lang:** Dann ist sie betont. Lang ist sie, wenn sie einen langen Vokal
                  (*a-MĪ-cus*), einen Doppellaut (*in-CAU-tus*, „unvorsichtig“) hat oder wenn nach ihrem Vokal zwei
                  Konsonanten folgen (*pu-EL-la*).
@@ -85,7 +88,7 @@ blocks:
           Ein junger Baum mit einem Blatt. Auf dem Blatt steht capere, daneben KA-pe-re. Unten die Wurzel mit der
           Beschriftung cap-, cēp-, capt-. Neben der Wurzel zeigen Schallwellen, dass sie klingt.
         caption: |
-          Das erste Blatt: *capere* („fassen“). Die vorletzte Silbe *pe* hat keinen Strich und ist kurz, also betonst
+          Das erste Blatt: *capere* („fassen, nehmen“). Die Schallwellen zeigen: Die Wurzel deines Baums ist der Klang. Die vorletzte Silbe *pe* hat keinen Strich und ist kurz, also betonst
           du die drittletzte: KA-pe-re. In der Wurzel steckt der Kern *cap-*, der in verwandten Formen als *cēp-* (*cēpī*)
           oder *capt-* (*captum*) wiederkehrt. Ihn triffst du später wieder.
         source: eigene Zeichnung
@@ -96,38 +99,38 @@ blocks:
           - type: text
             text: |
               Folgt auf einen Vokal b, p, d, t, g oder c und danach l oder r, zählt das oft nicht als zwei Konsonanten.
-              Die Fachleute nennen das Muta cum liquida. Solche Wörter kommen in den Übungen nicht vor.
+              Die Fachleute nennen das Muta cum liquida. Wo es die Betonung ändern würde, kommt es in den Übungen nicht vor.
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: single-choice
-        id: betonung-fenestra
-        text: "Welche Silbe von fenestra (Fenster) ist betont?"
+        id: betonung-taberna
+        text: "Welche Silbe von taberna (Laden) ist betont?"
         options:
-          - text: fe
+          - text: ta
             correct: false
-            info: "Die drittletzte Silbe ist nur betont, wenn die vorletzte kurz ist. Nach dem e folgen hier mehrere Konsonanten."
-          - text: nes
+            info: "Die drittletzte Silbe ist nur betont, wenn die vorletzte kurz ist. Nach dem e folgen hier zwei Konsonanten."
+          - text: ber
             correct: true
-            info: "Nach dem e folgen s, t und r. Das s schließt die vorletzte Silbe, damit ist sie lang und betont."
-          - text: tra
+            info: "Nach dem e folgen r und n. Zwei Konsonanten machen die vorletzte Silbe lang, also ist sie betont."
+          - text: na
             correct: false
             info: "Die letzte Silbe ist bei lateinischen Wörtern fast nie betont. Schau auf die vorletzte."
-        explanation: "fe-NES-tra: Das s schließt die vorletzte Silbe und macht sie lang."
+        explanation: "ta-BER-na: Zwei Konsonanten machen die vorletzte Silbe lang."
       - type: matching
         id: betonung-zuordnen
         text: Welcher Fall der Paenultima-Regel gilt? Ordne jedem Wort den Grund für seine Betonung zu.
         pairs:
           - left: "amīca (Freundin)"
             right: langer Vokal in der Paenultima
-          - left: "taberna (Laden)"
+          - left: "ancilla (Magd)"
             right: zwei Konsonanten nach der Paenultima
-          - left: "Rōma (Rom)"
+          - left: "deus (Gott)"
             right: nur zwei Silben
           - left: "fīlius (Sohn)"
             right: kurze Paenultima
-        explanation: "a-MĪ-ca, ta-BER-na, RŌ-ma, FĪ-li-us."
+        explanation: "a-MĪ-ca, an-CIL-la, DE-us, FĪ-li-us. Bei zwei Silben ist immer die erste betont."
       - type: ordering
         id: betonung-schritte
         text: In welcher Reihenfolge gehst du vor, wenn du ein neues Wort betonen willst?
@@ -144,14 +147,14 @@ blocks:
         form: { accents: ok, case: ok, punctuation: ok }
         task: "Schreibe nur die Silbe, die betont ist. Längenzeichen musst du nicht tippen."
         items:
-          - cue: "magister (Lehrer)"
-            target: gis
+          - cue: "sagitta (Pfeil)"
+            target: git
             mistakes:
-              - answer: ma
+              - answer: sa
                 message: "Nach dem i der vorletzten Silbe folgen zwei Konsonanten. Was heißt das für ihre Länge?"
               - answer: gi
-                message: "Bei zwei Konsonanten trennst du zwischen ihnen. Das s gehört noch zur vorletzten Silbe."
-              - answer: ter
+                message: "Bei zwei Konsonanten trennst du zwischen ihnen. Das erste t gehört noch zur vorletzten Silbe."
+              - answer: ta
                 message: "Die letzte Silbe ist fast nie betont. Prüfe die vorletzte."
           - cue: "fēmina (Frau)"
             target: fē
@@ -175,12 +178,12 @@ blocks:
             mistakes:
               - answer: au
                 message: "au ist die drittletzte Silbe. Prüfe zuerst die vorletzte."
-        explanation: "ma-GIS-ter, FĒ-mi-na, Rō-MĀ-nus, LE-ge-re, au-DĪ-re."
+        explanation: "sa-GIT-ta, FĒ-mi-na, Rō-MĀ-nus, LE-ge-re, au-DĪ-re."
       - type: true-false
-        id: aussprache-servus
-        text: "In servus (Sklave) sprichst du das v wie ein deutsches f."
-        answer: false
-        explanation: "Lateinisches v klingt immer wie ein deutsches w: „ser-wus“."
+        id: aussprache-cena
+        text: "Die Römer sprachen das c in cēna (Mahlzeit) wie ein k."
+        answer: true
+        explanation: "Im klassischen Latein klingt c immer wie k, auch vor e: „kehna“, mit langem e."
   - type: section
     id: weiter
     title: Was du jetzt kannst

@@ -16,7 +16,7 @@ blocks:
         id: angabe-karte
         text: "Auf einer Vokabelkarte steht nur: dux – Anführer. Was fehlt?"
         options:
-          - text: Die Angaben, wie das Wort in anderen Formen aussieht und welches Geschlecht es hat
+          - text: Eine andere Form und das Geschlecht
             correct: true
             info: "Aus dux allein kannst du nicht ablesen, wie das Wort in anderen Formen heißt. Deshalb gehören solche Angaben auf die Karte."
           - text: Ein deutscher Satz mit dem Wort Anführer
@@ -69,9 +69,10 @@ blocks:
             note: Ändert sich nie, also nur das Wort
       - type: text
         text: |
-          Ein **Substantiv** lernst du mit dem Genitiv und dem Geschlecht: m. (männlich), f. (weiblich), n. (sächlich).
+          Ein **Substantiv** lernst du mit dem Genitiv und dem Geschlecht: m (männlich), f (weiblich), n (sächlich).
+          Auf Karteikarten schreibt man oft m., f., n. mit Punkt; das bedeutet dasselbe.
           Ein **Verb** lernst du mit seinen Stammformen. Ein **Adjektiv** lernst du meist mit drei Endungen, je eine für jedes
-          Geschlecht. Wozu du diese Formen brauchst, lernst du später in der Formenlehre. Lerne sie von Anfang an mit,
+          Geschlecht; einige haben weniger, die lernst du später. Wozu du diese Formen brauchst, lernst du später in der Formenlehre. Lerne sie von Anfang an mit,
           dann musst du nie nachlernen.
       - type: definition
         term: Stammformen
@@ -79,9 +80,9 @@ blocks:
       - type: figure
         image: images/baum-vokabeln-lernen.svg
         alt: |
-          Der Wortbaum mit den Blättern capere und dux, beide hervorgehoben. Blass daneben die Blätter captīvus und
-          dūcere. Rechts steht ein zweiter, kleiner Baum mit der Wurzel dūc-, duc-, duct-.
-        caption: Die ersten Blätter wachsen. Jedes Blatt ist eine Vokabel mit allen Lernangaben.
+          Der Wortbaum mit dem Blatt capere. Rechts steht ein zweiter, kleiner Baum mit dem Blatt dux und der Wurzel
+          dūc-, duc-, duct-.
+        caption: Die ersten Blätter wachsen. Jedes Blatt ist eine Vokabel mit allen Lernangaben. *dux* wächst an einem zweiten Baum, weil es zu einer anderen Wortfamilie gehört; was das ist, lernst du bald.
         source: eigene Zeichnung
         licence: CC-BY-4.0
   - type: section

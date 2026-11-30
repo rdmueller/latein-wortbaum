@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const W = 640;
-const H = 480;
+const H = 560;
 const ROOT_Y = 436;
 
 // Wortart: Farbe und Form, nie nur Farbe.
@@ -26,17 +26,17 @@ const LEAVES = [
   { id: "captio", word: "capt-iō", cls: "noun", x: 304, y: 236, from: [205, 272] },
   { id: "ducere", word: "dūcere", cls: "verb", x: 520, y: 150, from: [520, 268] },
   { id: "educere", word: "ē-dūcere", cls: "verb", x: 456, y: 92, from: [516, 272] },
-  { id: "adducere", word: "ad-dūcere", cls: "verb", x: 576, y: 92, from: [524, 272] },
+  { id: "adducere", word: "ad-dūcere", cls: "verb", x: 570, y: 92, from: [524, 272] },
   { id: "dux", word: "dux", cls: "noun", x: 452, y: 250, from: [512, 300] },
-  { id: "ductor", word: "duct-or", cls: "noun", x: 584, y: 250, from: [528, 300] },
+  { id: "ductor", word: "duct-or", cls: "noun", x: 578, y: 250, from: [528, 300] },
 ];
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
 function leaf(l, { hi, classes }) {
   const c = classes ? CLASS[l.cls] : CLASS.plain;
-  const w = Math.max(56, l.word.length * 11 + 20);
-  const h = 38;
+  const w = Math.max(60, l.word.length * 13 + 22);
+  const h = 44;
   const op = hi ? 1 : 0.35;
   const sw = hi ? 2.5 : 1.5;
   const branch = `<path d="M${l.from[0]} ${l.from[1]} Q${(l.from[0] + l.x) / 2} ${l.y + 40} ${l.x} ${l.y + h / 2}" stroke="#7a5230" stroke-width="5" fill="none" opacity="${op}"/>`;
@@ -63,14 +63,14 @@ function tree(page) {
     bodies.push(r.body);
   }
   const rootHi = hi.has("root");
-  const rootOp = rootHi ? 1 : 0.35;
+  const rootOp = rootHi ? 1 : 0.6;
   const parts = [];
   parts.push(`<rect width="${W}" height="${H}" fill="#fbfaf4"/>`);
   parts.push(`<path d="M0 378 H${W}" stroke="#b7a98a" stroke-width="2"/>`);
   // Hauptbaum capere
   parts.push(
     `<g opacity="${rootOp}"><path d="M200 378 q-40 22 -86 30 M200 378 q40 22 86 30 M200 378 v34" stroke="#7a5230" stroke-width="7" fill="none"/>` +
-      `<text x="200" y="${ROOT_Y}" text-anchor="middle"${rootHi ? ' font-weight="bold"' : ""}>${esc(page.rootLabel ?? "Wurzel: cap- · cēp- · capt-")}</text></g>`,
+      `<text x="200" y="${ROOT_Y}" text-anchor="middle"${rootHi ? ' font-weight="bold"' : ""}>${esc(page.rootLabel ?? "cap- · cēp- · capt-")}</text></g>`,
   );
   if (page.sound)
     parts.push(
@@ -80,10 +80,10 @@ function tree(page) {
     `<rect x="186" y="${page.trunkTop ?? 222}" width="28" height="${378 - (page.trunkTop ?? 222)}" fill="#7a5230" rx="4"/>`,
   );
   if (page.sapling) {
-    const sOp = hi.has("sapling-root") ? 1 : 0.35;
+    const sOp = hi.has("sapling-root") ? 1 : 0.6;
     parts.push(
       `<g opacity="${sOp}"><path d="M520 378 q-24 18 -54 24 M520 378 q24 18 54 24" stroke="#7a5230" stroke-width="5" fill="none"/>` +
-        `<text x="520" y="${ROOT_Y - 20}" text-anchor="middle">dūc- · duc- · duct-</text></g>`,
+        `<text x="520" y="${ROOT_Y}" text-anchor="middle">dūc- · duc- · duct-</text></g>`,
     );
     parts.push(`<rect x="510" y="262" width="20" height="116" fill="#7a5230" rx="3"/>`);
   }
@@ -93,21 +93,24 @@ function tree(page) {
       `<text x="${lab.x}" y="${lab.y}" text-anchor="middle" fill="#3b3b3b"${lab.bold ? ' font-weight="bold"' : ""}>${esc(lab.text)}</text>`,
     );
   if (page.classes) {
-    let x = 14;
-    const y = 464;
-    parts.push(`<g font-size="17">`);
-    for (const k of ["verb", "noun", "adj"]) {
+    const spots = [
+      [14, 474],
+      [14, 504],
+      [14, 534],
+    ];
+    parts.push(`<g font-size="22">`);
+    ["verb", "noun", "adj"].forEach((k, i) => {
       const c = CLASS[k];
+      const [x, y] = spots[i];
       const shape =
         c.shape === "ellipse"
-          ? `<ellipse cx="${x + 14}" cy="${y}" rx="14" ry="8" fill="${c.fill}" stroke="${c.stroke}" stroke-width="1.5"/>`
-          : `<rect x="${x}" y="${y - 8}" width="28" height="16" rx="${c.shape === "round" ? 7 : 1}" fill="${c.fill}" stroke="${c.stroke}" stroke-width="1.5"/>`;
-      parts.push(`${shape}<text x="${x + 34}" y="${y + 5}">${c.name}</text>`);
-      x += 200;
-    }
+          ? `<ellipse cx="${x + 16}" cy="${y}" rx="16" ry="10" fill="${c.fill}" stroke="${c.stroke}" stroke-width="1.5"/>`
+          : `<rect x="${x}" y="${y - 10}" width="32" height="20" rx="${c.shape === "round" ? 8 : 1}" fill="${c.fill}" stroke="${c.stroke}" stroke-width="1.5"/>`;
+      parts.push(`${shape}<text x="${x + 40}" y="${y + 7}">${c.name}</text>`);
+    });
     parts.push(`</g>`);
   }
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${page.viewBox ?? `0 0 ${W} ${H}`}" font-family="system-ui, sans-serif" font-size="20" fill="#1f1f1f" role="img">\n<title>${esc(page.title)}</title>\n${parts.join("\n")}\n</svg>\n`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${page.viewBox ?? `0 0 ${W} ${H}`}" font-family="system-ui, sans-serif" font-size="24" fill="#1f1f1f" role="img">\n<title>${esc(page.title)}</title>\n${parts.join("\n")}\n</svg>\n`;
 }
 
 const ALL_CAP = ["capere", "accipere", "recipere", "incipere", "captivus", "captivitas", "captio"];
@@ -126,7 +129,7 @@ const PAGES = {
   },
   "vokabeln-lernen": {
     title: "Der Wortbaum: die ersten Blätter",
-    show: ["capere", "captivus", "ducere", "dux"],
+    show: ["capere", "dux"],
     hi: ["capere", "dux"],
     sapling: true,
   },
@@ -152,7 +155,7 @@ const PAGES = {
     title: "Der Wortbaum: Der Klang der Wurzel ändert sich",
     show: ["capere", "accipere", "captivus", "captivitas", "ducere", "dux", "ductor"],
     hi: ["root", "accipere"],
-    rootLabel: "Wurzel: cap- → cip- (ac-cipere)",
+    rootLabel: "cap- → cip- (ac-cipere)",
     split: ["accipere"],
     classes: true,
     sapling: true,
@@ -160,6 +163,7 @@ const PAGES = {
   },
   "kapitel-1": {
     title: "Der Wortbaum nach Kapitel 1",
+    rootLabel: "cap- · cēp- · capt- · cip-",
     show: ["capere", "accipere", "captivus", "captivitas", "ducere", "dux", "ductor"],
     hi: ["root", "sapling-root", "capere", "accipere", "captivus", "captivitas", "ducere", "dux", "ductor"],
     split: ["accipere"],

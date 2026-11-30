@@ -118,8 +118,11 @@ getippt. Jede falsche Option hat ein `info` mit Grund, jede `language-task` 1–
   ein Datensatz je Seite). Eigene Zeichnung, Lizenz `CC-BY-4.0`.
 - Aufbau: Wurzel *cap- · cep- · capt-* unten, Stamm *capere*, linker Ast Präfixe, rechter Ast Suffixe, zweiter Baum
   *dūcere* nur ab den Seiten, die ihn brauchen. Blätter tragen das Wort als Text.
-- Wortart: Farbe **und** Form (Verb rund grün, Substantiv eckig rot, Adjektiv eckig gelb mit abgerundeten Ecken,
-  andere Wortarten grau), dazu eine Legende. Nie nur Farbe.
+- Wortart: Farbe **und** Form (Verb rund grün, Substantiv eckig rot, Adjektiv gelb mit abgerundeten Ecken), dazu
+  eine Legende unten links in zwei Zeilen (rechts unten liegt das Lizenz-Abzeichen). Nie nur Farbe.
+- Schrift 24 im Bild (640 breit), damit sie bei 360 px lesbar bleibt. Die Wurzel-Beschriftung ohne das Wort
+  „Wurzel“: *cap- · cēp- · capt-*, ab `lautgesetze` mit *cip-*; zweiter Baum *dūc- · duc- · duct-*.
+- Präfixe und Suffixe stehen im Baum erst ab der Seite getrennt, die sie behandelt (`split` in `scripts/wortbaum.mjs`).
 - Was auf der Seite neu wächst, ist kräftig, der Rest blass (Deckkraft 0,35). Der Baum zeigt die Beispiele der
   Erklärung, nie die Lösung einer Übung.
 - `alt` beschreibt alle Teile in Text; `caption` sagt, worauf man schaut.
@@ -149,3 +152,10 @@ getippt. Jede falsche Option hat ein `info` mit Grund, jede `language-task` 1–
 - Rechte Seiten von `matching` höchstens etwa 35 Zeichen: Die Auswahllisten schneiden sie bei 360 px ab.
 - Schreibaufgaben zur Betonung mit `form: { case: ok, punctuation: ok }`: Die Seite schreibt betonte Silben groß, Lernende tun es dann auch.
 - Eine Einstiegsfrage, deren falsche Option später als „auch richtig“ gilt, sagt das im `info` gleich mit (Fehler: „Zizero“ war falsch und galt im nächsten Kasten als richtig).
+- Tabellen bei 360 px: höchstens zwei Spalten, wenn ein Fachwort wie „Vokalschwächung“ in der ersten Spalte steht; Wortart oder Gesetz fett vor den Doppelpunkt in dieselbe Zelle (Fehler: drei Spalten liefen rechts aus dem Bild).
+- Jedes Wort einer Auswahl- oder Lückenaufgabe hat vorher auf der Seite eine Bedeutung (Fehler: hostis, arma, ātrium waren nie erklärt; jetzt ein `vocabulary`-Block „Wörter für die Übungen“).
+- Ein Bild darf die Lösung einer Übung auf derselben Seite nicht zeigen (Fehler: der Baum zeigte die Familie capere direkt über der Frage nach ihr).
+- Lautgesetze nie als heute gültige Regel formulieren: Rhotazismus „in alter Zeit“ (Fehler: *rosa* hätte nach der Regel *rora* heißen müssen).
+- Verwandte Wörter können verschieden lange Vokale haben (*dux*/*dūcere*); Länge nie als Prüfkriterium für Verwandtschaft nennen.
+- Bei zwei Silben ist immer die erste betont, auch wenn sie lang ist: Zuordnungen zu den Fällen der Paenultima-Regel nur mit eindeutigen Wörtern (*deus*, nicht *Rōma*).
+- Eine Bedeutung je Wort in der ganzen App (*capere* „fassen, nehmen“; *servus* „Sklave, Diener“).
