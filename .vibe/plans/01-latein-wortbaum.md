@@ -258,7 +258,7 @@ Keine Wiederholungsseiten, kein `ahead` (alle `requires` stehen auf früheren Se
 - [x] Seite lesen-lernen-ordnen/vokabeln-lernen: Vokabelkarte mit Lernangaben (vocabulary), Karteikasten, Lernangaben ergänzen (gap), Baum mit ersten Blättern
 - [x] Seite lesen-lernen-ordnen/wortarten: Blattfarben-Tabelle, Merkmale an der Lernangabe, Wortarten zuordnen, Baum mit gefärbten Blättern
 - [x] Seite lesen-lernen-ordnen/wortfamilien-und-sachfelder: Ast, Wortfeld, Sachfeld unterscheiden und sortieren, Falle liber/līber, Baum mit ersten Ästen
-- [ ] Seite lesen-lernen-ordnen/lautgesetze: Assimilation, Vokalschwächung, Rhotazismus benennen und umkehren; Kapitel-Rückblick mit ganzem Baum von Kapitel 1
+- [x] Seite lesen-lernen-ordnen/lautgesetze: Assimilation, Vokalschwächung, Rhotazismus benennen und umkehren; Kapitel-Rückblick mit ganzem Baum von Kapitel 1
 - [ ] Seite vorsilben-und-bedeutung/praefixe: Präfix-Tabelle, Verben zerlegen und bauen (capere, dūcere, facere → efficere), Bedeutungsverschiebung incipere, Baum mit Präfix-Zweigen
 - [ ] Seite vorsilben-und-bedeutung/bedeutung-im-kontext: petere, colere, gerere im Satz, Signalwörter, Bedeutung wählen; Kapitel-Rückblick
 - [ ] Seite nachsilben-und-neue-woerter/suffixe: -tor, -tās, -iō, -ōsus, Grundwort über 4. Stammform, captiō ↔ capiō, Baum mit Suffix-Zweigen
