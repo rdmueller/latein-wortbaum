@@ -45,6 +45,52 @@ Lernende im Lateinunterricht (2. Fremdsprache) lassen einen Wortbaum wachsen: Si
 - Übungsformen (foreign-languages.md): Zuordnen, Auswahl, `language-task` (write, gap, choice, table), Ordnen. Keine Stimmen für Latein: Aussprache wird Lesen (welche Buchstaben wie klingen, Längen, Betonung).
 - Didaktik: Wortbaum, der von Kapitel zu Kapitel wächst (Stamm = Wurzel, Wortarten = Blattfarben, Wortfamilien = Äste, Präfixe/Suffixe = neue Zweige, Lautgesetze = „Klang der Wurzel“).
 - Abgrenzung: siehe Bauauftrag #528 (ohne Lehn-/Fremdwörter, Wendungen, Inschriften, Wörterbuch, Lektürewortschatz, Flexion).
+- Offene Kartenfrage (Creator: notieren): `vokabeln-lernen` nennt Genitiv, Genus, Stammformen als Lernangaben, ohne `requires` aus der Formenlehre. Die App zeigt sie als feste Teile der Lernangabe und erklärt keine Formen (Creator bestätigt).
+- Aussprache (Creator): restituiert (c/ch = k, ae = „ai“, oe = „oi“, v = dt. w, qu = kw); einmal neutral: Schulaussprache (c vor e/i/ae/oe = „z“, ae = „ä“) ist auch akzeptiert, Betonung und Längen sind gleich. Makrons auf allen lateinischen Wörtern; in Betonungsaufgaben verraten sie nicht die gefragte Lösung.
+- Rahmen (Creator): keine Figur. Der Wortbaum trägt die App: eine SVG je Seite mit dem Teil, der gerade wächst; am Kapitelende der gewachsene Baum. Durchgehende Familie: *capere* (capiō, capere, cēpī, captum → accipere, recipere, excipere, incipere, captīvus, captīvitās, captiō) – alle Formen per Wiktionary geprüft; zweite Familie *dūcere* (dux, ductor, addūcere, abdūcere, ēdūcere). Keine Volksetymologie (porta/portāre bleibt draußen).
+
+### Seiten (explore-structure)
+
+| Kapitel | Seite (Datei) | Baustein | Voraussetzung, die die App nicht übt |
+|---|---|---|---|
+| 1 Lesen, lernen, ordnen | lesen-lernen-ordnen/aussprache | aussprache-und-betonung | keine |
+| 1 | lesen-lernen-ordnen/vokabeln-lernen | vokabeln-lernen | Formenlehre (nur als Lernangabe, s. o.) |
+| 1 | lesen-lernen-ordnen/wortarten | wortarten | Wortarten im Deutschen (Grundschule) |
+| 1 | lesen-lernen-ordnen/wortfamilien-und-sachfelder | wortfelder-und-sachfelder | keine |
+| 1 | lesen-lernen-ordnen/lautgesetze | lautgesetze | keine |
+| 2 Vorsilben und Bedeutung | vorsilben-und-bedeutung/praefixe | wortbildung-praefixe | keine |
+| 2 | vorsilben-und-bedeutung/bedeutung-im-kontext | bedeutung-im-kontext | keine |
+| 3 Nachsilben und neue Wörter | nachsilben-und-neue-woerter/suffixe | wortbildung-suffixe | 4. Stammform (als Lernangabe von Seite 2) |
+| 3 | nachsilben-und-neue-woerter/unbekannte-woerter | unbekannte-woerter-erschliessen | keine |
+
+Keine Wiederholungsseiten, kein `ahead` (alle `requires` stehen auf früheren Seiten).
+
+### Wie Lernende hinkommen, welcher Fehler abgefangen wird
+
+- aussprache-und-betonung: Sie trennen Silben, prüfen die vorletzte Silbe (lang durch Makron, Diphthong oder zwei Konsonanten) und leiten daraus die Betonung ab. Fehler: deutsche Anfangsbetonung (*ámīcus* statt *amīcus*); Positionslänge übersehen (*púella* statt *puélla*).
+- vokabeln-lernen: Sie lesen Vokabelangaben (Nomen mit Genitiv und Genus, Verb mit Stammformen, Adjektiv mit drei Endungen) und ergänzen fehlende Angaben; sie ordnen die Schritte des Karteikastens. Fehler: nur die deutsche Bedeutung lernen; alles auf einmal statt verteilt wiederholen.
+- wortarten: Sie erkennen die Wortart an der Lernangabe und am Wortbaustein und färben die Blätter. Fehler: „-us heißt Nomen“ (*magnus* ist Adjektiv); Adverb und Adjektiv verwechselt (*bene*/*bonus*).
+- wortfelder-und-sachfelder: Sie sortieren Wörter auf Äste (gleiche Wurzel = Familie), in Wortfelder (ähnliche Bedeutung, gleiche Wortart) und Sachfelder (ein Thema, gemischte Wortarten). Fehler: Wortfeld und Wortfamilie verwechselt; gleicher Klang ohne Verwandtschaft (*liber* „Buch“ / *līber* „frei“).
+- lautgesetze: Sie vergleichen Grund- und veränderte Form und benennen das Gesetz (Assimilation *ad-ferre → afferre*, Vokalschwächung *capere → accipere*, Rhotazismus *genus, generis*). Fehler: *accipere* nicht als Verwandter von *capere* erkannt; *-r-* im Genitiv für ein anderes Wort gehalten.
+- wortbildung-praefixe: Sie zerlegen Verben in Präfix und Grundwort und bauen aus Bedeutung und Präfix neue Wörter (*ē-dūcere* „herausführen“). Fehler: *af-/ac-* nicht als *ad-* erkannt; Vokalschwächung übersehen (*facere → efficere*, Creator); *in-* bei Verben „hinein“, nicht „un-“.
+- bedeutung-im-kontext: Sie wählen für *petere*, *colere*, *gerere* die Bedeutung, die zum Satz passt, und begründen sie mit einem Signalwort. Fehler: immer die erste Bedeutung der Vokabelangabe (*bellum gerere* = „Krieg tragen“).
+- wortbildung-suffixe: Sie trennen das Suffix ab, finden das Grundwort (bei *-tor*, *-iō* über die 4. Stammform) und leiten die Bedeutung ab (*duct-or* „Führer“). Fehler: *captiō* (Nomen) mit *capiō* (Verb) verwechselt; *-ōsus* mit gewöhnlichem *-us* gleichgesetzt.
+- unbekannte-woerter-erschliessen: Sie wenden die Reihenfolge Wurzel → Zweige (Präfix, Suffix) → Zusammenhang auf neue Wörter an (*inimīcus*, *audītor*, *perīculōsus*). Fehler: raten nach deutschem Gleichklang; Kontext nicht gegenprüfen.
+
+### Umfang
+
+- Drin: die 9 Bausteine; Wörter aus dem Grundwortschatz der ersten Lernjahre (etwa 70 Wörter, Liste im Content method), alle mit Makrons nach Wiktionary.
+- Draußen (Bauauftrag #528): Lehn- und Fremdwörter, Wendungen, Inschriften (#543); Wörterbuch, Lektürewortschatz (#537); Flexion (#529 ff.). Kein Hören und Sprechen: Für Latein gibt es keine Stimmen, Aussprache wird Lesen.
+- Präfixe: ab, ad, con, dē, ex/ē, in, prō, re(d); Suffixe genau die der Karte: -tor, -tās, -iō, -ōsus.
+- Sprache: nur Deutsch.
+
+### Quellen (geöffnet)
+
+- Karte `map/latein.yaml` (lernapps/apps, Stand 30.11.2026) mit den Lehrplan-Fundstellen HE, BY, NW, KC.
+- de.wikipedia.org: „Lateinische Aussprache“ (Abschnitt Betonungsregeln, Pänultimaregel, Muta cum liquida), „Rhotazismus“ (genus, generis), „Wortfeld“, „Wortfamilie“, „Polysemie“ – nur Fakten, keine Sätze übernommen.
+- en.wiktionary.org: Lemmata mit Längen (capiō, accipiō, recipiō, incipiō, excipiō, captīvus, captīvitās, captiō, efficiō, dūcō, dux, ductor; geprüft am 30.11.2026). Die übrigen Wörter prüfe ich in Code einzeln.
+- Nicht geprüft: Lehrpläne selbst (laut Skill bei einer Strang-App nicht nötig).
+
 
 ## Explore
 
@@ -55,35 +101,35 @@ Lernende im Lateinunterricht (2. Fremdsprache) lassen einen Wortbaum wachsen: Si
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -91,19 +137,16 @@ Lernende im Lateinunterricht (2. Fremdsprache) lassen einen Wortbaum wachsen: Si
 
 ### Answers
 
-<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
-
 - Goal: (Bauauftrag #528, Creator) „Ich weiß, wie lateinische Wörter gebaut und verwandt sind, und kann deshalb Vokabeln lernen und unbekannte Wörter erschließen.“
 - Learners: (Bauauftrag #528) Latein als 2. Fremdsprache am Gymnasium, Stufen 5-6, 7-8, 9-10 als Drittel des Lehrgangs (5-6 = 1.–2. Lernjahr, 9-10 = Übergang zur Lektüre/Latinum).
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Model and focus: (Bauauftrag) der wachsende Wortbaum als Bild; Übungen auf jeder Seite. Kein Katalog-Vorbild (erste Latein-App).
+- Hurdles: (Creator: „alle bestätigt“) falsche Betonung, Wortfeld ↔ Wortfamilie, ad-/af- nicht als dasselbe Präfix erkannt, erste statt kontextpassender Bedeutung; ergänzt: „Präfix-Verben mit Vokalschwächung nicht erkannt (facere → efficere)“.
+- Content: (Creator) „Inhalte aus Lehrplänen/Grundwortschatz“ – ich schreibe sie aus Quellen; kein eigenes Material.
+- Amount: (Creator) „alle 9 Seiten“.
+- Languages: (Creator) „nur Deutsch“.
+- Look and feel: fixed by the archetype.
+- Terms: (Creator bestätigt) Wortbaum, Wurzel = Stamm, Ast = Wortfamilie, Zweig = Präfix/Suffix, Blattfarbe = Wortart, „Klang der Wurzel“ = Lautgesetze.
+- Finding the app: (Creator bestätigt) „Latein Wortschatz lernen, Wortbildung, Präfixe Suffixe, Betonung Latein“.
 
 ## Plan
 
@@ -131,11 +174,48 @@ Lernende im Lateinunterricht (2. Fremdsprache) lassen einen Wortbaum wachsen: Si
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Bausteine der App**
+- Blöcke: `vocabulary` (neue Wörter mit Lernangaben, Makrons, `gender` bei Nomen), `table` (Präfixe, Suffixe, Lautgesetze), `figure` mit eigener SVG (Wortbaum), `example`/`note`, `definition` (Paenultima, Wortfamilie, Wortfeld, Sachfeld, Assimilation, Vokalschwächung, Rhotazismus, Präfix, Suffix).
+- Übungen: Fragetypen (`single-choice`, `multiple-choice`, `true-false`, `matching`, `ordering`) und `language-task` (`languages: { source: de, target: la }`, Modi `write`, `gap`, `choice`, `table`). Je Seite mindestens 4 Übungen, höchstens die Hälfte Ankreuzaufgaben, pro Seite eine andere Mischung.
+- Makrons: Antworten in `language-task` verlangen Makrons nicht; `form: { accents: ok }` mit Grund im Aufgabentext („Längenzeichen musst du nicht tippen“), damit Tastatur keine Hürde ist (guess). Wo die Antwort nur über die Länge entschieden wird (*liber*/*līber*), wird gewählt, nicht getippt.
+- Kein Hören und Sprechen: keine Stimmen für Latein (`explainer-language-practice`); Aussprache als Lese-Regeln mit Lautschrift-Ersatz in deutschen Buchstaben („Kikero“).
+- Wortquelle: Es gibt keinen Latein-Grundwortschatz neben der Karte. Ich nehme Wörter, die in den ersten Lernjahren üblich sind, und prüfe jedes Lemma mit Längen auf en.wiktionary.org; die Liste steht im Content-Guide.
+- Keine Komponente (`prefer-built-in-block`): Zerlegen, Sortieren und Betonen gehen mit `matching`, `ordering`, `language-task` und Fragen; der Baum ist ein Bild, keine Bedienfläche.
+
+**Der Wortbaum (Abbildung)**
+- Eine SVG je Seite (`src/images/baum-<seite>.svg`, eigene Zeichnung, CC-BY-4.0), immer derselbe Baum, gezeichnet aus einer Vorlage: Wurzel *cap-/cep-/capt-*, Stamm, Äste (Familien), Zweige (Präfixe, Suffixe), Blätter (Wörter, Farbe = Wortart, zusätzlich Muster/Beschriftung, nicht nur Farbe). Was auf der Seite neu wächst, ist hervorgehoben; der Rest blass.
+- Lernhandlung (`explainer-representation-explained`): Lernende lesen am Baum ab, welcher Teil gerade wächst, und ordnen dann in der Übung selbst Wörter dorthin ein. Der Baum zeigt die Beispiele der Erklärung, nie die Lösung einer Übung (`explainer-figure-hides-answer`). Am Ende jedes Kapitels der ganze Baum des Kapitels als Rückblick („Das ist dein Baum jetzt“).
+- `alt` beschreibt jeden Baum vollständig in Text.
+
+**Muster (je Baustein)**
+| Muster | Kompetenzart | Form | Beispiel |
+|---|---|---|---|
+| Betonung bestimmen | erkennen, anwenden | `single-choice` (Silben als Optionen, je mit Grund im `info`) und `matching` Wort ↔ „vorletzte/drittletzte Silbe“ | *fenestra* → fe-**nes**-tra, weil -nes- zwei Konsonanten folgen |
+| Regel in Schritten | ordnen | `ordering` | Silben trennen → vorletzte prüfen → betonen |
+| Lernangabe ergänzen | Form der Angabe | `language-task` `gap` | *dux, [ducis] m.* |
+| Wortart zuordnen | zuordnen | `matching` / `multiple-choice` | *bene* → Adverb |
+| Ast/Feld sortieren | zuordnen | `matching` (Wort ↔ Familie/Wortfeld/Sachfeld) | *captīvus* → Familie *capere* |
+| Lautgesetz benennen | erkennen | `matching` / `true-false` mit Grund | *afferre* → Assimilation |
+| Wort bauen | anwenden | `language-task` `write` (Cue: Präfix + Grundwort + Bedeutung) | „ex + dūcere, herausführen“ → *ēdūcere* |
+| Bedeutung im Satz | auswählen | `language-task` `choice` in der deutschen Übersetzung | *bellum gerit* → „er führt Krieg“ (nicht „trägt“) |
+| Bedeutung erschließen | anwenden | `language-task` `write`, `direction: to-source` | *audītor* → „Zuhörer“ |
+- Falsche Antworten: jede Option hat ein `info` mit dem Grund, jede `language-task` 1–3 `mistakes` mit der Regel (z. B. „ad- passt sich an: ad + f → aff“).
+
+**Seiten (Engagement)**
+1. aussprache – Einstieg: „Wie sprichst du *Cicero* aus?“ (Wahl, Auflösung mit c = k). Wechsel: Lautregeln (Tabelle) → Silben trennen (Aufgabe) → Paenultima-Regel (Beispielbox) → Übungen. Belohnung: „Du kannst jedes Wort mit Längenzeichen richtig betonen“; Baum: die Wurzel klingt (*capere*). 
+2. vokabeln-lernen – Einstieg: Welche Angabe fehlt auf dieser Vokabelkarte? Wechsel: Karte lesen → Lernangaben je Wortart (vocabulary) → Karteikasten (ordnen). Belohnung: eigene vollständige Karte; Baum: erste Blätter (capere, dux).
+3. wortarten – Einstieg: Welches Wort ist kein Verb? Wechsel: Blattfarben-Tabelle → Merkmale an der Lernangabe → zuordnen. Belohnung: alle Blätter gefärbt.
+4. wortfamilien-und-sachfelder – Einstieg: Welche zwei Wörter sind verwandt? (*liber*/*līber* als Falle). Wechsel: Ast, Feld, Sachfeld unterscheiden → sortieren. Belohnung: erste Äste (*capere*, *amāre*).
+5. lautgesetze – Einstieg: Warum heißt es *afferre* und nicht *adferre*? (aussprechen lassen). Wechsel: drei Gesetze mit je einem Paar → benennen → umkehren. Belohnung: Kapitel-Rückblick, ganzer Baum Kapitel 1.
+6. praefixe – Einstieg: *ab-īre* und *ad-īre*: wohin geht man? Wechsel: Präfix-Tabelle → zerlegen → bauen → Bedeutungsverschiebung (*incipere* „anfangen“). Belohnung: neue Zweige an *capere* und *dūcere*.
+7. bedeutung-im-kontext – Einstieg: „Er trägt Krieg“ – klingt das richtig? Wechsel: Bedeutungsfächer (Tabelle) → Signalwörter → im Satz wählen. Belohnung: Kapitel-Rückblick.
+8. suffixe – Einstieg: *capiō* oder *captiō* – welches ist ein Ding? Wechsel: vier Suffixe (Tabelle) → Grundwort finden über die 4. Stammform → bilden. Belohnung: Zweige nach oben.
+9. unbekannte-woerter – Einstieg: ein nie gesehenes Wort (*inimīcus*) deuten. Wechsel: drei Schritte (ordnen) → anwenden → im Satz prüfen. Belohnung: der ganze Baum, Rückblick über die App.
+- Geschichte: keine (Creator); der Baum zeigt, wo die App steht und was als Nächstes wächst; jede Seite endet mit „Als Nächstes wächst …“.
+
+**Voraussetzungen außerhalb der App**: keine Wiederholungsseite, kein Link nötig (s. Notes).
+
+**Ein späteres Kapitel** fügt einen Ordner unter `src/` mit `chapter.yaml` an, nimmt die Baum-Vorlage und lässt einen neuen Teil wachsen.
 
 ## Code
 
