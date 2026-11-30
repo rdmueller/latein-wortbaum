@@ -308,9 +308,40 @@ Keine Wiederholungsseiten, kein `ahead` (alle `requires` stehen auf früheren Se
 
 ### Entry draft
 
-<!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
+Entwurf; `grades` (guess): Latein als 2. Fremdsprache beginnt in Klasse 6 (BY) oder 7 (HE, NW), Kapitel 1 = 1.–2. Lernjahr. Der Creator entscheidet. `commit` folgt nach dem Veröffentlichen.
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Der Wortbaum: Latein-Wörter lernen und verstehen"
+subject: latein
+grades: [6, 7]
+summary: >-
+  Lateinische Wörter sind gebaut wie ein Baum. Du lernst, Wörter richtig zu lesen und nach der Paenultima-Regel zu
+  betonen, Vokabeln mit allen Lernangaben zu lernen und mit dem Karteikasten zu wiederholen, Wortarten zu erkennen,
+  Wörter nach Wortfamilien, Wortfeldern und Sachfeldern zu ordnen und veränderte Wurzeln wiederzufinden
+  (Assimilation, Vokalschwächung, Rhotazismus). Ein Wortbaum wächst von Seite zu Seite mit.
+url: https://rdmueller.github.io/latein-wortbaum/
+keywords:
+  - Latein Wortschatz lernen
+  - Betonung Latein
+  - Paenultima-Regel
+  - Vokabeln lernen
+  - Wortarten
+  - Wortfamilie
+  - Lautgesetze
+  - Wortbildung
+strand: latein/wortschatz
+creator:
+  name: Ralf D. Müller
+  url: https://github.com/rdmueller
+source: https://github.com/rdmueller/latein-wortbaum
+commit: <volle Commit-ID von main nach dem Veröffentlichen>
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
