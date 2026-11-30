@@ -83,14 +83,14 @@ function tree(page) {
     const sOp = hi.has("sapling-root") ? 1 : 0.6;
     parts.push(
       `<g opacity="${sOp}"><path d="M520 378 q-24 18 -54 24 M520 378 q24 18 54 24" stroke="#7a5230" stroke-width="5" fill="none"/>` +
-        `<text x="520" y="${ROOT_Y}" text-anchor="middle">dūc- · duc- · duct-</text></g>`,
+        `<text x="520" y="${ROOT_Y}" text-anchor="middle"${hi.has("sapling-root") ? ' font-weight="bold"' : ""}>dūc- · duc- · duct-</text></g>`,
     );
     parts.push(`<rect x="510" y="262" width="20" height="116" fill="#7a5230" rx="3"/>`);
   }
   parts.push(...branches, ...bodies);
   for (const lab of page.labels ?? [])
     parts.push(
-      `<text x="${lab.x}" y="${lab.y}" text-anchor="middle" fill="#3b3b3b"${lab.bold ? ' font-weight="bold"' : ""}>${esc(lab.text)}</text>`,
+      `<text x="${lab.x}" y="${lab.y}" text-anchor="middle" fill="#3b3b3b"${lab.size ? ` font-size="${lab.size}"` : ""}${lab.bold ? ' font-weight="bold"' : ""}>${esc(lab.text)}</text>`,
     );
   if (page.classes) {
     const spots = [
@@ -113,7 +113,7 @@ function tree(page) {
   const dim = page.show.some((id) => !hi.has(id));
   if (dim)
     parts.push(
-      `<g font-size="22"><rect x="14" y="${page.classes ? 554 : 464}" width="32" height="20" rx="4" fill="#e3efd9" stroke="#4c7a3c" opacity="0.35"/><text x="54" y="${page.classes ? 571 : 481}">blass: schon da · kräftig: neu</text></g>`,
+      `<g font-size="22"><rect x="14" y="${page.classes ? 554 : 464}" width="32" height="20" rx="4" fill="#e3efd9" stroke="#4c7a3c" opacity="0.35"/><text x="54" y="${page.classes ? 571 : 481}">${esc(page.dimNote ?? "blass: schon da · kräftig: neu")}</text></g>`,
     );
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${page.viewBox ?? `0 0 ${W} ${H}`}" font-family="system-ui, sans-serif" font-size="24" fill="#1f1f1f" role="img">\n<title>${esc(page.title)}</title>\n${parts.join("\n")}\n</svg>\n`;
 }
@@ -189,12 +189,13 @@ const PAGES = {
   },
   "bedeutung-im-kontext": {
     title: "Der Wortbaum: Ein Blatt, viele Bedeutungen",
-    show: [...ALL_CAP.filter((x) => x !== "captio"), ...ALL_DUC],
+    show: [...ALL_CAP.filter((x) => x !== "captio"), "ducere", "dux", "ductor"],
     hi: ["capere"],
     split: ["accipere", "recipere", "incipere", "educere", "adducere"],
     classes: true,
     sapling: true,
-    labels: [{ x: 200, y: 22, text: "fassen · nehmen · fangen · erobern", bold: true }],
+    labels: [{ x: 300, y: 26, text: "fassen · nehmen · fangen · erobern", bold: true, size: 28 }],
+    dimNote: "blass: schon da · kräftig: das Blatt dieser Seite",
   },
   "kapitel-2": {
     title: "Der Wortbaum nach Kapitel 2",

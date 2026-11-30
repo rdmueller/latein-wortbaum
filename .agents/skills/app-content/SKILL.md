@@ -172,3 +172,8 @@ getippt. Jede falsche Option hat ein `info` mit Grund, jede `language-task` 1–
 - Präfix-Tabellen nennen die Lautumgebung der Kurzformen (*ē-* vor b, d, g, l, m, n, r, v; *ā-* vor m, v; *im-*, *com-* vor b, m, p), sonst raten Lernende *exvocāre* (Fehler aus dem Lernenden-Check).
 - Etiketten wie „(Verb)“ in Optionen verraten die Lösung, wenn der Text die Regel nach Wortart erklärt (Fehler: Aufgabe zu *in-* als Verneinung).
 - Die richtige Option ist nicht die längste (Fehler: „herangehen, auf etwas zugehen“).
+- Eine Abschnittsüberschrift verrät keine Antwort (Fehler: „Krieg tragen?“ über der Frage nach *bellum gerere*).
+- Hinweise in Vokabelblöcken nehmen keine Übung vorweg (Fehler: „ā, ab – mit petere: jemanden um etwas bitten“ löste zwei Aufgaben).
+- Ablenker einer Auswahl sind auch im Deutschen falsch; ein Ablenker, der einen sinnvollen deutschen Satz ergibt, ist eine zweite richtige Antwort (Fehler: „Der Soldat pflegt Waffen“).
+- Jedes lateinische Wort einer Übung steht mit Bedeutung auf derselben Seite, Formen außer Nominativ und Akkusativ mit Übersetzung (*gladiō*: mit dem Schwert).
+- Die Legende passt zur Seite: Wo kräftig nicht „neu“ heißt, sagt sie, was kräftig bedeutet (`dimNote` in `scripts/wortbaum.mjs`).
