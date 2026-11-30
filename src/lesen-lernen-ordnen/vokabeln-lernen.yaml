@@ -1,0 +1,188 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vokabeln lernen
+description: "Vokabeln mit allen Lernangaben lernen und mit dem Karteikasten regelmäßig wiederholen."
+competencies: [vokabeln-lernen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was gehört auf eine Vokabelkarte?
+    blocks:
+      - type: text
+        text: |
+          Du kannst lateinische Wörter jetzt lesen und betonen. Nun wachsen an deinem Wortbaum die ersten Blätter:
+          Vokabeln. Am Ende dieser Seite weißt du, was du zu jeder Vokabel lernen musst und wie du sie so wiederholst,
+          dass sie im Kopf bleiben.
+      - type: single-choice
+        id: angabe-karte
+        text: "Auf einer Vokabelkarte steht nur: dux – Anführer. Was fehlt?"
+        options:
+          - text: Die Angaben, wie das Wort in anderen Formen aussieht und welches Geschlecht es hat
+            correct: true
+            info: "Aus dux allein kannst du nicht ablesen, wie das Wort in anderen Formen heißt. Deshalb gehören solche Angaben auf die Karte."
+          - text: Ein deutscher Satz mit dem Wort Anführer
+            correct: false
+            info: "Ein Beispielsatz kann helfen, gehört aber nicht zu den Angaben, die du lernen musst."
+          - text: Die Betonung des Wortes
+            correct: false
+            info: "dux hat nur eine Silbe. Die Betonung ergibt sich bei jedem Wort aus der Paenultima-Regel."
+        explanation: "Zu dux gehören der Genitiv ducis und das Geschlecht m. (männlich). Beides kannst du nicht raten."
+  - type: section
+    id: lernangaben
+    title: Jede Wortart hat ihre Lernangaben
+    blocks:
+      - type: definition
+        term: Lernangabe
+        explanation: Die Formen und Angaben, die im Vokabelverzeichnis neben einem Wort stehen und die du mit ihm zusammen lernst.
+      - type: vocabulary
+        caption: Die ersten Blätter deines Wortbaums
+        languages: { source: de, target: la }
+        entries:
+          - target: capere
+            forms: [capiō, cēpī, captum]
+            source: fassen, nehmen
+            note: "Verb: Infinitiv und Stammformen"
+          - target: laudāre
+            forms: [laudō, laudāvī, laudātum]
+            source: loben
+            note: "Verb: Infinitiv und Stammformen"
+          - target: dux
+            forms: [ducis]
+            gender: m
+            source: Anführer
+            note: "Substantiv: Genitiv und Geschlecht"
+          - target: porta
+            forms: [portae]
+            gender: f
+            source: Tor
+            note: "Substantiv: Genitiv und Geschlecht"
+          - target: templum
+            forms: [templī]
+            gender: n
+            source: Tempel
+            note: "Substantiv: Genitiv und Geschlecht"
+          - target: magnus
+            forms: [magna, magnum]
+            source: groß
+            note: "Adjektiv: drei Endungen"
+          - target: bene
+            source: gut (wie etwas geschieht)
+            note: Ändert sich nie, also nur das Wort
+      - type: text
+        text: |
+          Ein **Substantiv** lernst du mit dem Genitiv und dem Geschlecht: m. (männlich), f. (weiblich), n. (sächlich).
+          Ein **Verb** lernst du mit seinen Stammformen. Ein **Adjektiv** lernst du mit drei Endungen, je eine für jedes
+          Geschlecht. Wozu du diese Formen brauchst, lernst du später in der Formenlehre. Lerne sie von Anfang an mit,
+          dann musst du nie nachlernen.
+      - type: definition
+        term: Stammformen
+        explanation: Die Formen eines Verbs, aus denen sich alle anderen bilden lassen. Im Vokabelverzeichnis stehen sie hinter dem Infinitiv.
+      - type: figure
+        image: images/baum-vokabeln-lernen.svg
+        alt: |
+          Der Wortbaum mit den Blättern capere und dux, beide hervorgehoben. Blass daneben die Blätter captivus und
+          ducere. Rechts steht ein zweiter, kleiner Baum mit der Wurzel dūc-, duct-.
+        caption: Die ersten Blätter wachsen. Jedes Blatt ist eine Vokabel mit allen Lernangaben.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+  - type: section
+    id: karteikasten
+    title: So bleiben Vokabeln im Kopf
+    blocks:
+      - type: text
+        text: |
+          Dein Kopf vergisst, was du nur einmal lernst. Er behält, was du oft und verteilt wiederholst. Dabei hilft ein
+          Karteikasten mit fünf Fächern: Vorn steht die lateinische Vokabel, hinten die Bedeutung.
+      - type: example
+        title: Der Karteikasten mit fünf Fächern
+        blocks:
+          - type: text
+            text: |
+              - Jede neue Karte kommt in Fach 1. Fach 1 wiederholst du jeden Tag.
+              - Wusstest du eine Karte, wandert sie ein Fach weiter nach hinten.
+              - Wusstest du sie nicht, muss sie zurück in Fach 1, egal wo sie war.
+              - Je weiter hinten das Fach, desto seltener wiederholst du es.
+              - Lies jede Vokabel laut und richtig betont, mit allen Lernangaben.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: language-task
+        id: angabe-ergaenzen
+        languages: { source: de, target: la }
+        mode: gap
+        form: { accents: ok }
+        task: "Ergänze die fehlende Lernangabe. Längenzeichen musst du nicht tippen."
+        items:
+          - source: Anführer
+            target: "dux, [ducis] m."
+            mistakes:
+              - answer: duxis
+                message: "Der Genitiv lässt sich nicht raten. Schau in die Vokabeln oben."
+          - source: Tor
+            target: "porta, [portae] f."
+          - source: Tempel
+            target: "templum, templī, [n.]"
+            mistakes:
+              - answer: m.
+                message: "templum ist sächlich. Für sächlich steht die Abkürzung für neutrum."
+          - source: fassen, nehmen
+            target: "capere, capiō, [cēpī], captum"
+          - source: groß
+            target: "magnus, [magna], magnum"
+        explanation: "dux, ducis m. · porta, portae f. · templum, templī n. · capere, capiō, cēpī, captum · magnus, magna, magnum"
+      - type: multiple-choice
+        id: angabe-vollstaendig
+        text: Welche Vokabelkarten sind vollständig?
+        options:
+          - text: "amīcus, amīcī m. – Freund"
+            correct: true
+            info: "Substantiv mit Genitiv und Geschlecht: vollständig."
+          - text: "fēmina – Frau"
+            correct: false
+            info: "fēmina ist ein Substantiv. Es fehlen der Genitiv und das Geschlecht."
+          - text: "vocāre, vocō, vocāvī, vocātum – rufen"
+            correct: true
+            info: "Verb mit Infinitiv und Stammformen: vollständig."
+          - text: "bonus – gut"
+            correct: false
+            info: "bonus ist ein Adjektiv. Es fehlen die Endungen für die beiden anderen Geschlechter."
+          - text: "vidēre, videō – sehen"
+            correct: false
+            info: "Bei diesem Verb fehlen zwei Stammformen."
+        explanation: "Vollständig ist eine Karte, wenn alle Lernangaben ihrer Wortart dastehen: Genitiv und Geschlecht, Stammformen oder drei Endungen."
+      - type: ordering
+        id: karteikasten-schritte
+        text: Wie arbeitest du mit einer Karte aus dem Karteikasten? Bring die Schritte in die richtige Reihenfolge.
+        items:
+          - Die lateinische Seite laut und richtig betont lesen.
+          - Bedeutung und Lernangaben aus dem Kopf sagen.
+          - Die Karte umdrehen und vergleichen.
+          - Die Karte ins nächste Fach stellen oder zurück in Fach 1.
+        explanation: Erst aus dem Kopf antworten, dann prüfen. Nur so merkst du, was du wirklich weißt.
+      - type: single-choice
+        id: karteikasten-fach
+        text: Eine Karte aus Fach 3 wusstest du heute nicht. Wohin kommt sie?
+        options:
+          - text: Zurück in Fach 1
+            correct: true
+            info: "Was du nicht wusstest, wiederholst du wieder täglich, bis es sitzt."
+          - text: In Fach 4
+            correct: false
+            info: "Ein Fach weiter kommt eine Karte nur, wenn du sie wusstest."
+          - text: Sie bleibt in Fach 3
+            correct: false
+            info: "Dann würdest du sie zu selten wiederholen und wieder vergessen."
+        explanation: Eine vergessene Vokabel beginnt im Karteikasten von vorn.
+      - type: true-false
+        id: lernen-verteilt
+        text: "Wer 40 Vokabeln am Abend vor dem Test auf einmal lernt, behält sie länger als jemand, der jeden Tag fünf lernt."
+        answer: false
+        explanation: Verteiltes Wiederholen hält Wörter länger im Gedächtnis als alles auf einmal kurz vor dem Test.
+  - type: section
+    id: weiter
+    title: Was du jetzt kannst
+    blocks:
+      - type: text
+        text: |
+          An deinem Baum hängen die ersten Blätter, jedes mit allen Lernangaben. Als Nächstes bekommen sie ihre Farben:
+          Du lernst, an der Lernangabe zu erkennen, zu welcher Wortart ein Wort gehört.

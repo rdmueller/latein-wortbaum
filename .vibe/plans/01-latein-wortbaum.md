@@ -251,10 +251,11 @@ Keine Wiederholungsseiten, kein `ahead` (alle `requires` stehen auf früheren Se
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Baum-Vorlage (SVG-Generator aus einer Datei) und Musterseite lesen-lernen-ordnen/aussprache: Lautregeln, Silben trennen, Paenultima-Regel, Baum mit klingender Wurzel, mindestens 4 Übungen (Betonung wählen, Wort ↔ Silbe zuordnen, Regel ordnen, Lautwahr/falsch)
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Seite lesen-lernen-ordnen/vokabeln-lernen: Vokabelkarte mit Lernangaben (vocabulary), Karteikasten, Lernangaben ergänzen (gap), Baum mit ersten Blättern
+      Creator: Musterseite: Ja, freigegeben. Erste Version = nur Kapitel 1 (5-6); Kapitel 2 und 3 als Inkremente increment/7-8 und increment/9-10 erst nach Go. Zusätzlich fachlicher Prüfer als Sub-Agent je Seite bzw. vor dem PR. Nicht mergen.
+- [x] Seite lesen-lernen-ordnen/vokabeln-lernen: Vokabelkarte mit Lernangaben (vocabulary), Karteikasten, Lernangaben ergänzen (gap), Baum mit ersten Blättern
 - [ ] Seite lesen-lernen-ordnen/wortarten: Blattfarben-Tabelle, Merkmale an der Lernangabe, Wortarten zuordnen, Baum mit gefärbten Blättern
 - [ ] Seite lesen-lernen-ordnen/wortfamilien-und-sachfelder: Ast, Wortfeld, Sachfeld unterscheiden und sortieren, Falle liber/līber, Baum mit ersten Ästen
 - [ ] Seite lesen-lernen-ordnen/lautgesetze: Assimilation, Vokalschwächung, Rhotazismus benennen und umkehren; Kapitel-Rückblick mit ganzem Baum von Kapitel 1
