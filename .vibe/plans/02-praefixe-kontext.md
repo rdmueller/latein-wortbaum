@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -36,6 +36,8 @@ Lernende zerlegen zusammengesetzte Verben in Präfix und Grundwort, erschließen
 - Keine Komponente, keine neue Seitenstruktur: Muster des Content-Guides genügen (guess).
 - Präfixe: ab, ad, con, dē, ex/ē, in, prō, re(d) – die acht häufigsten im Grundwortschatz (guess).
 - Mehrdeutige Wörter: *petere*, *colere*, *gerere* als Übungswörter, *capere* als Einstieg am Baum (guess).
+- Branch heißt `increment/7-8` statt `increment/02-praefixe-kontext` (Creator).
+- Lateinische Sätze nur mit eindeutigem Subjekt: kein Satz, in dem zwei Wörter Nominativ und Akkusativ sein können (Creator: *Mīlitēs hostēs petunt* → *Mīles hostem petit*).
 - Entry: `grades: [6, 7, 8, 9]`, summary um Kapitel 2 ergänzt (Creator).
 
 ## Notes
@@ -99,8 +101,9 @@ Lernende zerlegen zusammengesetzte Verben in Präfix und Grundwort, erschließen
 - [x] (skipped: keine neue Komponente und keine interaktive Übung) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Ja – Plan und Content-Methode freigegeben. 8 Präfixe reichen, sub- weglassen. Korrektur: Mīlitēs hostēs petunt ist mehrdeutig, durch eindeutigen Satz ersetzen und alle Sätze auf Nom./Akk.-Doppeldeutigkeit prüfen.
 
 ### Content method
 
@@ -131,7 +134,7 @@ Muster des Content-Guides, keine neue Komponente. Seitenaufbau wie Kapitel 1: `e
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
 - [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
 - [ ] Load skill `lernapps-explainer` and the content guide.
