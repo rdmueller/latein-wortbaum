@@ -152,7 +152,7 @@ Muster des Content-Guides, keine neue Komponente. Seitenaufbau wie Kapitel 1: `e
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
       Creator: Musterseite praefixe: Ja, freigegeben – bedeutung-im-kontext nach diesem Muster. Alle Sätze auf Nom./Akk.-Doppeldeutigkeit prüfen; jede Bedeutung nur in einem Satz mit genau einer Lesart.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
