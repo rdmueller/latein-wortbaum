@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="sans-serif" font-size="13">
+  <title>Skizze: der ganze Wortbaum am Ende der App</title>
+  <rect width="640" height="480" fill="#fff"/>
+  <!-- Wurzel -->
+  <path d="M320 400 q-40 30 -90 40 M320 400 q40 30 90 40 M320 400 v50" stroke="#7a5230" stroke-width="6" fill="none"/>
+  <text x="320" y="470" text-anchor="middle">Wurzel: cap- / cep- / capt-  („Klang der Wurzel“: Lautgesetze)</text>
+  <!-- Stamm -->
+  <rect x="305" y="230" width="30" height="170" fill="#7a5230"/>
+  <text x="345" y="380">Stamm: capere (Kap. 1)</text>
+  <!-- Äste -->
+  <path d="M320 240 L180 150 M320 240 L460 150 M320 230 L320 90" stroke="#7a5230" stroke-width="10" fill="none"/>
+  <text x="90" y="140">Ast Präfixe (Kap. 2)</text>
+  <text x="440" y="140">Ast Suffixe (Kap. 3)</text>
+  <!-- Zweige + Blätter: Farbe = Wortart, Form zusätzlich -->
+  <g>
+    <ellipse cx="140" cy="110" rx="38" ry="14" fill="#cfe8c4" stroke="#2f6b2f"/><text x="140" y="114" text-anchor="middle">ac-cipere</text>
+    <ellipse cx="210" cy="90" rx="38" ry="14" fill="#cfe8c4" stroke="#2f6b2f"/><text x="210" y="94" text-anchor="middle">re-cipere</text>
+    <ellipse cx="120" cy="170" rx="38" ry="14" fill="#cfe8c4" stroke="#2f6b2f"/><text x="120" y="174" text-anchor="middle">in-cipere</text>
+    <rect x="430" y="80" width="80" height="26" rx="4" fill="#f6e3b4" stroke="#8a6a12"/><text x="470" y="98" text-anchor="middle">capt-īvus</text>
+    <rect x="510" y="120" width="96" height="26" rx="4" fill="#f9d0c4" stroke="#8a2f12"/><text x="558" y="138" text-anchor="middle">captīv-itās</text>
+    <rect x="440" y="170" width="80" height="26" rx="4" fill="#f9d0c4" stroke="#8a2f12"/><text x="480" y="188" text-anchor="middle">capt-iō</text>
+    <ellipse cx="320" cy="70" rx="40" ry="14" fill="#cfe8c4" stroke="#2f6b2f"/><text x="320" y="74" text-anchor="middle">capere</text>
+  </g>
+  <!-- Legende -->
+  <g font-size="12">
+    <ellipse cx="30" cy="300" rx="14" ry="7" fill="#cfe8c4" stroke="#2f6b2f"/><text x="50" y="304">Verb (rundes Blatt)</text>
+    <rect x="16" y="318" width="28" height="14" rx="3" fill="#f9d0c4" stroke="#8a2f12"/><text x="50" y="330">Substantiv (eckig)</text>
+    <rect x="16" y="342" width="28" height="14" rx="3" fill="#f6e3b4" stroke="#8a6a12"/><text x="50" y="354">Adjektiv (eckig, gelb)</text>
+  </g>
+  <text x="560" y="300" text-anchor="middle">hervorgehoben = wächst</text>
+  <text x="560" y="316" text-anchor="middle">auf dieser Seite, Rest blass</text>
+</svg>

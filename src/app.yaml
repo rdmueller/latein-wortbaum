@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: latein/wortschatz
+title: "Der Wortbaum: Latein-Wörter lernen und verstehen"
+intro: |
+  Lateinische Wörter sind gebaut wie ein Baum: Aus einer Wurzel wachsen Äste und Zweige. Du lernst, Wörter richtig
+  zu lesen und zu betonen, Vokabeln mit allen Angaben zu lernen, ihre Wortart zu erkennen, sie nach Familien und
+  Feldern zu ordnen und veränderte Wurzeln wiederzufinden.
+  Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
+languages: [de]
+chapters: [lesen-lernen-ordnen]
+sources:
+  - title: Lateinische Aussprache (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Lateinische_Aussprache
+  - title: Wiktionary (Längen und Bedeutungen der lateinischen Wörter)
+    url: https://en.wiktionary.org/wiki/Wiktionary:Main_Page

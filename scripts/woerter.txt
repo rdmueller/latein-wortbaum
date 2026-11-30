@@ -1,0 +1,114 @@
+# Lateinische Lemmata der App, Längen geprüft auf en.wiktionary.org (Kopf {{la-…}}), Stand 30.11.2026.
+# Form: Lemma (Lernangabe) – Bedeutung in der App
+amīcus, amīcī m. – Freund
+amīca, amīcae f. – Freundin
+amāre, amō, amāvī, amātum – lieben
+amor, amōris m. – Liebe
+amīcitia, amīcitiae f. – Freundschaft
+inimīcus, inimīcī m. – Feind (persönlicher)
+dominus, dominī m. – Herr
+puella, puellae f. – Mädchen
+fenestra, fenestrae f. – Fenster
+fēmina, fēminae f. – Frau
+Rōmānus, Rōmāna, Rōmānum – römisch
+Rōma, Rōmae f. – Rom
+Cicerō, Cicerōnis m. – Cicero
+Caesar, Caesaris m. – Caesar
+magister, magistrī m. – Lehrer
+fīlius, fīliī m. – Sohn
+caelum, caelī n. – Himmel
+aqua, aquae f. – Wasser
+legere, legō, lēgī, lēctum – lesen
+lēctor, lēctōris m. – Leser, Vorleser
+audīre, audiō, audīvī, audītum – hören
+audītor, audītōris m. – Zuhörer
+vidēre, videō, vīdī, vīsum – sehen
+spectāre, spectō, spectāvī, spectātum – betrachten
+cernere, cernō, crēvī, crētum – erkennen, wahrnehmen
+laudāre, laudō, laudāvī, laudātum – loben
+vocāre, vocō, vocāvī, vocātum – rufen
+convocāre – zusammenrufen
+dīcere, dīcō, dīxī, dictum – sagen
+narrāre, narrō, narrāvī, narrātum – erzählen
+clāmāre, clāmō, clāmāvī, clāmātum – rufen, schreien
+dux, ducis m. – Anführer
+dūcere, dūcō, dūxī, ductum – führen
+ductor, ductōris m. – Anführer, Führer
+addūcere, abdūcere, ēdūcere, redūcere, condūcere, prōdūcere – heranführen, wegführen, herausführen, zurückführen, zusammenführen, vorführen
+capere, capiō, cēpī, captum – fassen, nehmen, fangen, erobern
+accipere, accipiō, accēpī, acceptum – annehmen, empfangen
+recipere, recipiō, recēpī, receptum – zurücknehmen, aufnehmen
+excipere, excipiō, excēpī, exceptum – herausnehmen, aufnehmen
+incipere, incipiō, incēpī, inceptum – anfangen
+captīvus, captīva, captīvum – gefangen; captīvus m. – Gefangener
+captīvitās, captīvitātis f. – Gefangenschaft
+captiō, captiōnis f. – das Fangen, Täuschung
+porta, portae f. – Tor
+portāre, portō, portāvī, portātum – tragen
+templum, templī n. – Tempel
+nox, noctis f. – Nacht
+vōx, vōcis f. – Stimme
+servus, servī m. – Sklave, Diener
+magnus, magna, magnum – groß
+bonus, bona, bonum – gut
+līber, lībera, līberum – frei
+līberī, līberōrum m. – Kinder
+liber, librī m. – Buch
+ego, tū, nōs – ich, du, wir
+bene – gut (Adverb); saepe – oft; diū – lange
+in, ad, ex, sine – in, zu, aus, ohne
+et, sed, nam – und, aber, denn
+bellum, bellī n. – Krieg
+mīles, mīlitis m. – Soldat
+arma, armōrum n. – Waffen
+pugnāre, pugnō, pugnāvī, pugnātum – kämpfen
+hostis, hostis m. – Feind (im Krieg)
+domus, domūs f. – Haus
+ātrium, ātriī n. – Atrium, Halle
+mēnsa, mēnsae f. – Tisch
+habitāre, habitō, habitāvī, habitātum – wohnen
+ferre, ferō, tulī, lātum – tragen, bringen
+afferre, afferō, attulī, allātum – herbeibringen
+īnferre, īnferō, intulī, illātum – hineintragen
+pōnere, pōnō, posuī, positum – setzen, stellen, legen
+impōnere – hineinlegen, auferlegen; dēpōnere – ablegen
+facere, faciō, fēcī, factum – machen, tun
+efficere, efficiō, effēcī, effectum – bewirken, herstellen
+tenēre, teneō, tenuī, tentum – halten
+retinēre, retineō, retinuī, retentum – zurückhalten, festhalten
+genus, generis n. – Art, Geschlecht
+flōs, flōris m. – Blume
+mōs, mōris m. – Sitte
+abīre, adīre, exīre, redīre – weggehen, herangehen, hinausgehen, zurückgehen
+adesse, adsum – da sein, helfen
+īnfēlīx, īnfēlīcis – unglücklich
+iniūria, iniūriae f. – Unrecht
+petere, petō, petīvī, petītum – aufsuchen, erstreben, bitten, angreifen
+colere, colō, coluī, cultum – bebauen, pflegen, verehren
+gerere, gerō, gessī, gestum – tragen, ausführen, führen
+pāx, pācis f. – Frieden
+ager, agrī m. – Acker, Feld
+deus, deī m. – Gott
+victor, victōris m. – Sieger; vincere, vincō, vīcī, victum – siegen
+lībertās, lībertātis f. – Freiheit
+cīvitās, cīvitātis f. – Gemeinde, Staat; cīvis, cīvis m. – Bürger
+celeritās, celeritātis f. – Schnelligkeit; celer, celeris, celere – schnell
+ōrātiō, ōrātiōnis f. – Rede; ōrāre, ōrō, ōrāvī, ōrātum – bitten, reden
+āctiō, āctiōnis f. – Handlung; agere, agō, ēgī, āctum – handeln, treiben
+glōriōsus – ruhmreich; glōria, glōriae f. – Ruhm
+perīculōsus – gefährlich; perīculum, perīculī n. – Gefahr
+studiōsus – eifrig; studium, studiī n. – Eifer
+fōrmōsus – schön; fōrma, fōrmae f. – Gestalt, Schönheit
+fāmōsus – berühmt; fāma, fāmae f. – Ruf, Gerücht
+vēritās, vēritātis f. – Wahrheit; vērus – wahr
+nāvigātiō, nāvigātiōnis f. – Seefahrt; nāvigāre – segeln, zur See fahren
+poena, poenae f. – Strafe
+schola, scholae f. – Schule
+rosa, rosae f. – Rose
+incautus, incauta, incautum – unvorsichtig
+aurum, aurī n. – Gold
+taberna, tabernae f. – Laden, Gasthaus
+ancilla, ancillae f. – Magd, Dienerin
+sagitta, sagittae f. – Pfeil
+cēna, cēnae f. – Mahlzeit
+deus, deī m. – Gott (zwei Silben)

@@ -1,0 +1,139 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Lautgesetze
+description: "Assimilation, Vokalschwächung und Rhotazismus erkennen: der Klang der Wurzel."
+competencies: [lautgesetze]
+blocks:
+  - type: section
+    id: einstieg
+    title: Warum klingt die Wurzel anders?
+    blocks:
+      - type: text
+        text: |
+          Du kannst Wörter nach Wortfamilien ordnen. Manchmal ist ein Familienmitglied aber schwer zu erkennen, weil
+          sich sein Klang verändert hat. Am Ende dieser Seite erkennst du drei solche Lautgesetze und findest die
+          Wurzel trotzdem.
+      - type: single-choice
+        id: laut-afferre
+        text: "Aus ad (heran) und ferre (bringen) wird afferre (herbeibringen). Warum steht dort kein d?"
+        options:
+          - text: Das d hat sich dem f angeglichen, weil ff leichter zu sprechen ist als df.
+            correct: true
+            info: "Sprich adferre und afferre laut: Beim zweiten muss die Zunge nicht springen."
+          - text: af- ist eine eigene Vorsilbe mit einer anderen Bedeutung.
+            correct: false
+            info: "afferre heißt herbeibringen. Die Bedeutung heran kommt von ad, nur der Klang hat sich verändert."
+          - text: Ein Schreibfehler, der sich durchgesetzt hat.
+            correct: false
+            info: "Die Römer haben so gesprochen. Die Schreibung zeigt meistens, wie das Wort klang."
+        explanation: "Das d hat sich an das folgende f angepasst. So etwas heißt Assimilation."
+  - type: section
+    id: gesetze
+    title: Drei Lautgesetze
+    blocks:
+      - type: definition
+        term: Assimilation
+        explanation: Ein Konsonant gleicht sich dem folgenden Konsonanten an, ganz oder teilweise.
+      - type: definition
+        term: Vokalschwächung
+        explanation: Ein kurzer Vokal im Wortinneren wird nach einer Vorsilbe oft zu i.
+      - type: definition
+        term: Rhotazismus
+        explanation: In alter Zeit wurde ein s zwischen zwei Vokalen zu r. Deshalb wechseln manche Wörter zwischen s und r.
+      - type: table
+        caption: So verändert sich der Klang
+        header: [Gesetz und was passiert, Beispiel]
+        rows:
+          - ["**Assimilation**: d wird vor f zu f", "*afferre* aus *ad* + *ferre*"]
+          - ["**Vokalschwächung**: kurzes e wird zu i", "*retinēre* aus *re* + *tenēre*"]
+          - ["**Rhotazismus**: altes s zwischen Vokalen wurde r", "*genus, generis* (Art); *flōs, flōris* (Blume)"]
+      - type: text
+        text: |
+          Beim Rhotazismus siehst du das r in der Lernangabe: Der Genitiv hat nach dem alten s noch einen Vokal. In
+          der ersten Form der Lernangabe (*genus*, *flōs*) steht das s am Ende und bleibt. Jüngere Wörter wie *rosa* haben das s
+          behalten.
+      - type: figure
+        image: images/baum-lautgesetze.svg
+        alt: |
+          Der Wortbaum der Familie capere. Ein neues Blatt ac-cipere ist hervorgehoben, darüber steht ad + capere.
+          Die Wurzel ist beschriftet mit cap- → cip- (ac-cipere). Daneben blass die Familie dūcere.
+        caption: |
+          In *ac-cipere* (annehmen) wirken zwei Gesetze: Das d von *ad* gleicht sich dem c an, und das kurze a von
+          *capere* wird zu i. Die Wurzel *cap-* klingt jetzt *cip-*, gehört aber zur selben Familie.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: laut-benennen
+        text: Welches Lautgesetz wirkt hier? Ordne zu.
+        pairs:
+          - left: "in + pōnere → impōnere (hineinlegen)"
+            right: Assimilation
+          - left: "in + capere → incipere (anfangen)"
+            right: Vokalschwächung
+          - left: "mōs, mōris (Sitte)"
+            right: Rhotazismus
+        distractors: [Paenultima-Regel]
+        explanation: "impōnere: n gleicht sich dem p an und wird m. incipere: das a von capere wird zu i. mōris: das alte s zwischen Vokalen wurde r."
+      - type: language-task
+        id: laut-grundwort
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        task: "Welches Verb ohne Vorsilbe steckt darin? Schreibe seinen Infinitiv. Längenzeichen musst du nicht tippen."
+        items:
+          - cue: "efficere (bewirken), aus ex und einem Verb"
+            target: facere
+            mistakes:
+              - answer: ficere
+                message: "fic- ist der geschwächte Kern. Wie klang er, bevor eine Vorsilbe davorkam?"
+          - cue: "excipere (aufnehmen)"
+            target: capere
+            mistakes:
+              - answer: cipere
+                message: "cip- ist der geschwächte Kern. Das i war vorher ein a."
+          - cue: "recipere (aufnehmen)"
+            target: capere
+            mistakes:
+              - answer: cipere
+                message: "cip- ist der geschwächte Kern. Das i war vorher ein a."
+        explanation: "efficere kommt von ex + facere: Das x gleicht sich dem f an, das a wird zu i. excipere und recipere kommen von capere."
+      - type: single-choice
+        id: laut-corpus
+        text: "Die Lernangabe von Körper lautet corpus, corporis n. Warum steht im Genitiv ein r?"
+        options:
+          - text: Das s stand dort zwischen zwei Vokalen und wurde zu r.
+            correct: true
+            info: "Rhotazismus: Nach dem alten s folgt im Genitiv ein Vokal, also wurde es zu r."
+          - text: corporis ist ein anderes Wort als corpus.
+            correct: false
+            info: "Beide Formen stehen in einer Lernangabe. Es ist dasselbe Wort."
+          - text: Das d von ad hat sich angeglichen.
+            correct: false
+            info: "In corpus steckt keine Vorsilbe ad. Angleichung betrifft Konsonanten, die aufeinandertreffen."
+        explanation: "corpus, corporis zeigt den Rhotazismus wie genus, generis."
+      - type: true-false
+        id: laut-vokal
+        text: "In afferre wirkt eine Vokalschwächung."
+        answer: false
+        explanation: "In afferre (ad + ferre) ändert sich kein Vokal, nur das d wird zu f. Das ist Assimilation. Vokalschwächung betrifft Vokale."
+  - type: section
+    id: weiter
+    title: Dein Baum am Ende von „Lesen, lernen, ordnen“
+    blocks:
+      - type: figure
+        image: images/baum-kapitel-1.svg
+        alt: |
+          Der Wortbaum am Ende dieses Teils. Der große Baum der Familie capere mit den Blättern capere, ac-cipere, captīvus
+          und captīvitās. Der kleine Baum der Familie dūcere mit dūcere, dux und ductor. Die Blätter sind nach Wortart
+          gefärbt und geformt, unten eine Legende.
+        caption: So weit ist dein Wortbaum gewachsen.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Du kannst jetzt lateinische Wörter richtig lesen und betonen, Vokabeln mit allen Lernangaben lernen, ihre
+          Wortart erkennen, sie nach Familien und Feldern ordnen und veränderte Wurzeln wiederfinden. Später wachsen
+          an deinem Baum neue Zweige: Vorsilben und Nachsilben, die aus einem Wort viele machen.

@@ -1,0 +1,166 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wortfamilien und Sachfelder
+description: "Vokabeln nach Wortfamilien, Wortfeldern und Sachfeldern ordnen."
+competencies: [wortfelder-und-sachfelder]
+blocks:
+  - type: section
+    id: einstieg
+    title: Welche Wörter sind verwandt?
+    blocks:
+      - type: text
+        text: |
+          Du erkennst jetzt die Wortart eines Wortes. Nun siehst du, welche Blätter an einem Baum zusammenhängen: Wörter
+          einer Familie. Am Ende kannst du Vokabeln auf drei Arten ordnen und so leichter lernen.
+      - type: single-choice
+        id: ordnen-verwandt
+        text: Welche zwei Wörter sind miteinander verwandt?
+        options:
+          - text: "amīcus (Freund) und amor (Liebe)"
+            correct: true
+            info: "Beide sind von amāre (lieben) abgeleitet und haben denselben Kern am-."
+          - text: "liber (Buch) und līber (frei)"
+            correct: false
+            info: "Die beiden klingen fast gleich, haben aber verschiedene Herkunft. Das i ist bei līber lang, bei liber kurz."
+          - text: "bellum (Krieg) und mīles (Soldat)"
+            correct: false
+            info: "Beide haben mit Krieg zu tun, aber sie haben keinen gemeinsamen Kern."
+        explanation: "Verwandte Wörter haben einen gemeinsamen Kern. Gleicher Klang oder dasselbe Thema reichen nicht."
+  - type: section
+    id: ordnen
+    title: Drei Arten, Wörter zu ordnen
+    blocks:
+      - type: definition
+        term: Wurzel
+        explanation: "Der gemeinsame Kern verwandter Wörter, zum Beispiel cap- in capere und captīvus."
+      - type: definition
+        term: Wortfamilie
+        explanation: Wörter mit derselben Wurzel. Sie können verschiedene Wortarten haben.
+      - type: definition
+        term: Wortfeld
+        explanation: Wörter derselben Wortart mit ähnlicher Bedeutung, auch ohne gemeinsame Wurzel.
+      - type: definition
+        term: Sachfeld
+        explanation: Wörter verschiedener Wortarten, die zu einem Thema gehören.
+      - type: table
+        caption: Wortfamilie, Wortfeld und Sachfeld
+        header: [Ordnung, Was verbindet die Wörter?, Beispiel]
+        rows:
+          - [Wortfamilie, dieselbe Wurzel, "*amāre* (lieben), *amīcus* (Freund), *amor* (Liebe)"]
+          - [
+              Wortfeld,
+              ähnliche Bedeutung und dieselbe Wortart,
+              "*vidēre*, *spectāre*, *cernere* (sehen, schauen, erkennen)",
+            ]
+          - [Sachfeld, dasselbe Thema, "*bellum* (Krieg), *mīles* (Soldat), *pugnāre* (kämpfen)"]
+      - type: figure
+        image: images/baum-wortfamilien-und-sachfelder.svg
+        alt: |
+          Zwei Bäume. Der große Baum ist die Familie capere mit den Blättern capere, captīvus und captīvitās. Der kleine
+          Baum ist die Familie dūcere mit den Blättern dūcere, dux und ductor. Unten an jedem Baum steht seine Wurzel:
+          cap-, cēp-, capt- und dūc-, duc-, duct-.
+        caption: Jede Wortfamilie ist ein eigener Baum mit eigener Wurzel. Zur Familie von *capere* gehören *captīvus* und *captīvitās*, zur Familie von *dūcere* („führen“) gehören *dux* und *ductor* („Anführer“).
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: note
+        title: Vorsicht, Scheinverwandte
+        blocks:
+          - type: text
+            text: |
+              Zwei Wörter, die ähnlich klingen, sind nicht automatisch verwandt. Gleicher Klang reicht nicht: Prüfe,
+              ob auch die Bedeutungen zusammenpassen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: domus
+            forms: [domūs]
+            gender: f
+            source: Haus
+          - target: ātrium
+            forms: [ātriī]
+            gender: n
+            source: Halle, Atrium
+          - target: mēnsa
+            forms: [mēnsae]
+            gender: f
+            source: Tisch
+          - target: arma
+            forms: [armōrum]
+            gender: n
+            source: Waffen
+            note: nur Mehrzahl
+          - target: hostis
+            forms: [hostis]
+            gender: m
+            source: Feind
+          - target: schola
+            forms: [scholae]
+            gender: f
+            source: Schule
+          - target: liber
+            forms: [librī]
+            gender: m
+            source: Buch
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: ordnen-art
+        text: Ordne jeder Wortgruppe die Art zu, wie sie geordnet ist.
+        pairs:
+          - left: "dīcere (sagen), narrāre (erzählen), clāmāre (rufen)"
+            right: Wortfeld
+          - left: "amīcus (Freund), amīca (Freundin), amīcitia (Freundschaft)"
+            right: Wortfamilie
+          - left: "domus (Haus), mēnsa (Tisch), habitāre (wohnen)"
+            right: Sachfeld
+        distractors: [Wortart]
+        explanation: "dīcere, narrāre, clāmāre: drei Verben mit ähnlicher Bedeutung. amīcus, amīca, amīcitia: ein Kern amīc-. domus, mēnsa, habitāre: verschiedene Wortarten zum Thema Wohnen."
+      - type: single-choice
+        id: ordnen-familie-vocare
+        text: Welches Wort gehört zur Wortfamilie von vocāre (rufen)?
+        options:
+          - text: "vōx (Stimme)"
+            correct: true
+            info: "vōx und vocāre haben dieselbe Wurzel voc-. Mit der Stimme ruft man."
+          - text: "clāmāre (rufen)"
+            correct: false
+            info: "clāmāre bedeutet fast dasselbe, hat aber eine andere Wurzel. Es gehört zum selben Wortfeld, nicht zur Familie."
+          - text: "vidēre (sehen)"
+            correct: false
+            info: "vidēre beginnt auch mit v, hat aber die Wurzel vid- und eine andere Bedeutung."
+        explanation: "Zur Familie gehört ein Wort mit derselben Wurzel. Dass das o in vōx lang und in vocāre kurz ist, ändert daran nichts."
+      - type: language-task
+        id: ordnen-ergaenzen
+        languages: { source: de, target: la }
+        mode: choice
+        task: Welches Wort passt in die Gruppe?
+        items:
+          - source: Sachfeld Haus
+            target: "domus, ātrium, [mēnsa]"
+            distractors: [[mīles, spectāre]]
+          - source: Sachfeld Krieg
+            target: "bellum, arma, [hostis]"
+            distractors: [[amor, fenestra]]
+          - source: Wortfamilie von amāre (lieben)
+            target: "amīcus, amor, [amīcitia]"
+            distractors: [[arma, mēnsa]]
+          - source: Sachfeld Schule
+            target: "magister, schola, [liber]"
+            distractors: [[hostis, arma]]
+        explanation: "mēnsa (Tisch) gehört ins Haus, hostis (Feind) in den Krieg. amīcitia hat den Kern amīc-. liber (Buch) gehört in die Schule."
+      - type: true-false
+        id: ordnen-dux
+        text: "dux (Anführer) und dūcere (führen) gehören zur selben Wortfamilie, obwohl das u einmal kurz und einmal lang ist."
+        answer: true
+        explanation: "Beide haben die Wurzel duc- und passen in der Bedeutung zusammen: Der Anführer führt. Verschiedene Längen kommen in einer Familie oft vor."
+  - type: section
+    id: weiter
+    title: Was du jetzt kannst
+    blocks:
+      - type: text
+        text: |
+          Jetzt stehen zwei Wortfamilien da, jede als eigener Baum. Du kannst Wörter nach Familie, Wortfeld und
+          Sachfeld ordnen. Als Nächstes hörst du genauer auf den Klang der Wurzel: Warum heißt es *afferre* und nicht
+          *adferre*?
