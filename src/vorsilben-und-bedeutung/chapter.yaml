@@ -2,3 +2,12 @@
 title: Vorsilben und Bedeutung
 summary: Verben in Präfix und Grundwort zerlegen und neue bilden; bei Wörtern mit mehreren Bedeutungen die passende aus dem Satz wählen.
 pages: [praefixe, bedeutung-im-kontext]
+selfAssessment:
+  pages:
+    - exercises:
+        - /vorsilben-und-bedeutung/praefixe/#praefix-bedeutung
+        - /vorsilben-und-bedeutung/praefixe/#praefix-zerlegen
+        - /vorsilben-und-bedeutung/praefixe/#praefix-bauen
+    - exercises:
+        - /vorsilben-und-bedeutung/bedeutung-im-kontext/#kontext-petere
+        - /vorsilben-und-bedeutung/bedeutung-im-kontext/#kontext-schreiben
