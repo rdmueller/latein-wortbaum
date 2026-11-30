@@ -19,10 +19,9 @@ description: Use for any content work in this app - researching, writing, extend
 App: `strand: latein/wortschatz`. Eine Seite je Baustein, Reihenfolge nach `requires`. Keine Wiederholungsseiten,
 kein `ahead`.
 
-Stand: Version 1 enthält nur Kapitel 1 (5-6). Kapitel 2 (7-8) und 3 (9-10) sind geplant und kommen als Inkremente
-auf eigenen Branches (`increment/7-8`, `increment/9-10`), erst nach Go des Creators. Die Bilder dafür erzeugt
-`scripts/wortbaum.mjs` schon (`baum-praefixe.svg`, `baum-bedeutung-im-kontext.svg`, `baum-kapitel-2.svg`,
-`baum-suffixe.svg`, `baum-ganz.svg`).
+Stand: Kapitel 1 (5-6, erste Version) und Kapitel 2 (7-8, Inkrement `increment/7-8`). Kapitel 3 (9-10) ist geplant
+und kommt als Inkrement `increment/9-10`, erst nach Go des Creators. Die Bilder dafür erzeugt `scripts/wortbaum.mjs`
+schon (`baum-suffixe.svg`, `baum-ganz.svg`).
 
 1. Kapitel `lesen-lernen-ordnen` (5-6)
    - `aussprache` – `aussprache-und-betonung`: „Ich kann lateinische Wörter richtig aussprechen und nach der
@@ -35,7 +34,7 @@ auf eigenen Branches (`increment/7-8`, `increment/9-10`), erst nach Go des Creat
      und Sachfeldern ordnen.“
    - `lautgesetze` – `lautgesetze`: „Ich kann Lautveränderungen wie die Assimilation (ad-ferre wird zu afferre), den
      Rhotazismus und die Vokalschwächung erkennen.“
-2. Kapitel `vorsilben-und-bedeutung` (7-8) – geplant
+2. Kapitel `vorsilben-und-bedeutung` (7-8)
    - `praefixe` – `wortbildung-praefixe`: „Ich kann zusammengesetzte Wörter in Präfix und Grundwort zerlegen und so
      ihre Bedeutung erschließen, zum Beispiel ab-ire und ad-esse.“
    - `bedeutung-im-kontext` – `bedeutung-im-kontext`: „Ich kann bei einem Wort mit mehreren Bedeutungen die passende
@@ -55,6 +54,12 @@ auf eigenen Branches (`increment/7-8`, `increment/9-10`), erst nach Go des Creat
 - `wortfamilien-und-sachfelder`: `ordnen-verwandt`, `ordnen-art`, `ordnen-familie-capere`, `ordnen-ergaenzen`,
   `ordnen-liber`
 - `lautgesetze`: `laut-afferre`, `laut-benennen`, `laut-grundwort`, `laut-corpus`, `laut-vokal`
+
+Übungs-ids von Kapitel 2:
+- `praefixe`: `praefix-adire`, `praefix-bedeutung`, `praefix-zerlegen`, `praefix-bauen`, `praefix-in-verneinung`,
+  `praefix-attrahere`
+- `bedeutung-im-kontext`: `kontext-bellum`, `kontext-petere`, `kontext-colere-gerere`, `kontext-schreiben`,
+  `kontext-erste-bedeutung`
 
 Offene Kartenfrage: `vokabeln-lernen` nennt Genitiv, Genus und Stammformen, verlangt aber nichts aus der
 Formenlehre. Die App zeigt sie als feste Teile der Lernangabe und erklärt keine Formen.
@@ -116,12 +121,16 @@ getippt. Jede falsche Option hat ein `info` mit Grund, jede `language-task` 1–
 
 - Der Wortbaum: je Seite eine SVG `src/images/baum-<seite>.svg`, erzeugt von `scripts/wortbaum.mjs` (eine Vorlage,
   ein Datensatz je Seite). Eigene Zeichnung, Lizenz `CC-BY-4.0`.
-- Aufbau: Wurzel *cap- · cep- · capt-* unten, Stamm *capere*, linker Ast Präfixe, rechter Ast Suffixe, zweiter Baum
+- Aufbau: Wurzel *cap- · cēp- · capt-* unten, Stamm *capere*, linker Ast Präfixe, rechter Ast Suffixe, zweiter Baum
   *dūcere* nur ab den Seiten, die ihn brauchen. Blätter tragen das Wort als Text.
 - Wortart: Farbe **und** Form (Verb rund grün, Substantiv eckig rot, Adjektiv gelb mit abgerundeten Ecken), dazu
-  eine Legende unten links in zwei Zeilen (rechts unten liegt das Lizenz-Abzeichen). Nie nur Farbe.
+  eine Legende unten links untereinander, dazu „blass: schon da · kräftig: neu“, wenn blasse Blätter da sind. Unten
+  bleiben 50 px frei für das Lizenz-Abzeichen (Bildhöhe 620 bei 640 Breite). Nie nur Farbe.
 - Schrift 24 im Bild (640 breit), damit sie bei 360 px lesbar bleibt. Die Wurzel-Beschriftung ohne das Wort
   „Wurzel“: *cap- · cēp- · capt-*, ab `lautgesetze` mit *cip-*; zweiter Baum *dūc- · duc- · duct-*.
+- Seiten-Datensätze: `aussprache`, `vokabeln-lernen`, `wortarten`, `wortfamilien-und-sachfelder`, `lautgesetze`,
+  `kapitel-1`, `praefixe` (Label „Präfixe“ an beiden Bäumen), `bedeutung-im-kontext` (Blatt *capere* mit
+  Bedeutungsfächer), `kapitel-2`, `suffixe`, `ganz`.
 - Präfixe und Suffixe stehen im Baum erst ab der Seite getrennt, die sie behandelt (`split` in `scripts/wortbaum.mjs`).
 - Was auf der Seite neu wächst, ist kräftig, der Rest blass (Deckkraft 0,35). Der Baum zeigt die Beispiele der
   Erklärung, nie die Lösung einer Übung.
@@ -159,3 +168,7 @@ getippt. Jede falsche Option hat ein `info` mit Grund, jede `language-task` 1–
 - Verwandte Wörter können verschieden lange Vokale haben (*dux*/*dūcere*); Länge nie als Prüfkriterium für Verwandtschaft nennen.
 - Bei zwei Silben ist immer die erste betont, auch wenn sie lang ist: Zuordnungen zu den Fällen der Paenultima-Regel nur mit eindeutigen Wörtern (*deus*, nicht *Rōma*).
 - Eine Bedeutung je Wort in der ganzen App (*capere* „fassen, nehmen“; *servus* „Sklave, Diener“).
+- Lateinische Sätze lassen genau eine Lesart zu: kein Satz, in dem zwei Wörter Nominativ und Akkusativ sein können (Neutra, -ēs-Plurale der 3. Deklination), und keine zweite Bedeutung des Verbs, die auch Sinn ergibt (Fehler: *Mīlitēs hostēs petunt*; jetzt *Mīles hostem gladiō petit*).
+- Präfix-Tabellen nennen die Lautumgebung der Kurzformen (*ē-* vor b, d, g, l, m, n, r, v; *ā-* vor m, v; *im-*, *com-* vor b, m, p), sonst raten Lernende *exvocāre* (Fehler aus dem Lernenden-Check).
+- Etiketten wie „(Verb)“ in Optionen verraten die Lösung, wenn der Text die Regel nach Wortart erklärt (Fehler: Aufgabe zu *in-* als Verneinung).
+- Die richtige Option ist nicht die längste (Fehler: „herangehen, auf etwas zugehen“).
