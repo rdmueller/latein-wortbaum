@@ -19,6 +19,11 @@ description: Use for any content work in this app - researching, writing, extend
 App: `strand: latein/wortschatz`. Eine Seite je Baustein, Reihenfolge nach `requires`. Keine Wiederholungsseiten,
 kein `ahead`.
 
+Stand: Version 1 enthält nur Kapitel 1 (5-6). Kapitel 2 (7-8) und 3 (9-10) sind geplant und kommen als Inkremente
+auf eigenen Branches (`increment/7-8`, `increment/9-10`), erst nach Go des Creators. Die Bilder dafür erzeugt
+`scripts/wortbaum.mjs` schon (`baum-praefixe.svg`, `baum-bedeutung-im-kontext.svg`, `baum-kapitel-2.svg`,
+`baum-suffixe.svg`, `baum-ganz.svg`).
+
 1. Kapitel `lesen-lernen-ordnen` (5-6)
    - `aussprache` – `aussprache-und-betonung`: „Ich kann lateinische Wörter richtig aussprechen und nach der
      Paenultima-Regel betonen.“
@@ -30,18 +35,26 @@ kein `ahead`.
      und Sachfeldern ordnen.“
    - `lautgesetze` – `lautgesetze`: „Ich kann Lautveränderungen wie die Assimilation (ad-ferre wird zu afferre), den
      Rhotazismus und die Vokalschwächung erkennen.“
-2. Kapitel `vorsilben-und-bedeutung` (7-8)
+2. Kapitel `vorsilben-und-bedeutung` (7-8) – geplant
    - `praefixe` – `wortbildung-praefixe`: „Ich kann zusammengesetzte Wörter in Präfix und Grundwort zerlegen und so
      ihre Bedeutung erschließen, zum Beispiel ab-ire und ad-esse.“
    - `bedeutung-im-kontext` – `bedeutung-im-kontext`: „Ich kann bei einem Wort mit mehreren Bedeutungen die passende
      Bedeutung aus dem Zusammenhang wählen.“
-3. Kapitel `nachsilben-und-neue-woerter` (9-10)
+3. Kapitel `nachsilben-und-neue-woerter` (9-10) – geplant
    - `suffixe` – `wortbildung-suffixe`: „Ich kann abgeleitete Wörter an ihren Suffixen erkennen, zum Beispiel -tor,
      -tas, -io und -osus, und ihre Bedeutung erschließen.“
    - `unbekannte-woerter` – `unbekannte-woerter-erschliessen`: „Ich kann die Bedeutung eines unbekannten Wortes aus
      verwandten Wörtern, der Wortbildung und dem Zusammenhang erschließen.“
 
-Die Übungs-ids stehen in den Seitendateien; jede id beginnt mit dem Kürzel der Seite (`betonung-…`, `angabe-…`).
+Übungs-ids von Kapitel 1 (Präfix je Seite):
+- `aussprache`: `aussprache-cicero`, `betonung-fenestra`, `betonung-zuordnen`, `betonung-schritte`,
+  `betonung-silbe-schreiben`, `aussprache-servus`
+- `vokabeln-lernen`: `angabe-karte`, `angabe-ergaenzen`, `angabe-vollstaendig`, `karteikasten-schritte`,
+  `karteikasten-fach`, `lernen-verteilt`
+- `wortarten`: `wortart-kein-verb`, `wortart-zuordnen`, `wortart-veraenderlich`, `wortart-benennen`, `wortart-bene`
+- `wortfamilien-und-sachfelder`: `ordnen-verwandt`, `ordnen-art`, `ordnen-familie-capere`, `ordnen-ergaenzen`,
+  `ordnen-liber`
+- `lautgesetze`: `laut-afferre`, `laut-benennen`, `laut-grundwort`, `laut-corpus`, `laut-vokal`
 
 Offene Kartenfrage: `vokabeln-lernen` nennt Genitiv, Genus und Stammformen, verlangt aber nichts aus der
 Formenlehre. Die App zeigt sie als feste Teile der Lernangabe und erklärt keine Formen.
@@ -55,8 +68,10 @@ Formenlehre. Die App zeigt sie als feste Teile der Lernangabe und erklärt keine
   2. ein bis zwei Erklärabschnitte mit eigenem Titel, der sagt, was der Abschnitt tut (z. B. `regel`, `beispiele`),
      mit dem Baum-Bild der Seite.
   3. `uebung` – mindestens 4 Übungen, leicht → schwer: erkennen, dann anwenden, dann übertragen.
-  4. `weiter` – ein Satz Rückblick („Das kannst du jetzt …“) und „Als Nächstes wächst …“. Am Kapitelende ein
-     `figure` mit dem ganzen Baum des Kapitels.
+  4. `weiter` (Titel „Was du jetzt kannst“) – ein Satz Rückblick und „Als Nächstes wächst …“. Am Kapitelende
+     (Titel „Dein Baum nach dem ersten Kapitel“) zuerst ein `figure` mit `baum-kapitel-<n>.svg`, dann der Rückblick.
+- Lautgesetze: Assimilation an der eigenen Familie (*ad* + *capere* → *accipere*: Assimilation und
+  Vokalschwächung in einem Wort); Rhotazismus nur an Lernangaben (*genus, generis*), ohne Formenlehre.
 - Länge: höchstens 350 Wörter Lesetext, höchstens 4 Textblöcke in Folge, Bild oder Übung in den ersten 4 Blöcken.
 - Muta cum liquida nur als `note`, nie in einer Übung.
 

@@ -259,10 +259,10 @@ Keine Wiederholungsseiten, kein `ahead` (alle `requires` stehen auf früheren Se
 - [x] Seite lesen-lernen-ordnen/wortarten: Blattfarben-Tabelle, Merkmale an der Lernangabe, Wortarten zuordnen, Baum mit gefärbten Blättern
 - [x] Seite lesen-lernen-ordnen/wortfamilien-und-sachfelder: Ast, Wortfeld, Sachfeld unterscheiden und sortieren, Falle liber/līber, Baum mit ersten Ästen
 - [x] Seite lesen-lernen-ordnen/lautgesetze: Assimilation, Vokalschwächung, Rhotazismus benennen und umkehren; Kapitel-Rückblick mit ganzem Baum von Kapitel 1
-- [ ] Seite vorsilben-und-bedeutung/praefixe: Präfix-Tabelle, Verben zerlegen und bauen (capere, dūcere, facere → efficere), Bedeutungsverschiebung incipere, Baum mit Präfix-Zweigen
-- [ ] Seite vorsilben-und-bedeutung/bedeutung-im-kontext: petere, colere, gerere im Satz, Signalwörter, Bedeutung wählen; Kapitel-Rückblick
-- [ ] Seite nachsilben-und-neue-woerter/suffixe: -tor, -tās, -iō, -ōsus, Grundwort über 4. Stammform, captiō ↔ capiō, Baum mit Suffix-Zweigen
-- [ ] Seite nachsilben-und-neue-woerter/unbekannte-woerter: drei Schritte Wurzel → Zweige → Zusammenhang, neue Wörter erschließen, ganzer Baum als Rückblick der App
+- [x] (skipped: erste Version nur Kapitel 1, Stufe 5-6, auf Wunsch des Creators; Kapitel 2 und 3 folgen als Inkremente increment/7-8 und increment/9-10 nach Go) Seite vorsilben-und-bedeutung/praefixe: Präfix-Tabelle, Verben zerlegen und bauen (capere, dūcere, facere → efficere), Bedeutungsverschiebung incipere, Baum mit Präfix-Zweigen
+- [x] (skipped: erste Version nur Kapitel 1, Stufe 5-6, auf Wunsch des Creators; Kapitel 2 und 3 folgen als Inkremente increment/7-8 und increment/9-10 nach Go) Seite vorsilben-und-bedeutung/bedeutung-im-kontext: petere, colere, gerere im Satz, Signalwörter, Bedeutung wählen; Kapitel-Rückblick
+- [x] (skipped: erste Version nur Kapitel 1, Stufe 5-6, auf Wunsch des Creators; Kapitel 2 und 3 folgen als Inkremente increment/7-8 und increment/9-10 nach Go) Seite nachsilben-und-neue-woerter/suffixe: -tor, -tās, -iō, -ōsus, Grundwort über 4. Stammform, captiō ↔ capiō, Baum mit Suffix-Zweigen
+- [x] (skipped: erste Version nur Kapitel 1, Stufe 5-6, auf Wunsch des Creators; Kapitel 2 und 3 folgen als Inkremente increment/7-8 und increment/9-10 nach Go) Seite nachsilben-und-neue-woerter/unbekannte-woerter: drei Schritte Wurzel → Zweige → Zusammenhang, neue Wörter erschließen, ganzer Baum als Rückblick der App
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

@@ -3,10 +3,10 @@ format: 2
 strand: latein/wortschatz
 title: "Der Wortbaum: Latein-Wörter lernen und verstehen"
 intro: |
-  Lateinische Wörter sind gebaut wie ein Baum: aus einer Wurzel wachsen Äste und Zweige. Du lernst, Wörter richtig
-  zu lesen und zu betonen, Vokabeln mit allen Angaben zu lernen und sie zu ordnen. Dann zerlegst du Wörter in
-  Vorsilbe, Stamm und Nachsilbe und erschließt so Wörter, die du noch nie gesehen hast.
-  Für Latein als zweite Fremdsprache, vom ersten Lernjahr bis zur Lektüre.
+  Lateinische Wörter sind gebaut wie ein Baum: Aus einer Wurzel wachsen Äste und Zweige. Du lernst, Wörter richtig
+  zu lesen und zu betonen, Vokabeln mit allen Angaben zu lernen, ihre Wortart zu erkennen, sie nach Familien und
+  Feldern zu ordnen und veränderte Wurzeln wiederzufinden.
+  Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
 languages: [de]
 chapters: [lesen-lernen-ordnen]
 sources:
