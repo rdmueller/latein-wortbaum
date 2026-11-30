@@ -146,7 +146,7 @@ Muster des Content-Guides, keine neue Komponente. Seitenaufbau wie Kapitel 1: `e
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Slice wortbildung-praefixe: Seite vorsilben-und-bedeutung/praefixe (Musterseite), Kapitel 2 in app.yaml, Baum mit Präfix-Zweigen; schreibe ich selbst, kein Sub-Agent (gemeinsame Dateien)
-- [ ] Slice bedeutung-im-kontext: Seite vorsilben-und-bedeutung/bedeutung-im-kontext mit Kapitel-Rückblick; schreibe ich selbst nach der Musterseite, kein Sub-Agent (zwei Seiten, eine Kette)
+- [x] Slice bedeutung-im-kontext: Seite vorsilben-und-bedeutung/bedeutung-im-kontext mit Kapitel-Rückblick; schreibe ich selbst nach der Musterseite, kein Sub-Agent (zwei Seiten, eine Kette)
 <!-- tasks: slices (2 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it

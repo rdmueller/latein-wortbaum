@@ -128,3 +128,6 @@ accēdere, accēdō, accessī, accessum – herangehen
 attrahere, attrahō, attrāxī, attractum – heranziehen
 trahere, trahō, trāxī, tractum – ziehen
 cēdere, cēdō, cessī, cessum – gehen, weichen
+gladius, gladiī m. – Schwert
+rēs, reī f. – Sache
+ā, ab – von

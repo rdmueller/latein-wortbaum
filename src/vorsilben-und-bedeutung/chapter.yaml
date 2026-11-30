@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Vorsilben und Bedeutung
 summary: Verben in Präfix und Grundwort zerlegen und neue bilden; bei Wörtern mit mehreren Bedeutungen die passende aus dem Satz wählen.
-pages: [praefixe]
+pages: [praefixe, bedeutung-im-kontext]

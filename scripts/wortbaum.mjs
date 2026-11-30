@@ -198,6 +198,7 @@ const PAGES = {
   },
   "kapitel-2": {
     title: "Der Wortbaum nach Kapitel 2",
+    rootLabel: "cap- · cēp- · capt- · cip-",
     show: [...ALL_CAP.filter((x) => x !== "captio"), ...ALL_DUC],
     hi: ["root", "sapling-root", ...ALL_CAP, ...ALL_DUC],
     split: ["accipere", "recipere", "incipere", "educere", "adducere"],
