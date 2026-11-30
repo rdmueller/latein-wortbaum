@@ -1,0 +1,181 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Aussprache und Betonung
+description: "Lateinische Wörter richtig aussprechen und nach der Paenultima-Regel betonen."
+competencies: [aussprache-und-betonung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie klingt Latein?
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite pflanzt du deinen Wortbaum. Seine Wurzel ist der Klang: Wer ein Wort richtig liest und
+          betont, kann es sich besser merken. Am Ende kannst du jedes lateinische Wort mit Längenzeichen richtig
+          aussprechen und betonen.
+      - type: single-choice
+        id: aussprache-cicero
+        text: "Ein berühmter Römer heißt Cicerō. Wie haben die Römer seinen Namen ausgesprochen?"
+        options:
+          - text: Kikero
+            correct: true
+            info: "Im klassischen Latein klingt c immer wie k, auch vor e und i."
+          - text: Zizero
+            correct: false
+            info: "So spricht man den Namen in der traditionellen Schulaussprache. Die Römer selbst sagten k."
+          - text: Tschitschero
+            correct: false
+            info: "So klingt c vor e und i im Italienischen. Das Italienische hat sich erst später aus dem Latein entwickelt."
+        explanation: "Die Römer schrieben c für den Laut k. Deshalb klingt Cicerō wie „Kikero“."
+  - type: section
+    id: laute
+    title: So klingen die Buchstaben
+    blocks:
+      - type: text
+        text: "Die meisten Buchstaben sprichst du wie im Deutschen. Diese sind anders:"
+      - type: table
+        caption: Laute im klassischen Latein
+        header: [Schreibung, so sprichst du, Beispiel]
+        rows:
+          - [c und ch, wie k, "*Caesar*, *schola*"]
+          - [ae, wie ai in Mai, "*caelum* (Himmel)"]
+          - [oe, "wie oi, ähnlich wie eu in heute", "*poena* (Strafe)"]
+          - [v, wie w in Wasser, "*vōx* (Stimme)"]
+          - [qu, wie kw, "*aqua* (Wasser)"]
+          - [s, stimmlos wie in Haus, "*rosa* (Rose)"]
+      - type: note
+        title: Zwei Aussprachen sind richtig
+        blocks:
+          - type: text
+            text: |
+              Viele Schulen nutzen die traditionelle Schulaussprache: c vor e, i, ae und oe wie „z“ (*Cicerō* =
+              „Zizero“), ae wie „ä“. Beides ist richtig. Betonung und Längen sind in beiden gleich, und darauf kommt
+              es auf dieser Seite an.
+      - type: definition
+        term: Länge
+        explanation: |
+          Ein Vokal ist lang oder kurz. Ein Strich über dem Vokal zeigt, dass er lang ist: *ā, ē, ī, ō, ū*. Einen
+          langen Vokal sprichst du gedehnt, wie das a in „Bahn“.
+  - type: section
+    id: regel
+    title: Erst Silben trennen, dann betonen
+    blocks:
+      - type: figure
+        image: images/baum-aussprache.svg
+        alt: |
+          Ein junger Baum mit einem Blatt. Auf dem Blatt steht capere, daneben: betont KA-pe-re. Unten die Wurzel
+          mit der Beschriftung cap-, cep-, capt-. Neben der Wurzel zeigen Schallwellen, dass sie klingt.
+        caption: Die Wurzel deines Wortbaums klingt. *capere* („fassen“) betonst du auf der ersten Silbe.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Jeder Vokal und jeder Doppellaut (ae, oe, au) bildet eine Silbe: *a-mī-cus* hat drei Silben. Für die
+          Betonung zählst du von hinten. Entscheidend ist die vorletzte Silbe.
+      - type: definition
+        term: Paenultima
+        explanation: Die vorletzte Silbe eines Wortes. Sie entscheidet, wo ein lateinisches Wort betont wird.
+      - type: example
+        title: Die Paenultima-Regel in drei Fällen
+        blocks:
+          - type: text
+            text: |
+              1. **Zwei Silben:** Betont ist die erste. *RŌ-ma*, *CAE-lum*.
+              2. **Die Paenultima ist lang:** Dann ist sie betont. Lang ist sie, wenn sie einen langen Vokal
+                 (*a-MĪ-cus*), einen Doppellaut (*in-CAU-tus*, „unvorsichtig“) hat oder wenn nach ihrem Vokal zwei
+                 Konsonanten folgen (*pu-EL-la*).
+              3. **Die Paenultima ist kurz:** Dann ist die drittletzte Silbe betont. *DO-mi-nus*.
+      - type: note
+        title: Eine Ausnahme am Rand
+        blocks:
+          - type: text
+            text: |
+              Folgt auf einen Vokal b, p, d, t, g oder c und danach l oder r, zählt das oft nicht als zwei
+              Konsonanten (Muta cum liquida). Solche Wörter kommen in den Übungen nicht vor.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: betonung-fenestra
+        text: "Welche Silbe von fenestra (Fenster) ist betont?"
+        options:
+          - text: fe
+            correct: false
+            info: "Die drittletzte Silbe ist nur betont, wenn die vorletzte kurz ist. Hier folgen nach dem e der vorletzten Silbe zwei Konsonanten."
+          - text: nes
+            correct: true
+            info: "Nach dem e folgen s und t. Zwei Konsonanten machen die vorletzte Silbe lang, also ist sie betont."
+          - text: tra
+            correct: false
+            info: "Die letzte Silbe ist bei lateinischen Wörtern fast nie betont. Schau auf die vorletzte."
+        explanation: "fe-nes-tra: Die vorletzte Silbe ist lang, weil zwei Konsonanten folgen. Also sagst du fe-NES-tra."
+      - type: matching
+        id: betonung-zuordnen
+        text: Warum wird das Wort so betont? Ordne jedem Wort den Grund zu.
+        pairs:
+          - left: "a-MĪ-cus (Freund)"
+            right: Die vorletzte Silbe hat einen langen Vokal.
+          - left: "pu-EL-la (Mädchen)"
+            right: Nach dem Vokal der vorletzten Silbe folgen zwei Konsonanten.
+          - left: "CAE-lum (Himmel)"
+            right: Das Wort hat nur zwei Silben.
+          - left: "DO-mi-nus (Herr)"
+            right: Die vorletzte Silbe ist kurz, also ist die drittletzte betont.
+        explanation: "Die Paenultima-Regel hat drei Fälle: zwei Silben, lange vorletzte Silbe, kurze vorletzte Silbe."
+      - type: ordering
+        id: betonung-schritte
+        text: In welcher Reihenfolge gehst du vor, wenn du ein neues Wort betonen willst?
+        items:
+          - Das Wort in Silben trennen.
+          - Die vorletzte Silbe suchen.
+          - "Prüfen: langer Vokal, Doppellaut oder zwei Konsonanten danach?"
+          - Die vorletzte Silbe betonen, wenn sie lang ist, sonst die drittletzte.
+        explanation: Erst wenn du die Silben kennst, findest du die vorletzte. Ob sie lang ist, entscheidet über die Betonung.
+      - type: language-task
+        id: betonung-silbe-schreiben
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        task: "Schreibe die Silbe, die betont ist. Längenzeichen musst du nicht tippen."
+        items:
+          - cue: "magister (Lehrer)"
+            target: gis
+            mistakes:
+              - answer: ma
+                message: "Nach dem i der vorletzten Silbe folgen zwei Konsonanten. Was heißt das für ihre Länge?"
+              - answer: ter
+                message: "Die letzte Silbe ist fast nie betont. Prüfe die vorletzte."
+          - cue: "fēmina (Frau)"
+            target: fē
+            mistakes:
+              - answer: mi
+                message: "Das i in der vorletzten Silbe ist kurz, und es folgt nur ein Konsonant. Dann ist die drittletzte Silbe betont."
+          - cue: "Rōmānus (römisch)"
+            target: mā
+            mistakes:
+              - answer: rō
+                message: "Die drittletzte Silbe ist nur betont, wenn die vorletzte kurz ist. Schau auf den Vokal der vorletzten Silbe."
+          - cue: "legere (lesen)"
+            target: le
+            mistakes:
+              - answer: ge
+                message: "Das e der vorletzten Silbe ist kurz, und es folgt nur ein Konsonant. Betont ist dann die drittletzte Silbe."
+          - cue: "audīre (hören)"
+            target: dī
+            mistakes:
+              - answer: au
+                message: "Der Doppellaut au steht in der drittletzten Silbe. Für die Betonung zählt zuerst die vorletzte."
+        explanation: "So betonst du: ma-GIS-ter, FĒ-mi-na, Rō-MĀ-nus, LE-ge-re, au-DĪ-re."
+      - type: true-false
+        id: aussprache-v
+        text: "In vōx (Stimme) sprichst du das v wie das w in „Wasser“."
+        answer: true
+        explanation: "Im klassischen Latein klingt v wie ein deutsches w. vōx klingt also wie „wohks“, mit langem o."
+  - type: section
+    id: weiter
+    title: Was du jetzt kannst
+    blocks:
+      - type: text
+        text: |
+          Du kannst lateinische Wörter aussprechen und mit der Paenultima-Regel betonen. Als Nächstes wachsen die
+          ersten Blätter: Du lernst Vokabeln mit allen Angaben, die dazugehören.

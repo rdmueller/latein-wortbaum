@@ -70,7 +70,7 @@ Formenlehre. Die App zeigt sie als feste Teile der Lernangabe und erklärt keine
   Lernangabe, Stammformen, Wortart, Wortfamilie, Wortfeld, Sachfeld, Assimilation, Vokalschwächung, Rhotazismus,
   Präfix, Suffix.
 - Schreibweise: „Paenultima“ (nicht „Pänultima“), „Substantiv“ (nicht „Nomen“, außer in Zitaten der Karte).
-- Lateinische Wörter kursiv, immer mit Makrons (ā ē ī ō ū). Bedeutungen in „…“.
+- Lateinische Wörter kursiv (nur in Textblöcken, Tabellen, Bildunterschriften; in Übungen ohne Sternchen), immer mit Makrons (ā ē ī ō ū). Bedeutungen in „…“.
 - Aussprache: restituiert (c/ch = k, ae = „ai“, oe = „oi“, v = deutsches w, qu = kw, s stimmlos). Einmal auf
   `aussprache`: Viele Schulen nutzen die traditionelle Schulaussprache (c vor e, i, ae, oe wie „z“, ae wie „ä“);
   beides ist richtig, Betonung und Längen sind gleich.
@@ -129,4 +129,4 @@ getippt. Jede falsche Option hat ein `info` mit Grund, jede `language-task` 1–
 
 ## Rules learned from mistakes
 
-- None yet.
+- Übungsfelder (Frage, Option, info, explanation, Paare, cue) zeigen kein Markdown: lateinische Wörter dort ohne Sternchen schreiben (Fehler: *Cicerō* erschien mit Sternchen).

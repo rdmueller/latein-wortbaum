@@ -32,6 +32,7 @@ Lernende im Lateinunterricht (2. Fremdsprache) lassen einen Wortbaum wachsen: Si
 - Archetyp `explainer`: Bauauftrag #528 nennt einen Explainer; Lernende brauchen Erklärung und Abbildung (Wortbaum) vor dem Üben, geübt wird mit Fragen und Sprachaufgaben auf jeder Seite.
 - Strang-App `latein/wortschatz`, 3 Kapitel, 9 Seiten, eine Seite je Baustein (Bauauftrag #528).
 - Keine Wiederholungsseiten: alle `requires` der 9 Bausteine liegen innerhalb der App (Karte geprüft).
+- Kein `scope`: keine `open-task`, kein Material des Creators (structure.md).
 - Fallback ohne `npx`: Die Plan-Dateien kamen per Klon von lernapps/tooling, weil der Auto-Mode `npx --yes @lernapps/tooling` blockiert. Haken und Phase setze ich bis zur Freigabe von `npx` von Hand.
 
 ## Notes
@@ -241,14 +242,14 @@ Keine Wiederholungsseiten, kein `ahead` (alle `requires` stehen auf früheren Se
       `npx --no -- lernapps create --archetype <archetype>`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-<archetype>`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Baum-Vorlage (SVG-Generator aus einer Datei) und Musterseite lesen-lernen-ordnen/aussprache: Lautregeln, Silben trennen, Paenultima-Regel, Baum mit klingender Wurzel, mindestens 4 Übungen (Betonung wählen, Wort ↔ Silbe zuordnen, Regel ordnen, Lautwahr/falsch)
+- [x] Baum-Vorlage (SVG-Generator aus einer Datei) und Musterseite lesen-lernen-ordnen/aussprache: Lautregeln, Silben trennen, Paenultima-Regel, Baum mit klingender Wurzel, mindestens 4 Übungen (Betonung wählen, Wort ↔ Silbe zuordnen, Regel ordnen, Lautwahr/falsch)
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A

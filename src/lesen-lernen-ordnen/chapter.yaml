@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Lesen, lernen, ordnen
+summary: Wörter richtig lesen und betonen, Vokabeln mit allen Angaben lernen, Wortarten erkennen, Wörter ordnen und den Klang der Wurzel hören.
+pages: [aussprache]
