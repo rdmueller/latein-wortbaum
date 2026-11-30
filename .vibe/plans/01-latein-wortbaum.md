@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -170,8 +170,9 @@ Keine Wiederholungsseiten, kein `ahead` (alle `requires` stehen auf früheren Se
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Ja – Plan und Content-Methode bestätigt. Bitte vorher einbauen: Hinweis Schulaussprache, Muta cum liquida nur Randnotiz; in- bei Verben räumlich, bei Adjektiven/Nomen oft Verneinung; Assimilation an ad-capere → accipere, Rhotazismus mit klarem Paar; Musterseite als Text plus 360-px-Befund schicken.
 
 ### Content method
 
@@ -215,6 +216,12 @@ Keine Wiederholungsseiten, kein `ahead` (alle `requires` stehen auf früheren Se
 - Geschichte: keine (Creator); der Baum zeigt, wo die App steht und was als Nächstes wächst; jede Seite endet mit „Als Nächstes wächst …“.
 
 **Voraussetzungen außerhalb der App**: keine Wiederholungsseite, kein Link nötig (s. Notes).
+
+**Ergänzungen des Creators zur Bestätigung**
+- Aussprache: neutraler Hinweis auf die Schulaussprache (c vor e/i/ae/oe = „z“, ae = „ä“), beides akzeptiert, Betonung und Längen gleich. Muta cum liquida nur als kurze Randnotiz, nicht in den Pflichtübungen.
+- *in-*: bei Verben räumlich („hinein, an, auf, gegen“: *inferre*, *incipere*), bei Adjektiven/Nomen oft Verneinung (*in-fēlīx*, *in-iūria*). Kein Pauschal-„hinein“.
+- Lautgesetze: Assimilation an der eigenen Familie (*ad-capere → accipere*: Assimilation und Vokalschwächung in einem Wort). Rhotazismus mit klarem Paar (*genus – generis*, *flōs – flōris*), ohne Formenlehre.
+- Alle Lemmata mit Längen auf Wiktionary prüfen.
 
 **Ein späteres Kapitel** fügt einen Ordner unter `src/` mit `chapter.yaml` an, nimmt die Baum-Vorlage und lässt einen neuen Teil wachsen.
 
