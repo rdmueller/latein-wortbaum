@@ -18,7 +18,7 @@ blocks:
         options:
           - text: Die Römer tragen Krieg.
             correct: false
-            info: "tragen ist die erste Bedeutung von gerere, ergibt hier aber keinen deutschen Satz."
+            info: "tragen ist die erste Bedeutung von gerere, ergibt hier aber keinen sinnvollen deutschen Satz."
           - text: Die Römer fangen Krieg.
             correct: false
             info: "fangen ist keine Bedeutung von gerere. Es gehört zu capere."
@@ -143,6 +143,8 @@ blocks:
             mistakes:
               - answer: verehrt
                 message: "verehren gehört zu einem anderen Verb dieser Seite. Schau in die Bedeutungen von gerere."
+              - answer: pflegt
+                message: "pflegen gehört zu colere. Was tut ein Soldat mit Waffen?"
         explanation: "Das Feld bebaut man, die Freundschaft pflegt man, Waffen trägt man."
       - type: language-task
         id: kontext-schreiben
@@ -152,21 +154,21 @@ blocks:
         task: Schreibe die Bedeutung des Verbs, die in diesen Satz passt, in der Grundform.
         items:
           - source: Agricolae deōs colunt.
-            target: verehren
+            target: "(verehren|anbeten)"
             mistakes:
               - answer: bebauen
                 message: "Hier stehen keine Felder, sondern Götter. Was tut man mit Göttern?"
               - answer: pflegen
                 message: "Bei Göttern passt eine andere Bedeutung von colere besser."
           - source: Hostēs ā Rōmānīs pācem petunt.
-            target: "(bitten|bitten um|erbitten)"
+            target: "(bitten|bitten um|erbitten|verlangen|fordern)"
             mistakes:
               - answer: angreifen
                 message: "Den Frieden kann man nicht angreifen. Achte auf ā Rōmānīs."
               - answer: erstreben
-                message: "ā Rōmānīs zeigt, bei wem man es tut. Welche Bedeutung passt dazu?"
+                message: "Achte auf ā Rōmānīs: Was tut man bei jemandem, um etwas zu bekommen?"
           - source: Cōnsul rem bene gerit.
-            target: ausführen
+            target: "(ausführen|führen|durchführen|erledigen)"
             mistakes:
               - answer: tragen
                 message: "Eine Sache trägt man hier nicht mit den Händen. Was tut ein Konsul mit einer Aufgabe?"
