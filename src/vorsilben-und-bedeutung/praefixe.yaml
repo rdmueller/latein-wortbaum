@@ -19,7 +19,7 @@ blocks:
           - text: zurückgehen
             correct: false
             info: "Zurück drückt eine andere Vorsilbe aus: re- (vor einem Vokal red-)."
-          - text: herangehen, auf etwas zugehen
+          - text: herangehen
             correct: true
             info: "ad heißt auch als eigenes Wort zu, an, bei. Als Vorsilbe gibt es dem Verb die Richtung heran."
           - text: hinausgehen
@@ -40,12 +40,12 @@ blocks:
         caption: Acht häufige Präfixe, mit Verben von dūcere (führen)
         header: [Präfix und Richtung, Beispiel]
         rows:
-          - ["**ab-**, ā-: weg, ab", "*abdūcere* wegführen"]
+          - ["**ab-**, vor m und v ā-: weg, ab", "*abdūcere* wegführen"]
           - ["**ad-**: heran, hinzu", "*addūcere* heranführen"]
-          - ["**con-**, com-: zusammen", "*condūcere* zusammenführen"]
+          - ["**con-**, vor b, m, p com-: zusammen", "*condūcere* zusammenführen"]
           - ["**dē-**: von … herab, weg", "*dēdūcere* hinabführen, wegführen"]
           - ["**ex-**, vor b, d, g, l, m, n, r, v meist ē-: heraus", "*ēdūcere* herausführen"]
-          - ["**in-**, im-: hinein, auf, gegen", "*īnferre* hineintragen"]
+          - ["**in-**, vor b, m, p im-: hinein, auf, gegen", "*indūcere* hineinführen"]
           - ["**prō-**: vor, vorwärts", "*prōdūcere* hervorführen"]
           - ["**re-**, red-: zurück, wieder", "*redūcere* zurückführen"]
       - type: text
@@ -58,17 +58,20 @@ blocks:
         blocks:
           - type: text
             text: |
-              Bei **Verben** zeigt *in-* meist eine Richtung: hinein, auf, gegen (*īnferre* hineintragen). Bei **Adjektiven
+              Bei **Verben** zeigt *in-* meist eine Richtung: hinein, auf, gegen (*indūcere* hineinführen). Bei **Adjektiven
               und Substantiven** ist *in-* oft eine Verneinung wie das deutsche un-: *incautus* unvorsichtig.
       - type: figure
         image: images/baum-praefixe.svg
         alt: |
           Der Wortbaum. Am großen Baum wachsen links drei neue Zweige mit den Blättern ac-cipere, re-cipere und
           in-cipere, kräftig gezeichnet. Am kleinen Baum wachsen die Zweige ē-dūcere und ad-dūcere. Die übrigen
-          Blätter sind blass. Eine Legende erklärt Farben, Formen und blass und kräftig.
+          Blätter sind blass. Unter jedem Baum stehen die Formen seiner Wurzel. Eine Legende erklärt Farben, Formen
+          und blass und kräftig.
         caption: |
-          Jedes Präfix ist ein neuer Zweig an derselben Wurzel. Der Bindestrich trennt das Präfix vom Grundwort. In
-          *ac-cipere* und *in-cipere* steckt *capere*, nur angepasst; *ac-* ist das angepasste *ad-*.
+          Die kräftigen Zweige an beiden Bäumen sind neu: Jedes Präfix ist ein Zweig an derselben Wurzel. Der
+          Bindestrich zeigt die Wörter so, wie sie geschrieben werden: *ac-* ist das angepasste *ad-*, und in
+          *ac-cipere*, *re-cipere* und *in-cipere* steckt *capere* mit geschwächtem Vokal. Unter jedem Baum stehen die
+          Formen der Wurzel.
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: example
@@ -89,101 +92,113 @@ blocks:
         pairs:
           - left: "exīre (īre: gehen)"
             right: hinausgehen
-          - left: "redīre (īre: gehen)"
-            right: zurückgehen
+          - left: "prōcēdere (cēdere: gehen)"
+            right: vorrücken
           - left: "convocāre (vocāre: rufen)"
             right: zusammenrufen
           - left: "dēpōnere (pōnere: setzen, legen)"
             right: ablegen
         distractors: [hineinrufen]
-        explanation: "ex- heraus, red- zurück, con- zusammen, dē- herab und weg. Das Grundwort gibt die Handlung, das Präfix die Richtung."
+        explanation: "Das Grundwort gibt die Handlung, das Präfix die Richtung."
       - type: language-task
         id: praefix-zerlegen
         languages: { source: de, target: la }
         mode: write
         form: { accents: ok }
-        task: "Zerlege das Verb in Präfix und Grundwort, mit Bindestrich: so wie die Teile ohne Lautveränderung lauten. Längenzeichen musst du nicht tippen."
+        task: "Zerlege in Präfix-Grundwort, beide Teile ohne Angleichung und Vokalschwächung. Längenzeichen sind nicht nötig."
         items:
           - cue: "impōnere (hineinlegen, auflegen)"
             target: in-pōnere
             mistakes:
               - answer: im-ponere
                 message: "im- ist die angepasste Form. Welches Präfix heißt hinein?"
+              - answer: inponere
+                message: "Setze zwischen Präfix und Grundwort einen Bindestrich."
           - cue: "afferre (herbeibringen)"
             target: ad-ferre
             mistakes:
               - answer: af-ferre
                 message: "af- ist die angepasste Form. Welches Präfix heißt heran?"
-          - cue: "efficere (bewirken)"
+              - answer: adferre
+                message: "Setze zwischen Präfix und Grundwort einen Bindestrich."
+          - cue: "efficere (bewirken; das Grundwort heißt machen)"
             target: ex-facere
             mistakes:
               - answer: ef-ficere
-                message: "Beide Teile haben sich verändert. Wie heißt das Präfix für heraus, und welches Verb heißt machen?"
+                message: "Beide Teile haben sich verändert."
               - answer: ex-ficere
-                message: "Das Präfix stimmt. Im Grundwort ist ein Vokal geschwächt: Wie heißt das Verb für machen?"
-          - cue: "prōcēdere (vorrücken)"
-            target: prō-cēdere
+                message: "Das Präfix stimmt. Im Grundwort ist ein Vokal geschwächt."
+              - answer: e-facere
+                message: "Schreibe die Grundform des Präfixes."
+          - cue: "accēdere (herangehen; cēdere: gehen)"
+            target: ad-cēdere
             mistakes:
-              - answer: pro-ceder
-                message: "Das Grundwort ist ein Infinitiv. Er endet auf -ere."
-          - cue: "dēpōnere (ablegen)"
-            target: dē-pōnere
-        explanation: "in-pōnere, ad-ferre, ex-facere, prō-cēdere, dē-pōnere."
+              - answer: ac-cedere
+                message: "ac- ist die angepasste Form. Welches Präfix heißt heran?"
+              - answer: accedere
+                message: "Setze zwischen Präfix und Grundwort einen Bindestrich."
+        explanation: "in-pōnere, ad-ferre, ex-facere, ad-cēdere."
       - type: language-task
         id: praefix-bauen
         languages: { source: de, target: la }
         mode: write
         form: { accents: ok }
-        task: "Bilde das lateinische Verb aus Präfix und Grundwort. Schreibe es zusammen, ohne Bindestrich. Längenzeichen musst du nicht tippen."
+        task: "Bilde das Verb, zusammengeschrieben. Längenzeichen sind nicht nötig."
         items:
-          - cue: "hinausgehen (Grundwort īre)"
-            target: exīre
-            mistakes:
-              - answer: abire
-                message: "ab- heißt weg. Gesucht ist die Richtung heraus."
           - cue: "zurückgehen (Grundwort īre)"
             target: redīre
             mistakes:
               - answer: reire
-                message: "Vor einem Vokal bekommt dieses Präfix ein d."
+                message: "Vor Vokal kommt ein d dazu."
+              - answer: red-ire
+                message: "Schreibe das Wort zusammen, ohne Bindestrich."
           - cue: "herausrufen (Grundwort vocāre)"
             target: ēvocāre
             mistakes:
               - answer: exvocare
-                message: "Vor manchen Konsonanten wie v ist dieses Präfix kürzer. Die Tabelle nennt sie."
+                message: "Vor v hat dieses Präfix seine kurze Form. Die Tabelle nennt sie."
               - answer: invocare
                 message: "in- heißt hinein. Gesucht ist die Richtung heraus."
+              - answer: evocere
+                message: "Das Grundwort behält seine Endung -āre."
+          - cue: "wegrufen (Grundwort vocāre)"
+            target: āvocāre
+            mistakes:
+              - answer: abvocare
+                message: "Vor v hat dieses Präfix seine kurze Form. Die Tabelle nennt sie."
+              - answer: evocare
+                message: "ē- heißt heraus. Gesucht ist die Richtung weg."
           - cue: "zurückweichen (Grundwort cēdere)"
             target: recēdere
             mistakes:
               - answer: procedere
                 message: "prō- heißt vorwärts. Gesucht ist die Richtung zurück."
               - answer: redcedere
-                message: "Das d kommt nur vor einem Vokal dazu. Hier folgt ein Konsonant."
-        explanation: "exīre, redīre, ēvocāre, recēdere."
+                message: "Das d kommt nur vor einem Vokal."
+        explanation: "redīre, ēvocāre, āvocāre, recēdere."
       - type: multiple-choice
         id: praefix-in-verneinung
         text: In welchen Wörtern ist in- eine Verneinung wie das deutsche un-?
         options:
-          - text: "inīre (Verb)"
+          - text: inīre
             correct: false
-            info: "inīre ist ein Verb: hineingehen. Bei Verben zeigt in- meist eine Richtung."
-          - text: "īnfēlīx (Adjektiv)"
+            info: "inīre ist ein Verb: hineingehen."
+          - text: īnfēlīx
             correct: true
             info: "īnfēlīx ist ein Adjektiv: un-glücklich. fēlīx heißt glücklich."
-          - text: "īnferre (Verb)"
+          - text: īnferre
             correct: false
-            info: "īnferre ist ein Verb: hineintragen. Bei Verben zeigt in- meist eine Richtung."
-          - text: "iniūria (Substantiv)"
+            info: "īnferre ist ein Verb: hineintragen."
+          - text: iniūria
             correct: true
             info: "iniūria ist ein Substantiv: Un-recht. Darin steckt iūs, das Recht."
-        explanation: "Die Wortart ist ein guter Hinweis: bei Verben meist Richtung, bei Adjektiven und Substantiven oft Verneinung."
+        explanation: "Erst die Wortart bestimmen, dann entscheiden."
       - type: true-false
-        id: praefix-form
-        text: Ein Präfix behält immer seine Form, egal welcher Laut folgt.
+        id: praefix-attrahere
+        text: "In attrahere (heranziehen) ist das Präfix at-, ein eigenes Präfix mit eigener Bedeutung."
         answer: false
-        hint: Denk an die Assimilation.
-        explanation: "Vor manchen Lauten passt sich ein Präfix an: ad wird zu ac-, af-, ap-, in zu im-, ex zu ef-."
+        hint: Wie sah das Präfix vor der Angleichung aus?
+        explanation: "attrahere ist ad + trahere (ziehen): Das d hat sich dem t angeglichen."
   - type: section
     id: weiter
     title: Was du jetzt kannst

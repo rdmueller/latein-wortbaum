@@ -113,7 +113,7 @@ function tree(page) {
   const dim = page.show.some((id) => !hi.has(id));
   if (dim)
     parts.push(
-      `<g font-size="22"><rect x="14" y="${page.classes ? 554 : 464}" width="32" height="20" rx="4" fill="#e3efd9" stroke="#4c7a3c" opacity="0.35"/><text x="54" y="${page.classes ? 571 : 481}">blass: schon gewachsen · kräftig: neu</text></g>`,
+      `<g font-size="22"><rect x="14" y="${page.classes ? 554 : 464}" width="32" height="20" rx="4" fill="#e3efd9" stroke="#4c7a3c" opacity="0.35"/><text x="54" y="${page.classes ? 571 : 481}">blass: schon da · kräftig: neu</text></g>`,
     );
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${page.viewBox ?? `0 0 ${W} ${H}`}" font-family="system-ui, sans-serif" font-size="24" fill="#1f1f1f" role="img">\n<title>${esc(page.title)}</title>\n${parts.join("\n")}\n</svg>\n`;
 }
@@ -182,7 +182,10 @@ const PAGES = {
     split: ["accipere", "recipere", "incipere", "educere", "adducere"],
     classes: true,
     sapling: true,
-    labels: [{ x: 80, y: 78, text: "Präfixe", bold: true }],
+    labels: [
+      { x: 80, y: 78, text: "Präfixe", bold: true },
+      { x: 585, y: 24, text: "Präfixe", bold: true },
+    ],
   },
   "bedeutung-im-kontext": {
     title: "Der Wortbaum: Ein Blatt, viele Bedeutungen",

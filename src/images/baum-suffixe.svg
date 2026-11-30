@@ -36,5 +36,5 @@
 <rect x="14" y="494" width="32" height="20" rx="1" fill="#f6d2c5" stroke="#8c3a1e" stroke-width="1.5"/><text x="54" y="511">Substantiv: eckig</text>
 <rect x="14" y="524" width="32" height="20" rx="8" fill="#f4e4ad" stroke="#7a5f0c" stroke-width="1.5"/><text x="54" y="541">Adjektiv: abgerundet</text>
 </g>
-<g font-size="22"><rect x="14" y="554" width="32" height="20" rx="4" fill="#e3efd9" stroke="#4c7a3c" opacity="0.35"/><text x="54" y="571">blass: schon gewachsen · kräftig: neu</text></g>
+<g font-size="22"><rect x="14" y="554" width="32" height="20" rx="4" fill="#e3efd9" stroke="#4c7a3c" opacity="0.35"/><text x="54" y="571">blass: schon da · kräftig: neu</text></g>
 </svg>
