@@ -21,7 +21,7 @@ blocks:
             info: "Zurück drückt eine andere Vorsilbe aus: re- (vor einem Vokal red-)."
           - text: herangehen, auf etwas zugehen
             correct: true
-            info: "ad heißt auch als eigenes Wort zu, an, heran. Als Vorsilbe gibt es dem Verb dieselbe Richtung."
+            info: "ad heißt auch als eigenes Wort zu, an, bei. Als Vorsilbe gibt es dem Verb die Richtung heran."
           - text: hinausgehen
             correct: false
             info: "Hinaus drückt die Vorsilbe ex- aus."
@@ -37,28 +37,28 @@ blocks:
         term: Grundwort
         explanation: Das Wort, an das ein Präfix tritt, zum Beispiel dūcere in addūcere.
       - type: table
-        caption: Die acht häufigsten Präfixe, mit Verben von dūcere (führen)
+        caption: Acht häufige Präfixe, mit Verben von dūcere (führen)
         header: [Präfix und Richtung, Beispiel]
         rows:
           - ["**ab-**, ā-: weg, ab", "*abdūcere* wegführen"]
           - ["**ad-**: heran, hinzu", "*addūcere* heranführen"]
           - ["**con-**, com-: zusammen", "*condūcere* zusammenführen"]
           - ["**dē-**: von … herab, weg", "*dēdūcere* hinabführen, wegführen"]
-          - ["**ex-**, ē-: heraus", "*ēdūcere* herausführen"]
+          - ["**ex-**, vor b, d, g, l, m, n, r, v meist ē-: heraus", "*ēdūcere* herausführen"]
           - ["**in-**, im-: hinein, auf, gegen", "*īnferre* hineintragen"]
-          - ["**prō-**: vor, vorwärts", "*prōdūcere* vorführen"]
+          - ["**prō-**: vor, vorwärts", "*prōdūcere* hervorführen"]
           - ["**re-**, red-: zurück, wieder", "*redūcere* zurückführen"]
       - type: text
         text: |
           Manche Präfixe passen ihren Klang an den folgenden Laut an (Assimilation): Aus *ad* + *capere* wird
-          *accipere*. Im Grundwort wird ein kurzer Vokal dabei oft zu i (Vokalschwächung). Vor einem Vokal bekommen
-          *re-* und *prō-* ein d: *red-*, *prōd-*.
+          *accipere*, aus *ex* + *facere* wird *efficere*. Außerdem wird in zusammengesetzten Verben ein kurzer Vokal des
+          Grundworts oft zu i (Vokalschwächung). Vor einem Vokal heißt *re-* meist *red-*.
       - type: note
         title: Zweimal in-
         blocks:
           - type: text
             text: |
-              Bei **Verben** zeigt *in-* eine Richtung: hinein, auf, gegen (*īnferre* hineintragen). Bei **Adjektiven
+              Bei **Verben** zeigt *in-* meist eine Richtung: hinein, auf, gegen (*īnferre* hineintragen). Bei **Adjektiven
               und Substantiven** ist *in-* oft eine Verneinung wie das deutsche un-: *incautus* unvorsichtig.
       - type: figure
         image: images/baum-praefixe.svg
@@ -68,7 +68,7 @@ blocks:
           Blätter sind blass. Eine Legende erklärt Farben, Formen und blass und kräftig.
         caption: |
           Jedes Präfix ist ein neuer Zweig an derselben Wurzel. Der Bindestrich trennt das Präfix vom Grundwort. In
-          *ac-cipere* und *in-cipere* steckt *capere*, nur angepasst.
+          *ac-cipere* und *in-cipere* steckt *capere*, nur angepasst; *ac-* ist das angepasste *ad-*.
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: example
@@ -77,8 +77,8 @@ blocks:
           - type: text
             text: |
               *adesse* heißt wörtlich dabei sein. Wer bei jemandem ist, hilft ihm oft: Deshalb kann *adesse* auch
-              helfen heißen. *incipere* heißt wörtlich hineinnehmen, aber gemeint ist anfangen: Man nimmt eine Sache in
-              Angriff. Zerlege zuerst, dann prüfe, was im Satz passt.
+              helfen heißen. *incipere* heißt wörtlich etwa zugreifen, anpacken, gemeint ist anfangen: Man nimmt eine
+              Sache in Angriff. Zerlege zuerst, dann prüfe, was im Satz passt.
   - type: section
     id: uebung
     title: Übung
@@ -104,7 +104,7 @@ blocks:
         form: { accents: ok }
         task: "Zerlege das Verb in Präfix und Grundwort, mit Bindestrich: so wie die Teile ohne Lautveränderung lauten. Längenzeichen musst du nicht tippen."
         items:
-          - cue: "impōnere (hineinlegen)"
+          - cue: "impōnere (hineinlegen, auflegen)"
             target: in-pōnere
             mistakes:
               - answer: im-ponere
@@ -150,7 +150,7 @@ blocks:
             target: ēvocāre
             mistakes:
               - answer: exvocare
-                message: "Vor manchen Konsonanten wie v ist dieses Präfix kürzer. Schau in die Tabelle."
+                message: "Vor manchen Konsonanten wie v ist dieses Präfix kürzer. Die Tabelle nennt sie."
               - answer: invocare
                 message: "in- heißt hinein. Gesucht ist die Richtung heraus."
           - cue: "zurückweichen (Grundwort cēdere)"
@@ -167,23 +167,23 @@ blocks:
         options:
           - text: "inīre (Verb)"
             correct: false
-            info: "inīre ist ein Verb: hineingehen. Bei Verben zeigt in- eine Richtung."
+            info: "inīre ist ein Verb: hineingehen. Bei Verben zeigt in- meist eine Richtung."
           - text: "īnfēlīx (Adjektiv)"
             correct: true
             info: "īnfēlīx ist ein Adjektiv: un-glücklich. fēlīx heißt glücklich."
           - text: "īnferre (Verb)"
             correct: false
-            info: "īnferre ist ein Verb: hineintragen. Bei Verben zeigt in- eine Richtung."
+            info: "īnferre ist ein Verb: hineintragen. Bei Verben zeigt in- meist eine Richtung."
           - text: "iniūria (Substantiv)"
             correct: true
             info: "iniūria ist ein Substantiv: Un-recht. Darin steckt iūs, das Recht."
-        explanation: "Die Wortart entscheidet: bei Verben Richtung, bei Adjektiven und Substantiven oft Verneinung."
+        explanation: "Die Wortart ist ein guter Hinweis: bei Verben meist Richtung, bei Adjektiven und Substantiven oft Verneinung."
       - type: true-false
         id: praefix-form
         text: Ein Präfix behält immer seine Form, egal welcher Laut folgt.
         answer: false
         hint: Denk an die Assimilation.
-        explanation: "Vor manchen Lauten passt sich ein Präfix an: ad wird zu ac-, af-, ap-, in wird zu im-."
+        explanation: "Vor manchen Lauten passt sich ein Präfix an: ad wird zu ac-, af-, ap-, in zu im-, ex zu ef-."
   - type: section
     id: weiter
     title: Was du jetzt kannst
