@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const W = 640;
-const H = 560;
+const H = 620;
 const ROOT_Y = 436;
 
 // Wortart: Farbe und Form, nie nur Farbe.
@@ -25,8 +25,8 @@ const LEAVES = [
   { id: "captivitas", word: "captīv-itās", cls: "noun", x: 322, y: 178, from: [205, 262] },
   { id: "captio", word: "capt-iō", cls: "noun", x: 304, y: 236, from: [205, 272] },
   { id: "ducere", word: "dūcere", cls: "verb", x: 520, y: 150, from: [520, 268] },
-  { id: "educere", word: "ē-dūcere", cls: "verb", x: 456, y: 92, from: [516, 272] },
-  { id: "adducere", word: "ad-dūcere", cls: "verb", x: 570, y: 92, from: [524, 272] },
+  { id: "educere", word: "ē-dūcere", cls: "verb", x: 436, y: 40, from: [516, 272] },
+  { id: "adducere", word: "ad-dūcere", cls: "verb", x: 572, y: 96, from: [524, 272] },
   { id: "dux", word: "dux", cls: "noun", x: 452, y: 250, from: [512, 300] },
   { id: "ductor", word: "duct-or", cls: "noun", x: 578, y: 250, from: [528, 300] },
 ];
@@ -110,6 +110,11 @@ function tree(page) {
     });
     parts.push(`</g>`);
   }
+  const dim = page.show.some((id) => !hi.has(id));
+  if (dim)
+    parts.push(
+      `<g font-size="22"><rect x="14" y="${page.classes ? 554 : 464}" width="32" height="20" rx="4" fill="#e3efd9" stroke="#4c7a3c" opacity="0.35"/><text x="54" y="${page.classes ? 571 : 481}">blass: schon gewachsen · kräftig: neu</text></g>`,
+    );
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${page.viewBox ?? `0 0 ${W} ${H}`}" font-family="system-ui, sans-serif" font-size="24" fill="#1f1f1f" role="img">\n<title>${esc(page.title)}</title>\n${parts.join("\n")}\n</svg>\n`;
 }
 

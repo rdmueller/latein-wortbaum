@@ -1,0 +1,195 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wortbildung mit Präfixen
+description: "Zusammengesetzte Verben in Präfix und Grundwort zerlegen und so ihre Bedeutung erschließen."
+competencies: [wortbildung-praefixe]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wohin geht man?
+    blocks:
+      - type: text
+        text: |
+          Viele lateinische Verben sind zusammengesetzt: Vor ein Grundwort tritt eine Vorsilbe, und das Wort bekommt
+          eine neue Richtung. An deinem Wortbaum wachsen so neue Zweige. Am Ende dieser Seite zerlegst du solche
+          Verben, verstehst ihre Bedeutung und baust selbst welche.
+      - type: single-choice
+        id: praefix-adire
+        text: "īre heißt gehen. abīre heißt weggehen. Was heißt dann adīre?"
+        options:
+          - text: zurückgehen
+            correct: false
+            info: "Zurück drückt eine andere Vorsilbe aus: re- (vor einem Vokal red-)."
+          - text: herangehen, auf etwas zugehen
+            correct: true
+            info: "ad heißt auch als eigenes Wort zu, an, heran. Als Vorsilbe gibt es dem Verb dieselbe Richtung."
+          - text: hinausgehen
+            correct: false
+            info: "Hinaus drückt die Vorsilbe ex- aus."
+        explanation: "ad- gibt die Richtung heran, auf etwas zu. adīre heißt herangehen, auch: sich an jemanden wenden."
+  - type: section
+    id: zweige
+    title: Acht Präfixe und ihre Richtung
+    blocks:
+      - type: definition
+        term: Präfix
+        explanation: Eine Vorsilbe, die vor ein Grundwort tritt und seine Bedeutung verändert, oft seine Richtung.
+      - type: definition
+        term: Grundwort
+        explanation: Das Wort, an das ein Präfix tritt, zum Beispiel dūcere in addūcere.
+      - type: table
+        caption: Die acht häufigsten Präfixe, mit Verben von dūcere (führen)
+        header: [Präfix und Richtung, Beispiel]
+        rows:
+          - ["**ab-**, ā-: weg, ab", "*abdūcere* wegführen"]
+          - ["**ad-**: heran, hinzu", "*addūcere* heranführen"]
+          - ["**con-**, com-: zusammen", "*condūcere* zusammenführen"]
+          - ["**dē-**: von … herab, weg", "*dēdūcere* hinabführen, wegführen"]
+          - ["**ex-**, ē-: heraus", "*ēdūcere* herausführen"]
+          - ["**in-**, im-: hinein, auf, gegen", "*īnferre* hineintragen"]
+          - ["**prō-**: vor, vorwärts", "*prōdūcere* vorführen"]
+          - ["**re-**, red-: zurück, wieder", "*redūcere* zurückführen"]
+      - type: text
+        text: |
+          Manche Präfixe passen ihren Klang an den folgenden Laut an (Assimilation): Aus *ad* + *capere* wird
+          *accipere*. Im Grundwort wird ein kurzer Vokal dabei oft zu i (Vokalschwächung). Vor einem Vokal bekommen
+          *re-* und *prō-* ein d: *red-*, *prōd-*.
+      - type: note
+        title: Zweimal in-
+        blocks:
+          - type: text
+            text: |
+              Bei **Verben** zeigt *in-* eine Richtung: hinein, auf, gegen (*īnferre* hineintragen). Bei **Adjektiven
+              und Substantiven** ist *in-* oft eine Verneinung wie das deutsche un-: *incautus* unvorsichtig.
+      - type: figure
+        image: images/baum-praefixe.svg
+        alt: |
+          Der Wortbaum. Am großen Baum wachsen links drei neue Zweige mit den Blättern ac-cipere, re-cipere und
+          in-cipere, kräftig gezeichnet. Am kleinen Baum wachsen die Zweige ē-dūcere und ad-dūcere. Die übrigen
+          Blätter sind blass. Eine Legende erklärt Farben, Formen und blass und kräftig.
+        caption: |
+          Jedes Präfix ist ein neuer Zweig an derselben Wurzel. Der Bindestrich trennt das Präfix vom Grundwort. In
+          *ac-cipere* und *in-cipere* steckt *capere*, nur angepasst.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: example
+        title: Die wörtliche Bedeutung ist ein Startpunkt
+        blocks:
+          - type: text
+            text: |
+              *adesse* heißt wörtlich dabei sein. Wer bei jemandem ist, hilft ihm oft: Deshalb kann *adesse* auch
+              helfen heißen. *incipere* heißt wörtlich hineinnehmen, aber gemeint ist anfangen: Man nimmt eine Sache in
+              Angriff. Zerlege zuerst, dann prüfe, was im Satz passt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: praefix-bedeutung
+        text: Was heißen diese Verben? Ordne zu.
+        pairs:
+          - left: "exīre (īre: gehen)"
+            right: hinausgehen
+          - left: "redīre (īre: gehen)"
+            right: zurückgehen
+          - left: "convocāre (vocāre: rufen)"
+            right: zusammenrufen
+          - left: "dēpōnere (pōnere: setzen, legen)"
+            right: ablegen
+        distractors: [hineinrufen]
+        explanation: "ex- heraus, red- zurück, con- zusammen, dē- herab und weg. Das Grundwort gibt die Handlung, das Präfix die Richtung."
+      - type: language-task
+        id: praefix-zerlegen
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        task: "Zerlege das Verb in Präfix und Grundwort, mit Bindestrich: so wie die Teile ohne Lautveränderung lauten. Längenzeichen musst du nicht tippen."
+        items:
+          - cue: "impōnere (hineinlegen)"
+            target: in-pōnere
+            mistakes:
+              - answer: im-ponere
+                message: "im- ist die angepasste Form. Welches Präfix heißt hinein?"
+          - cue: "afferre (herbeibringen)"
+            target: ad-ferre
+            mistakes:
+              - answer: af-ferre
+                message: "af- ist die angepasste Form. Welches Präfix heißt heran?"
+          - cue: "efficere (bewirken)"
+            target: ex-facere
+            mistakes:
+              - answer: ef-ficere
+                message: "Beide Teile haben sich verändert. Wie heißt das Präfix für heraus, und welches Verb heißt machen?"
+              - answer: ex-ficere
+                message: "Das Präfix stimmt. Im Grundwort ist ein Vokal geschwächt: Wie heißt das Verb für machen?"
+          - cue: "prōcēdere (vorrücken)"
+            target: prō-cēdere
+            mistakes:
+              - answer: pro-ceder
+                message: "Das Grundwort ist ein Infinitiv. Er endet auf -ere."
+          - cue: "dēpōnere (ablegen)"
+            target: dē-pōnere
+        explanation: "in-pōnere, ad-ferre, ex-facere, prō-cēdere, dē-pōnere."
+      - type: language-task
+        id: praefix-bauen
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        task: "Bilde das lateinische Verb aus Präfix und Grundwort. Schreibe es zusammen, ohne Bindestrich. Längenzeichen musst du nicht tippen."
+        items:
+          - cue: "hinausgehen (Grundwort īre)"
+            target: exīre
+            mistakes:
+              - answer: abire
+                message: "ab- heißt weg. Gesucht ist die Richtung heraus."
+          - cue: "zurückgehen (Grundwort īre)"
+            target: redīre
+            mistakes:
+              - answer: reire
+                message: "Vor einem Vokal bekommt dieses Präfix ein d."
+          - cue: "herausrufen (Grundwort vocāre)"
+            target: ēvocāre
+            mistakes:
+              - answer: exvocare
+                message: "Vor manchen Konsonanten wie v ist dieses Präfix kürzer. Schau in die Tabelle."
+              - answer: invocare
+                message: "in- heißt hinein. Gesucht ist die Richtung heraus."
+          - cue: "zurückweichen (Grundwort cēdere)"
+            target: recēdere
+            mistakes:
+              - answer: procedere
+                message: "prō- heißt vorwärts. Gesucht ist die Richtung zurück."
+              - answer: redcedere
+                message: "Das d kommt nur vor einem Vokal dazu. Hier folgt ein Konsonant."
+        explanation: "exīre, redīre, ēvocāre, recēdere."
+      - type: multiple-choice
+        id: praefix-in-verneinung
+        text: In welchen Wörtern ist in- eine Verneinung wie das deutsche un-?
+        options:
+          - text: "inīre (Verb)"
+            correct: false
+            info: "inīre ist ein Verb: hineingehen. Bei Verben zeigt in- eine Richtung."
+          - text: "īnfēlīx (Adjektiv)"
+            correct: true
+            info: "īnfēlīx ist ein Adjektiv: un-glücklich. fēlīx heißt glücklich."
+          - text: "īnferre (Verb)"
+            correct: false
+            info: "īnferre ist ein Verb: hineintragen. Bei Verben zeigt in- eine Richtung."
+          - text: "iniūria (Substantiv)"
+            correct: true
+            info: "iniūria ist ein Substantiv: Un-recht. Darin steckt iūs, das Recht."
+        explanation: "Die Wortart entscheidet: bei Verben Richtung, bei Adjektiven und Substantiven oft Verneinung."
+      - type: true-false
+        id: praefix-form
+        text: Ein Präfix behält immer seine Form, egal welcher Laut folgt.
+        answer: false
+        hint: Denk an die Assimilation.
+        explanation: "Vor manchen Lauten passt sich ein Präfix an: ad wird zu ac-, af-, ap-, in wird zu im-."
+  - type: section
+    id: weiter
+    title: Was du jetzt kannst
+    blocks:
+      - type: text
+        text: |
+          An deinem Baum wachsen neue Zweige: Du zerlegst Verben in Präfix und Grundwort, auch wenn sich ihr Klang
+          angepasst hat, und baust selbst neue. Auf der nächsten Seite siehst du, dass ein Wort mehrere Bedeutungen
+          haben kann, und lernst, die passende zu wählen.

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" font-family="system-ui, sans-serif" font-size="24" fill="#1f1f1f" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" font-family="system-ui, sans-serif" font-size="24" fill="#1f1f1f" role="img">
 <title>Der ganze Wortbaum</title>
-<rect width="640" height="560" fill="#fbfaf4"/>
+<rect width="640" height="620" fill="#fbfaf4"/>
 <path d="M0 378 H640" stroke="#b7a98a" stroke-width="2"/>
 <g opacity="1"><path d="M200 378 q-40 22 -86 30 M200 378 q40 22 86 30 M200 378 v34" stroke="#7a5230" stroke-width="7" fill="none"/><text x="200" y="436" text-anchor="middle" font-weight="bold">cap- · cēp- · capt-</text></g>
 <rect x="186" y="222" width="28" height="156" fill="#7a5230" rx="4"/>
@@ -14,8 +14,8 @@
 <path d="M205 262 Q263.5 218 322 200" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
 <path d="M205 272 Q254.5 276 304 258" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
 <path d="M520 268 Q520 190 520 172" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
-<path d="M516 272 Q486 132 456 114" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
-<path d="M524 272 Q547 132 570 114" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
+<path d="M516 272 Q476 80 436 62" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
+<path d="M524 272 Q548 136 572 118" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
 <path d="M512 300 Q482 290 452 272" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
 <path d="M528 300 Q553 290 578 272" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
 <g opacity="1"><ellipse cx="200" cy="62" rx="50" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="2.5"/><text x="200" y="68" text-anchor="middle" font-style="italic" font-weight="bold">capere</text></g>
@@ -26,8 +26,8 @@
 <g opacity="1"><rect x="239.5" y="156" width="165" height="44" rx="2" fill="#f6d2c5" stroke="#8c3a1e" stroke-width="2.5"/><text x="322" y="184" text-anchor="middle" font-style="italic" font-weight="bold">captīv-itās</text></g>
 <g opacity="1"><rect x="247.5" y="214" width="113" height="44" rx="2" fill="#f6d2c5" stroke="#8c3a1e" stroke-width="2.5"/><text x="304" y="242" text-anchor="middle" font-style="italic" font-weight="bold">capt-iō</text></g>
 <g opacity="1"><ellipse cx="520" cy="150" rx="50" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="2.5"/><text x="520" y="156" text-anchor="middle" font-style="italic" font-weight="bold">dūcere</text></g>
-<g opacity="1"><ellipse cx="456" cy="92" rx="63" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="2.5"/><text x="456" y="98" text-anchor="middle" font-style="italic" font-weight="bold">ē-dūcere</text></g>
-<g opacity="1"><ellipse cx="570" cy="92" rx="69.5" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="2.5"/><text x="570" y="98" text-anchor="middle" font-style="italic" font-weight="bold">ad-dūcere</text></g>
+<g opacity="1"><ellipse cx="436" cy="40" rx="63" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="2.5"/><text x="436" y="46" text-anchor="middle" font-style="italic" font-weight="bold">ē-dūcere</text></g>
+<g opacity="1"><ellipse cx="572" cy="96" rx="69.5" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="2.5"/><text x="572" y="102" text-anchor="middle" font-style="italic" font-weight="bold">ad-dūcere</text></g>
 <g opacity="1"><rect x="421.5" y="228" width="61" height="44" rx="2" fill="#f6d2c5" stroke="#8c3a1e" stroke-width="2.5"/><text x="452" y="256" text-anchor="middle" font-style="italic" font-weight="bold">dux</text></g>
 <g opacity="1"><rect x="521.5" y="228" width="113" height="44" rx="2" fill="#f6d2c5" stroke="#8c3a1e" stroke-width="2.5"/><text x="578" y="256" text-anchor="middle" font-style="italic" font-weight="bold">duct-or</text></g>
 <g font-size="22">

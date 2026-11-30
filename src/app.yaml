@@ -8,7 +8,7 @@ intro: |
   Feldern zu ordnen und veränderte Wurzeln wiederzufinden.
   Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
 languages: [de]
-chapters: [lesen-lernen-ordnen]
+chapters: [lesen-lernen-ordnen, vorsilben-und-bedeutung]
 sources:
   - title: Lateinische Aussprache (Wikipedia)
     url: https://de.wikipedia.org/wiki/Lateinische_Aussprache

@@ -38,6 +38,7 @@ Lernende zerlegen zusammengesetzte Verben in Präfix und Grundwort, erschließen
 - Mehrdeutige Wörter: *petere*, *colere*, *gerere* als Übungswörter, *capere* als Einstieg am Baum (guess).
 - Branch heißt `increment/7-8` statt `increment/02-praefixe-kontext` (Creator).
 - Lateinische Sätze nur mit eindeutigem Subjekt: kein Satz, in dem zwei Wörter Nominativ und Akkusativ sein können (Creator: *Mīlitēs hostēs petunt* → *Mīles hostem petit*).
+- Kein `scope`: keine `open-task`, kein Material des Creators (wie erste Version).
 - Entry: `grades: [6, 7, 8, 9]`, summary um Kapitel 2 ergänzt (Creator).
 
 ## Notes
@@ -135,16 +136,16 @@ Muster des Content-Guides, keine neue Komponente. Seitenaufbau wie Kapitel 1: `e
 ### Tasks
 
 - [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Slice wortbildung-praefixe: Seite vorsilben-und-bedeutung/praefixe (Musterseite), Kapitel 2 in app.yaml, Baum mit Präfix-Zweigen; schreibe ich selbst, kein Sub-Agent (gemeinsame Dateien)
+- [x] Slice wortbildung-praefixe: Seite vorsilben-und-bedeutung/praefixe (Musterseite), Kapitel 2 in app.yaml, Baum mit Präfix-Zweigen; schreibe ich selbst, kein Sub-Agent (gemeinsame Dateien)
 - [ ] Slice bedeutung-im-kontext: Seite vorsilben-und-bedeutung/bedeutung-im-kontext mit Kapitel-Rückblick; schreibe ich selbst nach der Musterseite, kein Sub-Agent (zwei Seiten, eine Kette)
 <!-- tasks: slices (2 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
