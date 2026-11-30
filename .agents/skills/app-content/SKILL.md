@@ -130,3 +130,7 @@ getippt. Jede falsche Option hat ein `info` mit Grund, jede `language-task` 1–
 ## Rules learned from mistakes
 
 - Übungsfelder (Frage, Option, info, explanation, Paare, cue) zeigen kein Markdown: lateinische Wörter dort ohne Sternchen schreiben (Fehler: *Cicerō* erschien mit Sternchen).
+- Übungswörter sind nie die Beispielwörter der Erklärung, und sie stehen ungetrennt da (Fehler: die Zuordnung nahm genau die vier getrennten Wörter des Regelkastens, Lernende ordneten nur zurück).
+- Rechte Seiten von `matching` höchstens etwa 35 Zeichen: Die Auswahllisten schneiden sie bei 360 px ab.
+- Schreibaufgaben zur Betonung mit `form: { case: ok, punctuation: ok }`: Die Seite schreibt betonte Silben groß, Lernende tun es dann auch.
+- Eine Einstiegsfrage, deren falsche Option später als „auch richtig“ gilt, sagt das im `info` gleich mit (Fehler: „Zizero“ war falsch und galt im nächsten Kasten als richtig).
