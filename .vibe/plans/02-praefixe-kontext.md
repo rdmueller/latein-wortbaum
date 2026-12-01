@@ -181,9 +181,10 @@ Muster des Content-Guides, keine neue Komponente. Seitenaufbau wie Kapitel 1: `e
 - [x] (skipped: main nur per PR; der Plan geht über increment/retro-7-8 mit eigenem PR) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
 - [x] (skipped: den Listing-PR an lernapps/apps stellt der Creator über seinen Fork) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Listing-PR lernapps/apps#1065 aktualisiert, Listing-Prüfung bestanden; Merge entscheidet lernapps.net.
+- [x] (skipped: main nur per PR; der Plan geht über increment/retro-7-8 mit PR #3) If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
