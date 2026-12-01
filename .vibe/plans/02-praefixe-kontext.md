@@ -202,7 +202,7 @@ commit; Checkpoints Recherche + Plan (gemeinsam, auf Wunsch des Creators), Muste
 - Präfix-Auswahl: acht Präfixe ohne *sub, per, inter, ob, trāns* (vom Creator bestätigt).
 - Übungswörter *petere, colere, gerere*, *capere* als Bildbeispiel.
 - Branch `increment/7-8` statt `increment/02-praefixe-kontext` (Vorgabe des Creators); Plan-Task „git switch -c increment/<NN>-<short name>“ passt nicht wörtlich.
-- Die SVG-Bilder von Kapitel 1 bekamen mit (unten 50 px Rand, Legende blass/kräftig), weil die neue gemeinsame Regel alle Bilder betrifft; Texte von Kapitel 1 unverändert.
+- Die SVG-Bilder von Kapitel 1 wurden ebenfalls angepasst (unten 50 px Rand, Legende blass/kräftig), weil die neue gemeinsame Regel alle Bilder betrifft; Texte von Kapitel 1 unverändert.
 - Tooling: `lernapps update` ersetzte `.claude/skills/*` durch Symlinks (großer Diff, sonst gleich).
 - Tooling: Lange Bedeutungslisten in `vocabulary` brechen bei 360 px mit breiten Abständen um; Zuordnung und Reihenfolge melden Fehler nur als „x von y“.
 - Der Plan-Commit läuft nicht direkt auf main, sondern über den Branch `increment/retro-7-8` mit eigenem PR (Vorgabe des Creators).
