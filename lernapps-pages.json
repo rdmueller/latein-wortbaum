@@ -36,6 +36,20 @@
       "competencies": [
         "lautgesetze"
       ]
+    },
+    {
+      "path": "vorsilben-und-bedeutung/praefixe/",
+      "title": "Wortbildung mit Präfixen",
+      "competencies": [
+        "wortbildung-praefixe"
+      ]
+    },
+    {
+      "path": "vorsilben-und-bedeutung/bedeutung-im-kontext/",
+      "title": "Wortbedeutung im Kontext",
+      "competencies": [
+        "bedeutung-im-kontext"
+      ]
     }
   ]
 }

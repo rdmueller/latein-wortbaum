@@ -47,6 +47,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Wortfamilien und Sachfelder“ · Aufgaben A7, A8
 - „Lautgesetze“ · Aufgaben A9, A10
 
+### Kapitel „Vorsilben und Bedeutung“
+
+- Selbsteinschätzung des Kapitels
+- „Wortbildung mit Präfixen“ · Aufgaben A11, A12, A13
+- „Wortbedeutung im Kontext“ · Aufgaben A14, A15
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe betonung-taberna der Seite „Aussprache und Betonung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
@@ -59,3 +65,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A8: Aufgabe ordnen-familie-vocare der Seite „Wortfamilien und Sachfelder“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe laut-benennen der Seite „Lautgesetze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A10: Aufgabe laut-grundwort der Seite „Lautgesetze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe praefix-bedeutung der Seite „Wortbildung mit Präfixen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A12: Aufgabe praefix-zerlegen der Seite „Wortbildung mit Präfixen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A13: Aufgabe praefix-bauen der Seite „Wortbildung mit Präfixen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A14: Aufgabe kontext-petere der Seite „Wortbedeutung im Kontext“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe kontext-schreiben der Seite „Wortbedeutung im Kontext“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
