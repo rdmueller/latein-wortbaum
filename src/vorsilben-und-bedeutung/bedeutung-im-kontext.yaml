@@ -1,0 +1,251 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wortbedeutung im Kontext
+description: "Bei einem Wort mit mehreren Bedeutungen die passende Bedeutung aus dem Zusammenhang wählen."
+competencies: [bedeutung-im-kontext]
+blocks:
+  - type: section
+    id: einstieg
+    title: Welche Bedeutung passt?
+    blocks:
+      - type: text
+        text: |
+          Auf der letzten Seite hast du gesehen: Bei *adesse* und *incipere* zeigt erst der Satz, was gemeint ist. Das
+          gilt für viele Wörter. In der Vokabelangabe stehen oft mehrere Bedeutungen. Am Ende dieser
+          Seite wählst du sicher die, die in den Satz passt.
+      - type: single-choice
+        id: kontext-bellum
+        text: "gerere heißt tragen, führen, ausführen. Wie übersetzt du Rōmānī bellum gerunt (bellum: Krieg)?"
+        options:
+          - text: Die Römer tragen Krieg.
+            correct: false
+            info: "tragen ist die erste Bedeutung von gerere, ergibt hier aber keinen sinnvollen deutschen Satz."
+          - text: Die Römer führen Krieg.
+            correct: true
+            info: "Im Deutschen führt man Krieg. Diese Bedeutung von gerere passt zum Wort bellum."
+          - text: Die Römer führen Krieg aus.
+            correct: false
+            info: "ausführen ist eine Bedeutung von gerere, aber eine Aufgabe führt man aus, keinen Krieg."
+        explanation: "bellum gerere heißt Krieg führen. Das Wort bellum zeigt, welche Bedeutung von gerere passt."
+  - type: section
+    id: faecher
+    title: Ein Blatt, mehrere Bedeutungen
+    blocks:
+      - type: figure
+        image: images/baum-bedeutung-im-kontext.svg
+        alt: |
+          Der Wortbaum. Das Blatt capere ist kräftig hervorgehoben, darüber stehen seine Bedeutungen: fassen, nehmen,
+          fangen, erobern. Alle anderen Blätter sind blass.
+        caption: |
+          Kräftig ist hier das Blatt, um das es geht: *capere* trägt mehrere Bedeutungen, fassen, nehmen, fangen,
+          erobern. Welche gilt, entscheidet der Satz. Die blassen Blätter kennst du schon, unter den Bäumen stehen die
+          Formen ihrer Wurzeln.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: vocabulary
+        caption: Drei Verben mit mehreren Bedeutungen
+        languages: { source: de, target: la }
+        entries:
+          - target: petere
+            forms: [petō, petīvī, petītum]
+            source: "aufsuchen; erstreben; bitten um; angreifen"
+          - target: colere
+            forms: [colō, coluī, cultum]
+            source: "bebauen; pflegen; verehren"
+          - target: gerere
+            forms: [gerō, gessī, gestum]
+            source: "tragen; führen; ausführen"
+      - type: vocabulary
+        caption: Wörter für die Sätze
+        languages: { source: de, target: la }
+        entries:
+          - target: mīles
+            forms: [mīlitis]
+            gender: m
+            source: Soldat
+          - target: hostis
+            forms: [hostis]
+            gender: m
+            source: Feind
+          - target: gladius
+            forms: [gladiī]
+            gender: m
+            source: Schwert
+            note: "gladiō: mit dem Schwert"
+          - target: amīcus
+            forms: [amīcī]
+            gender: m
+            source: Freund
+          - target: amīcitia
+            forms: [amīcitiae]
+            gender: f
+            source: Freundschaft
+          - target: servus
+            forms: [servī]
+            gender: m
+            source: Sklave, Diener
+          - target: dominus
+            forms: [dominī]
+            gender: m
+            source: Herr
+          - target: agricola
+            forms: [agricolae]
+            gender: m
+            source: Bauer
+          - target: ager
+            forms: [agrī]
+            gender: m
+            source: Acker, Feld
+          - target: deus
+            forms: [deī]
+            gender: m
+            source: Gott
+          - target: cōnsul
+            forms: [cōnsulis]
+            gender: m
+            source: Konsul
+          - target: arma
+            forms: [armōrum]
+            gender: n
+            source: Waffen
+            note: "nur Mehrzahl"
+          - target: auxilium
+            forms: [auxiliī]
+            gender: n
+            source: Hilfe
+          - target: glōria
+            forms: [glōriae]
+            gender: f
+            source: Ruhm
+          - target: pāx
+            forms: [pācis]
+            gender: f
+            source: Frieden
+          - target: rēs
+            forms: [reī]
+            gender: f
+            source: Sache
+          - target: puella
+            forms: [puellae]
+            gender: f
+            source: Mädchen
+          - target: Rōmānus
+            forms: [Rōmānī]
+            gender: m
+            source: Römer
+          - target: bene
+            source: gut (wie etwas geschieht)
+          - target: ā, ab
+            source: von
+      - type: definition
+        term: Signalwort
+        explanation: Ein Wort im Satz, das zeigt, welche Bedeutung eines anderen Wortes passt, zum Beispiel das Objekt eines Verbs.
+      - type: example
+        title: So findest du die passende Bedeutung
+        blocks:
+          - type: text
+            text: |
+              1. Rufe alle Bedeutungen aus der Vokabelangabe ab.
+              2. Suche das Signalwort: Wen oder was betrifft das Verb? Wohin geht es?
+              3. Wähle die Bedeutung, die einen sinnvollen deutschen Satz ergibt.
+
+              *Mīles urbem capit* (urbs: Stadt): Eine Stadt fängt man nicht, man erobert sie. *Puella librum capit*
+              (liber: Buch): Ein Buch erobert man nicht, man nimmt es.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: kontext-petere
+        text: Welche Bedeutung hat petere in diesen Sätzen? Ordne zu.
+        pairs:
+          - left: "Mīles hostem gladiō petit."
+            right: angreifen
+          - left: "Amīcus Rōmam petit."
+            right: aufsuchen
+          - left: "Servus ā dominō auxilium petit."
+            right: bitten um
+          - left: "Rōmānī glōriam petunt."
+            right: erstreben
+        explanation: "Mit dem Schwert greift man an, Rom sucht man auf, vom Herrn erbittet man Hilfe, Ruhm erstrebt man."
+      - type: language-task
+        id: kontext-colere-gerere
+        languages: { source: la, target: de }
+        mode: choice
+        task: Wähle das Verb, das in die Übersetzung passt.
+        items:
+          - source: Agricola agrum colit.
+            target: "Der Bauer [bebaut] das Feld."
+            distractors: [[verehrt, pflegt]]
+            mistakes:
+              - answer: verehrt
+                message: "Verehren kann man Götter, aber kein Feld. Was macht ein Bauer mit dem Feld?"
+          - source: Amīcus amīcitiam colit.
+            target: "Der Freund [pflegt] die Freundschaft."
+            distractors: [[bebaut, verehrt]]
+            mistakes:
+              - answer: bebaut
+                message: "Bebauen kann man nur ein Stück Land. Was tut man mit einer Freundschaft?"
+          - source: Mīles arma gerit.
+            target: "Der Soldat [trägt] Waffen."
+            distractors: [[bebaut, verehrt]]
+            mistakes:
+              - answer: verehrt
+                message: "verehren gehört zu einem anderen Verb dieser Seite. Schau in die Bedeutungen von gerere."
+              - answer: bebaut
+                message: "Bebauen kann man nur Land. Was tut ein Soldat mit Waffen?"
+        explanation: "Das Feld bebaut man, die Freundschaft pflegt man, Waffen trägt man."
+      - type: language-task
+        id: kontext-schreiben
+        languages: { source: la, target: de }
+        mode: write
+        form: { case: ok, punctuation: ok }
+        task: Schreibe die Bedeutung des Verbs, die in diesen Satz passt, in der Grundform.
+        items:
+          - source: Agricolae deōs colunt.
+            target: "(verehren|anbeten)"
+            mistakes:
+              - answer: bebauen
+                message: "Hier stehen keine Felder, sondern Götter. Was tut man mit Göttern?"
+              - answer: pflegen
+                message: "Bei Göttern passt eine andere Bedeutung von colere besser."
+          - source: Hostēs ā Rōmānīs pācem petunt.
+            target: "(bitten|bitten um|erbitten|verlangen|fordern)"
+            mistakes:
+              - answer: angreifen
+                message: "Den Frieden kann man nicht angreifen. Achte auf ā Rōmānīs."
+              - answer: erstreben
+                message: "Achte auf ā Rōmānīs: Was tut man bei jemandem, um etwas zu bekommen?"
+              - answer: aufsuchen
+                message: "Frieden ist kein Ort, den man aufsucht. Achte auf ā Rōmānīs."
+          - source: Cōnsul rem bene gerit.
+            target: "(ausführen|führen|durchführen|erledigen)"
+            mistakes:
+              - answer: tragen
+                message: "Eine Sache trägt man hier nicht mit den Händen. Was tut ein Konsul mit einer Aufgabe?"
+              - answer: führt aus
+                message: "Schreibe die Grundform, den Infinitiv."
+        explanation: "Die Bauern verehren die Götter. Die Feinde bitten die Römer um Frieden. Der Konsul führt die Sache gut aus."
+      - type: true-false
+        id: kontext-erste-bedeutung
+        text: Bei einem Wort mit mehreren Bedeutungen nimmst du beim Übersetzen die erste Bedeutung aus der Vokabelangabe.
+        answer: false
+        hint: Nicht die Reihenfolge in der Vokabelangabe entscheidet, sondern das Signalwort im Satz.
+        explanation: Die erste Bedeutung ist nur ein Anfang. Welche passt, entscheidet der Satz.
+  - type: section
+    id: weiter
+    title: Dein Baum am Ende von „Vorsilben und Bedeutung“
+    blocks:
+      - type: figure
+        image: images/baum-kapitel-2.svg
+        alt: |
+          Der Wortbaum am Ende dieses Teils. Am großen Baum der Familie capere wachsen capere, ac-cipere, re-cipere,
+          in-cipere, captīvus und captīvitās. Am kleinen Baum der Familie dūcere wachsen dūcere, ē-dūcere,
+          ad-dūcere, dux und ductor. Die Blätter sind nach Wortart gefärbt und geformt, unten eine Legende.
+        caption: So weit ist dein Wortbaum gewachsen. Unter den Bäumen stehen alle Formen der Wurzeln, auch *cip-* und *cept-* aus den Verben mit Präfix.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Du kannst jetzt Verben in Präfix und Grundwort zerlegen und neue bilden, und du wählst bei Wörtern mit
+          mehreren Bedeutungen die, die in den Satz passt. Später wachsen an deinem Baum Nachsilben, mit denen aus
+          einem Wort neue Wörter werden.

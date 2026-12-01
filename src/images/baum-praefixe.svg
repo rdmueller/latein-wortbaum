@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" font-family="system-ui, sans-serif" font-size="24" fill="#1f1f1f" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" font-family="system-ui, sans-serif" font-size="24" fill="#1f1f1f" role="img">
 <title>Der Wortbaum: Zweige mit Präfixen</title>
-<rect width="640" height="560" fill="#fbfaf4"/>
+<rect width="640" height="620" fill="#fbfaf4"/>
 <path d="M0 378 H640" stroke="#b7a98a" stroke-width="2"/>
 <g opacity="0.6"><path d="M200 378 q-40 22 -86 30 M200 378 q40 22 86 30 M200 378 v34" stroke="#7a5230" stroke-width="7" fill="none"/><text x="200" y="436" text-anchor="middle">cap- · cēp- · capt-</text></g>
 <rect x="186" y="222" width="28" height="156" fill="#7a5230" rx="4"/>
@@ -13,8 +13,8 @@
 <path d="M205 250 Q260.5 158 316 140" stroke="#7a5230" stroke-width="5" fill="none" opacity="0.35"/>
 <path d="M205 262 Q263.5 218 322 200" stroke="#7a5230" stroke-width="5" fill="none" opacity="0.35"/>
 <path d="M520 268 Q520 190 520 172" stroke="#7a5230" stroke-width="5" fill="none" opacity="0.35"/>
-<path d="M516 272 Q486 132 456 114" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
-<path d="M524 272 Q547 132 570 114" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
+<path d="M516 272 Q476 80 436 62" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
+<path d="M524 272 Q548 136 572 118" stroke="#7a5230" stroke-width="5" fill="none" opacity="1"/>
 <path d="M512 300 Q482 290 452 272" stroke="#7a5230" stroke-width="5" fill="none" opacity="0.35"/>
 <path d="M528 300 Q553 290 578 272" stroke="#7a5230" stroke-width="5" fill="none" opacity="0.35"/>
 <g opacity="0.35"><ellipse cx="200" cy="62" rx="50" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="1.5"/><text x="200" y="68" text-anchor="middle" font-style="italic">capere</text></g>
@@ -24,14 +24,16 @@
 <g opacity="0.35"><rect x="253" y="96" width="126" height="44" rx="14" fill="#f4e4ad" stroke="#7a5f0c" stroke-width="1.5"/><text x="316" y="124" text-anchor="middle" font-style="italic">captīvus</text></g>
 <g opacity="0.35"><rect x="246" y="156" width="152" height="44" rx="2" fill="#f6d2c5" stroke="#8c3a1e" stroke-width="1.5"/><text x="322" y="184" text-anchor="middle" font-style="italic">captīvitās</text></g>
 <g opacity="0.35"><ellipse cx="520" cy="150" rx="50" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="1.5"/><text x="520" y="156" text-anchor="middle" font-style="italic">dūcere</text></g>
-<g opacity="1"><ellipse cx="456" cy="92" rx="63" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="2.5"/><text x="456" y="98" text-anchor="middle" font-style="italic" font-weight="bold">ē-dūcere</text></g>
-<g opacity="1"><ellipse cx="570" cy="92" rx="69.5" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="2.5"/><text x="570" y="98" text-anchor="middle" font-style="italic" font-weight="bold">ad-dūcere</text></g>
+<g opacity="1"><ellipse cx="436" cy="40" rx="63" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="2.5"/><text x="436" y="46" text-anchor="middle" font-style="italic" font-weight="bold">ē-dūcere</text></g>
+<g opacity="1"><ellipse cx="572" cy="96" rx="69.5" ry="22" fill="#d6edca" stroke="#2e6b2e" stroke-width="2.5"/><text x="572" y="102" text-anchor="middle" font-style="italic" font-weight="bold">ad-dūcere</text></g>
 <g opacity="0.35"><rect x="421.5" y="228" width="61" height="44" rx="2" fill="#f6d2c5" stroke="#8c3a1e" stroke-width="1.5"/><text x="452" y="256" text-anchor="middle" font-style="italic">dux</text></g>
 <g opacity="0.35"><rect x="528" y="228" width="100" height="44" rx="2" fill="#f6d2c5" stroke="#8c3a1e" stroke-width="1.5"/><text x="578" y="256" text-anchor="middle" font-style="italic">ductor</text></g>
 <text x="80" y="78" text-anchor="middle" fill="#3b3b3b" font-weight="bold">Präfixe</text>
+<text x="585" y="24" text-anchor="middle" fill="#3b3b3b" font-weight="bold">Präfixe</text>
 <g font-size="22">
 <ellipse cx="30" cy="474" rx="16" ry="10" fill="#d6edca" stroke="#2e6b2e" stroke-width="1.5"/><text x="54" y="481">Verb: rund</text>
 <rect x="14" y="494" width="32" height="20" rx="1" fill="#f6d2c5" stroke="#8c3a1e" stroke-width="1.5"/><text x="54" y="511">Substantiv: eckig</text>
 <rect x="14" y="524" width="32" height="20" rx="8" fill="#f4e4ad" stroke="#7a5f0c" stroke-width="1.5"/><text x="54" y="541">Adjektiv: abgerundet</text>
 </g>
+<g font-size="22"><rect x="14" y="554" width="32" height="20" rx="4" fill="#e3efd9" stroke="#4c7a3c" opacity="0.35"/><text x="54" y="571">blass: schon da · kräftig: neu</text></g>
 </svg>
