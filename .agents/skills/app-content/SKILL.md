@@ -91,7 +91,9 @@ Formenlehre. Die App zeigt sie als feste Teile der Lernangabe und erklärt keine
   Präfix, Suffix.
 - Schreibweise: „Paenultima“ (nicht „Pänultima“), „Substantiv“ (nicht „Nomen“, außer in Zitaten der Karte).
 - Lateinische Wörter kursiv (nur in Textblöcken, Tabellen, Bildunterschriften; in Übungen ohne Sternchen), immer mit Makrons (ā ē ī ō ū). Bedeutungen in „…“.
-- Aussprache: restituiert (c/ch = k, ae = „ai“, oe = „oi“, v = deutsches w, qu = kw, s stimmlos). Einmal auf
+- Aussprache: restituiert (c/ch = k, ae = „ai“, oe = „oi“, v = deutsches w, qu = kw, s stimmlos). v bleibt bei der
+  Schulregel „wie deutsches w“ (Entscheidung für alle Latein-Apps); nur `aussprache` sagt im Kasten „Zwei
+  Aussprachen sind richtig“ einmal, dass die Römer v vermutlich wie englisches w in *water* sprachen. Einmal auf
   `aussprache`: Viele Schulen nutzen die traditionelle Schulaussprache (c vor e, i, ae, oe wie „z“, ae wie „ä“);
   beides ist richtig, Betonung und Längen sind gleich.
 - Präfix *in-*: bei Verben räumlich („hinein, an, auf, gegen“: *īnferre*, *incipere*), bei Adjektiven und
