@@ -59,7 +59,10 @@ Die meisten Buchstaben sprichst du wie im Deutschen. Diese sind anders:
 
 Viele Schulen nutzen die Schulaussprache: c vor e, i, ae und oe wie „z“, ae wie „ä“, oe wie „ö“, ti vor
 einem Vokal wie „zi“. Beides ist richtig.
-Betonung und Längen sind in beiden gleich, und darauf kommt es auf dieser Seite an.
+Betonung und Längen sind in beiden gleich.
+
+Die Römer sprachen v vermutlich wie das englische w in *water*. In der Schule sprichst du es meist wie das
+deutsche w.
 
 Laute im klassischen Latein:
 - Schreibung | so sprichst du | Beispiel
