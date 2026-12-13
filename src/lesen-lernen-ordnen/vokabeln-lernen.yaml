@@ -24,7 +24,7 @@ blocks:
             info: "Ein Beispielsatz kann helfen, gehört aber nicht zu den Angaben, die du lernen musst."
           - text: Die Betonung des Wortes
             correct: false
-            info: "dux hat nur eine Silbe. Die Betonung ergibt sich fast immer aus der Paenultima-Regel."
+            info: "dux hat nur eine Silbe. Die Betonung ergibt sich fast immer aus der Regel der vorletzten Silbe."
         explanation: "Zu dux gehören der Genitiv ducis und das Geschlecht m. (männlich). Beides kannst du nicht raten."
   - type: section
     id: lernangaben

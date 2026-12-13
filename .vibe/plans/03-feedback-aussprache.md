@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -35,6 +35,7 @@ Korrektur nach dem ersten Feedback (#5): Die Ausspracheseite sagt klar, wie Lern
 - Aufbau Aussprache: (a) Tabelle „So sprichst du in diesen Apps“ (2 Spalten, Beispiel in Spalte 2), v wie deutsches w; (b) eigener Kasten „Eine andere Schulaussprache“ mit den Unterschieden; (c) Satz „Welche Aussprache deine Klasse nutzt, sagt dir deine Lehrkraft. Betonung und Längen sind in beiden gleich.“; (d) Randbemerkung zum englischen w außerhalb der Tabelle (Creator).
 - „die vorletzte Silbe (Paenultima)“: zuerst Deutsch, Fachwort zusätzlich, überall in der App (Creator).
 - Viersilbiges Beispiel für Fall 3: *fa-MI-li-a* (Wiktionary: familia, kurzes i in -li-) statt *agricola*, weil *agricola* eine Muta-cum-liquida-Grenze hat (guess).
+- Kein `scope` (wie bisher).
 - Branch `fix/feedback-aussprache`, PR mit „Closes #5“ (Creator).
 
 ## Notes
@@ -91,8 +92,9 @@ Korrektur nach dem ersten Feedback (#5): Die Ausspracheseite sagt klar, wie Lern
 - [x] (skipped: keine neue Komponente) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Ja zum Plan, auch zu familia statt agricola. Regeln 97–99 anwenden; übrige Seiten auf 97 prüfen, Kleines in denselben PR.
 
 ### Content method
 
@@ -113,15 +115,15 @@ Muster des Content-Guides, nichts Neues. Auf `aussprache`:
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Slice Feedback #5: aussprache.yaml neu gegliedert (Tabelle So sprichst du in diesen Apps, Kasten andere Schulaussprache, Randbemerkung v), vorletzte Silbe (Paenultima) überall, familia in Fall 3, Bildunterschrift capere; dazu vokabeln-lernen.yaml und lautgesetze.yaml; schreibe ich selbst
 <!-- tasks: slices (1 added): one per competency, as written in Plan -->
