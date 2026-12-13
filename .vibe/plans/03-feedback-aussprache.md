@@ -160,9 +160,10 @@ Muster des Content-Guides, nichts Neues. Auf `aussprache`:
 - [x] (skipped: main nur per PR; der Plan geht über fix/retro-feedback-aussprache mit eigenem PR) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
 - [x] (skipped: Eintrag unverändert) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Katalog-Eintrag im Fork steht auf commit 5dd1f92, Listing-Prüfung bestanden; der offene PR in lernapps/apps übernimmt das automatisch. „list“ abhaken.
+- [x] (skipped: main nur per PR; der Plan geht über fix/retro-feedback-aussprache mit PR #7) If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
