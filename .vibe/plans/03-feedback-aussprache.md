@@ -151,18 +151,19 @@ Muster des Content-Guides, nichts Neues. Auf `aussprache`:
 - [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
       Creator: Ja, darf online gehen. Ich gebe den PR an den Menschen zum Mergen.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Eintrag unverändert: keine neuen Klassenstufen und keine neue Zusammenfassung) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: main nur per PR; der Plan geht über fix/retro-feedback-aussprache mit eigenem PR) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: Eintrag unverändert) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Katalog-Eintrag im Fork steht auf commit 5dd1f92, Listing-Prüfung bestanden; der offene PR in lernapps/apps übernimmt das automatisch. „list“ abhaken.
+- [x] (skipped: main nur per PR; der Plan geht über fix/retro-feedback-aussprache mit PR #7) If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
@@ -170,12 +171,15 @@ Muster des Content-Guides, nichts Neues. Auf `aussprache`:
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Checkpoints Plan (Recherche gemeinsam gezeigt) und Veröffentlichen bestanden; veröffentlicht unter https://rdmueller.github.io/latein-wortbaum/ (main 5dd1f92, Squash-Merge durch den Menschen); Issue #5 geschlossen.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+2 Nachrichten nach der Bestätigung: (1) Regeln 97–99, übrige Seiten auf Regel 97 prüfen, (2) Freigabe zum Veröffentlichen, Runtime-Grenzen als Tooling-Funde notieren.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- *familia* statt *agricola* als Wort mit vier Silben (vom Creator bestätigt).
+- Regel 97 auf anderen Seiten: Angleichung (Assimilation), Wechsel von s zu r (Rhotazismus), Vorsilbe (Präfix); Schulwörter wie Substantiv, Adjektiv, Wortfeld blieben.
+- Um unter 350 Wörtern Lesetext zu bleiben, wurden Einstieg, Definitionen und Schluss der Seite gekürzt.
+- Funde an Tooling: (a) Zuordnung und Reihenfolge melden Fehler nur als „x von y richtig“, ohne Grund pro Eintrag; (b) die Reihenfolge-Aufgabe trennt bei 360 px Wörter mitten im Wort („Nachsehe-n“); (c) die Auswahllisten der Zuordnung schneiden lange Optionen bei 360 px ab; (d) die Startreihenfolge einer Reihenfolge-Aufgabe kann fast schon richtig sein.
