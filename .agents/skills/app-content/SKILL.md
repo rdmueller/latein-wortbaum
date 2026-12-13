@@ -89,13 +89,15 @@ Formenlehre. Die App zeigt sie als feste Teile der Lernangabe und erklärt keine
 - Fachwörter mit `definition` beim ersten Auftreten: Silbe, Paenultima, Länge (Naturlänge, Positionslänge), Diphthong,
   Lernangabe, Stammformen, Wortart, Wortfamilie, Wortfeld, Sachfeld, Assimilation, Vokalschwächung, Rhotazismus,
   Präfix, Suffix.
+- Fachbegriffe zuerst deutsch, der Fachbegriff in Klammern: „die vorletzte Silbe (Paenultima)“, „Regel der vorletzten
+  Silbe (Paenultima-Regel)“, „Angleichung (Assimilation)“, „Wechsel von s zu r (Rhotazismus)“, „Vorsilbe (Präfix)“.
 - Schreibweise: „Paenultima“ (nicht „Pänultima“), „Substantiv“ (nicht „Nomen“, außer in Zitaten der Karte).
 - Lateinische Wörter kursiv (nur in Textblöcken, Tabellen, Bildunterschriften; in Übungen ohne Sternchen), immer mit Makrons (ā ē ī ō ū). Bedeutungen in „…“.
-- Aussprache: restituiert (c/ch = k, ae = „ai“, oe = „oi“, v = deutsches w, qu = kw, s stimmlos). v bleibt bei der
-  Schulregel „wie deutsches w“ (Entscheidung für alle Latein-Apps); nur `aussprache` sagt im Kasten „Zwei
-  Aussprachen sind richtig“ einmal, dass die Römer v vermutlich wie englisches w in *water* sprachen. Einmal auf
-  `aussprache`: Viele Schulen nutzen die traditionelle Schulaussprache (c vor e, i, ae, oe wie „z“, ae wie „ä“);
-  beides ist richtig, Betonung und Längen sind gleich.
+- Aussprache: Die App lehrt c/ch = k, ae = „ai“, oe = „oi“, v = deutsches w (Schulregel, Entscheidung für alle
+  Latein-Apps), qu = kw, s scharf – als Tabelle „So sprichst du in diesen Apps“ (2 Spalten, Beispiel in Spalte 2).
+  Getrennt davon der Kasten „Eine andere Schulaussprache“ (c vor e, i, ae, oe wie „z“, ae wie „ä“, oe wie „ö“, ti vor
+  Vokal wie „zi“) mit „Welche Aussprache deine Klasse nutzt, sagt dir deine Lehrkraft. Betonung und Längen sind in
+  beiden gleich.“ Eigener Randkasten „Wie sprachen die Römer?“: v vermutlich wie englisches w in *water*.
 - Präfix *in-*: bei Verben räumlich („hinein, an, auf, gegen“: *īnferre*, *incipere*), bei Adjektiven und
   Substantiven oft Verneinung („un-“: *īnfēlīx*, *iniūria*). Nie pauschal „hinein“.
 
@@ -179,3 +181,6 @@ getippt. Jede falsche Option hat ein `info` mit Grund, jede `language-task` 1–
 - Ablenker einer Auswahl sind auch im Deutschen falsch; ein Ablenker, der einen sinnvollen deutschen Satz ergibt, ist eine zweite richtige Antwort (Fehler: „Der Soldat pflegt Waffen“).
 - Jedes lateinische Wort einer Übung steht mit Bedeutung auf derselben Seite, Formen außer Nominativ und Akkusativ mit Übersetzung (*gladiō*: mit dem Schwert).
 - Die Legende passt zur Seite: Wo kräftig nicht „neu“ heißt, sagt sie, was kräftig bedeutet (`dimNote` in `scripts/wortbaum.mjs`).
+- Fachbegriff zuerst deutsch, Fachbegriff in Klammern (Feedback #5: „Was ist denn die Paenultima?“ – die Definition stand davor, wurde aber übersehen).
+- Ein Beispiel darf eine Regel nicht vereinfacht aussehen lassen: Fall 3 der Betonungsregel braucht ein Wort mit vier Silben (*fa-MI-li-a*), sonst wirkt „drittletzte“ wie „erste“ (Feedback #5 zu *capere*).
+- Zwei gültige Konventionen optisch getrennt, die der App zuerst als klare Antwort (Feedback #5: Tabelle mischte Schulregel und antike Aussprache).
