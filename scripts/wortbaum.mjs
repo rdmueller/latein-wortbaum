@@ -129,7 +129,7 @@ const PAGES = {
     sound: true,
     trunkTop: 300,
     move: { capere: { y: 262, from: [200, 300] } },
-    viewBox: "40 220 420 230",
+    viewBox: "40 220 420 280",
     labels: [{ x: 345, y: 270, text: "KA-pe-re", bold: true }],
   },
   "vokabeln-lernen": {

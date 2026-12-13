@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -125,14 +125,15 @@ Muster des Content-Guides, nichts Neues. Auf `aussprache`:
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Slice Feedback #5: aussprache.yaml neu gegliedert (Tabelle So sprichst du in diesen Apps, Kasten andere Schulaussprache, Randbemerkung v), vorletzte Silbe (Paenultima) überall, familia in Fall 3, Bildunterschrift capere; dazu vokabeln-lernen.yaml und lautgesetze.yaml; schreibe ich selbst
+- [x] Slice Feedback #5: aussprache.yaml neu gegliedert (Tabelle So sprichst du in diesen Apps, Kasten andere Schulaussprache, Randbemerkung v), vorletzte Silbe (Paenultima) überall, familia in Fall 3, Bildunterschrift capere; dazu vokabeln-lernen.yaml und lautgesetze.yaml; schreibe ich selbst
 <!-- tasks: slices (1 added): one per competency, as written in Plan -->
-- [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
+- [x] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Creator: Checkpoints: Plan kurz an mich, dann Veröffentlichen – die Seite folgt dem bestehenden Muster und wird im Veröffentlichen-Checkpoint gezeigt.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
