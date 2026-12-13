@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Wortbildung mit Präfixen“
 
-Zusammengesetzte Verben in Präfix und Grundwort zerlegen und so ihre Bedeutung erschließen.
+Zusammengesetzte Verben in Vorsilbe (Präfix) und Grundwort zerlegen und so ihre Bedeutung erschließen.
 
 ### Wohin geht man?
 
@@ -49,14 +49,14 @@ Verben, verstehst ihre Bedeutung und baust selbst welche.
 
 - Aufgabe `praefix-adire` (unten)
 
-### Acht Präfixe und ihre Richtung
+### Acht Vorsilben (Präfixe) und ihre Richtung
 
-- **Präfix**: Eine Vorsilbe, die vor ein Grundwort tritt und seine Bedeutung verändert, oft seine Richtung.
+- **Vorsilbe (Präfix)**: Eine Vorsilbe, die vor ein Grundwort tritt und seine Bedeutung verändert, oft seine Richtung.
 
 - **Grundwort**: Das Wort, an das ein Präfix tritt, zum Beispiel dūcere in addūcere.
 
-Acht häufige Präfixe, mit Verben von dūcere (führen):
-- Präfix und Richtung | Beispiel
+Acht häufige Vorsilben (Präfixe), mit Verben von dūcere (führen):
+- Vorsilbe (Präfix) und Richtung | Beispiel
 - **ab-**, vor m und v ā-: weg, ab | *abdūcere* wegführen
 - **ad-**: heran, hinzu | *addūcere* heranführen
 - **con-**, vor b, m, p com-: zusammen | *condūcere* zusammenführen

@@ -39,65 +39,69 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Aussprache und Betonung“
 
-Lateinische Wörter richtig aussprechen und nach der Paenultima-Regel betonen.
+Lateinische Wörter richtig aussprechen und nach der Regel der vorletzten Silbe (Paenultima-Regel) betonen.
 
 ### Wie klingt Latein?
 
-Auf dieser Seite pflanzt du deinen Wortbaum. Seine Wurzel ist der Klang: Wer ein Wort richtig liest und
-betont, kann es sich besser merken. Am Ende kannst du fast jedes lateinische Wort richtig aussprechen
-und betonen, wenn die langen Vokale markiert sind.
+Auf dieser Seite pflanzt du deinen Wortbaum. Seine Wurzel: der Klang. Am Ende kannst du lateinische Wörter mit Längenzeichen richtig
+aussprechen und betonen.
 
 - Aufgabe `aussprache-cicero` (unten)
 
 ### So klingen die Buchstaben
 
-Die meisten Buchstaben sprichst du wie im Deutschen. Diese sind anders:
+- **Länge**: Ein Strich über dem Vokal zeigt, dass er lang ist: *ā, ē, ī, ō, ū*. In diesen Apps ist er ohne Strich kurz. Einen langen Vokal sprichst du gedehnt wie das a in „Bahn“, einen kurzen knapp wie das a in „Bank“.
 
-- **Länge**: Ein Vokal ist lang oder kurz. Ein Strich über dem Vokal zeigt, dass er lang ist: *ā, ē, ī, ō, ū*. Ohne Strich ist er kurz. Einen langen Vokal sprichst du gedehnt wie das a in „Bahn“, einen kurzen knapp wie das a in „Bank“.
+So sprichst du in dieser App: beim c wie die Römer, beim v nach der Schulregel. Diese Buchstaben klingen anders als im Deutschen:
 
-**Merke: Zwei Aussprachen sind richtig**
+So sprichst du in dieser App:
+- Schreibung | so sprichst du
+- c und ch | wie k: *Caesar*, *schola* (s-kola)
+- ae | wie ai in Mai: *caelum* (Himmel)
+- oe | wie oi in Ahoi: *poena* (Strafe)
+- au | wie au in Baum: *aurum* (Gold)
+- v | wie das deutsche w in Wasser: *vōx* (Stimme)
+- qu | wie kw: *aqua* (Wasser)
+- ti | immer wie ti: *ratiō* (Vernunft)
+- s | scharf wie in Haus, nie summend: *rosa* (Rose)
 
-Viele Schulen nutzen die Schulaussprache: c vor e, i, ae und oe wie „z“, ae wie „ä“, oe wie „ö“, ti vor
-einem Vokal wie „zi“. Beides ist richtig.
-Betonung und Längen sind in beiden gleich.
+**Merke: Eine andere Schulaussprache**
 
-Die Römer sprachen v vermutlich wie das englische w in *water*. In der Schule sprichst du es meist wie das
-deutsche w.
+Manche Klassen sprechen anders: c vor e, i, ae und oe wie
+„z“ (*Cicerō* wie „Zizero“), ae wie „ä“, oe wie „ö“, ti vor einem Vokal meist wie „zi“. Welche Aussprache deine
+Klasse nutzt, sagt dir deine Lehrkraft. Betonung und Längen sind in beiden gleich.
 
-Laute im klassischen Latein:
-- Schreibung | so sprichst du | Beispiel
-- c und ch | wie k | *Caesar*, *schola* (s-kola)
-- ae | wie ai in Mai | *caelum* (Himmel)
-- oe | wie oi, ähnlich wie eu in heute | *poena* (Strafe)
-- au | wie au in Baum | *aurum* (Gold)
-- v | wie w in Wasser | *vōx* (Stimme)
-- qu | wie kw | *aqua* (Wasser)
-- s | scharf wie in Haus, nie wie in Sonne | *rosa* (Rose)
+**Merke: Wie sprachen die Römer?**
+
+Die Römer sprachen v vermutlich wie das englische w in *water*.
 
 - **Doppellaut**: Zwei Vokale, die zusammen eine Silbe bilden, zum Beispiel ae, oe und au.
 
 ### Erst Silben trennen, dann betonen
 
-Jeder Vokal und jeder Doppellaut bildet eine Silbe. Steht ein Konsonant zwischen zwei Vokalen,
+Die betonte Silbe schreiben wir groß: *a-MĪ-cus*. Jeder Vokal und jeder Doppellaut bildet eine Silbe; qu zählt
+als ein Laut. Steht ein Konsonant zwischen zwei Vokalen,
 gehört er zur nächsten Silbe: *a-mī-cus*. Stehen zwei Konsonanten dazwischen, trennst du zwischen ihnen:
 *pu-el-la*, *ma-gis-ter*.
 
-- **Paenultima**: Die vorletzte Silbe eines Wortes. Sie entscheidet, wo ein lateinisches Wort betont wird.
+Bild: Ein junger Baum mit einem Blatt. Auf dem Blatt steht capere, daneben KA-pe-re. Unten die Wurzel mit der Beschriftung cap-, cēp-, capt-. Neben der Wurzel zeigen Schallwellen, dass sie klingt. Bildunterschrift: Das erste Blatt: *capere* („fassen, nehmen“). Die Schallwellen zeigen den Klang. Die vorletzte Silbe *pe* ist kurz, also betonst du die drittletzte. *capere* hat drei Silben, darum ist die drittletzte hier zugleich die erste: KA-pe-re. Unten stehen Formen der Wurzel, die dir in verwandten Wörtern wieder begegnen.
 
-**Beispiel: Die Paenultima-Regel in drei Fällen**
+- **Paenultima**: Die vorletzte Silbe eines Wortes.
+
+**Beispiel: Die Regel der vorletzten Silbe (Paenultima-Regel) in drei Fällen**
 
 1. **Zwei Silben:** Betont ist immer die erste, egal ob lang oder kurz. *RŌ-ma*, *DE-us* (Gott).
-2. **Die Paenultima ist lang:** Dann ist sie betont. Lang ist sie, wenn sie einen langen Vokal
+2. **Die vorletzte Silbe (Paenultima) ist lang:** Dann ist sie betont. Lang ist sie, wenn sie einen langen Vokal
    (*a-MĪ-cus*), einen Doppellaut (*in-CAU-tus*, „unvorsichtig“) hat oder wenn nach ihrem Vokal zwei
    Konsonanten folgen (*pu-EL-la*).
-3. **Die Paenultima ist kurz:** Dann ist die drittletzte Silbe betont. *DO-mi-nus*.
-
-Bild: Ein junger Baum mit einem Blatt. Auf dem Blatt steht capere, daneben KA-pe-re. Unten die Wurzel mit der Beschriftung cap-, cēp-, capt-. Neben der Wurzel zeigen Schallwellen, dass sie klingt. Bildunterschrift: Das erste Blatt: *capere* („fassen, nehmen“). Die Schallwellen zeigen: Die Wurzel deines Baums ist der Klang. Die vorletzte Silbe *pe* hat keinen Strich und ist kurz, also betonst du die drittletzte: KA-pe-re. In der Wurzel steckt der Kern *cap-*, der in verwandten Formen als *cēp-* (*cēpī*) oder *capt-* (*captum*) wiederkehrt. Ihn triffst du später wieder.
+3. **Die vorletzte Silbe ist kurz:** Dann ist die drittletzte Silbe betont: *DO-mi-nus*, *fa-MI-li-a*
+   (Familie). Bei drei Silben ist die drittletzte zugleich die erste, bei längeren Wörtern nicht.
 
 **Merke: Eine Ausnahme am Rand**
 
-Folgt auf einen Vokal b, p, d, t, g oder c und danach l oder r, zählt das oft nicht als zwei Konsonanten.
-Die Fachleute nennen das Muta cum liquida. Wo es die Betonung ändern würde, kommt es in den Übungen nicht vor.
+Folgt auf einen Vokal b, p, d, t, g oder c und danach l oder r, zählt das oft nicht als zwei Konsonanten
+(Muta cum liquida). ch, ph und th zählen als ein Konsonant, x als zwei. Die Übungen
+brauchen das nicht.
 
 ### Übung
 
@@ -109,13 +113,12 @@ Die Fachleute nennen das Muta cum liquida. Wo es die Betonung ändern würde, ko
 
 - Aufgabe `betonung-silbe-schreiben` (unten)
 
-- Aufgabe `aussprache-cena` (unten)
+- Aufgabe `aussprache-praeda` (unten)
 
 ### Was du jetzt kannst
 
-Dein Wortbaum hat eine klingende Wurzel: Du kannst lateinische Wörter aussprechen, in Silben trennen und mit
-der Paenultima-Regel betonen. Als Nächstes wachsen die ersten Blätter: Du lernst Vokabeln mit allen Angaben,
-die dazugehören.
+Dein Wortbaum hat eine klingende Wurzel: Du kannst lateinische Wörter aussprechen, in Silben trennen und betonen.
+Als Nächstes wachsen die ersten Blätter: Vokabeln mit allen Angaben.
 
 ### Aufgabe aussprache-cicero
 
@@ -123,7 +126,7 @@ die dazugehören.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Kikero – Im klassischen Latein klingt c immer wie k, auch vor e und i.
-  - ✗ Zizero – So klingt der Name in der Schulaussprache. Sie ist auch richtig, aber die Römer selbst sagten k.
+  - ✗ Zizero – So klingt der Name in einer anderen Schulaussprache, die du weiter unten findest. Sie ist auch üblich, aber die Römer selbst sagten k.
   - ✗ Tschitschero – So klingt c vor e und i im Italienischen, das erst später aus dem Latein entstand.
 - Lösung: Kikero
 - Erklärung: Die Römer schrieben c für den Laut k. Deshalb klingt Cicerō bei ihnen wie „Kikero“.
@@ -143,23 +146,23 @@ die dazugehören.
 
 ### Aufgabe betonung-zuordnen
 
-- Aufgabe: Welcher Fall der Paenultima-Regel gilt? Ordne jedem Wort den Grund für seine Betonung zu.
+- Aufgabe: Welcher Fall der Regel der vorletzten Silbe gilt? Ordne jedem Wort den Grund für seine Betonung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: amīca (Freundin) – langer Vokal in der Paenultima; ancilla (Magd) – zwei Konsonanten nach der Paenultima; deus (Gott) – nur zwei Silben; fīlius (Sohn) – kurze Paenultima
-- Erklärung: a-MĪ-ca, an-CIL-la, DE-us, FĪ-li-us. Bei zwei Silben ist immer die erste betont.
+- Lösung: nātūra (Natur) – vorletzte: langer Vokal; ancilla (Magd) – zwei Konsonanten folgen; mare (Meer) – nur zwei Silben; fīlius (Sohn) – vorletzte Silbe kurz
+- Erklärung: nā-TŪ-ra, an-CIL-la, MA-re, FĪ-li-us. Bei zwei Silben ist immer die erste betont.
 - Link: [../?via=tutor#betonung-zuordnen](../?via=tutor#betonung-zuordnen)
 
 ### Aufgabe betonung-schritte
 
 - Aufgabe: In welcher Reihenfolge gehst du vor, wenn du ein neues Wort betonen willst?
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Das Wort in Silben trennen., 2. Die vorletzte Silbe suchen., 3. Nachsehen, ob sie einen langen Vokal oder Doppellaut hat oder ob zwei Konsonanten folgen., 4. Die vorletzte Silbe betonen, wenn sie lang ist, sonst die drittletzte.
+- Lösung: 1. Das Wort in Silben trennen., 2. Die vorletzte Silbe suchen., 3. Nachsehen, ob die vorletzte Silbe lang ist., 4. Die vorletzte Silbe betonen, wenn sie lang ist, sonst die drittletzte.
 - Erklärung: Erst die Silben, dann die vorletzte, dann ihre Länge.
 - Link: [../?via=tutor#betonung-schritte](../?via=tutor#betonung-schritte)
 
 ### Aufgabe betonung-silbe-schreiben
 
-- Aufgabe: Schreibe nur die Silbe, die betont ist. Längenzeichen musst du nicht tippen.
+- Aufgabe: Trenne wie oben in Silben und schreibe nur die betonte Silbe. Längenzeichen musst du nicht tippen.
 - Antwortformat: die ganze Antwort auf Latein schreiben
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung egal, Akzente egal, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
 - Einträge (Vorgabe → Lösung):
@@ -171,6 +174,7 @@ die dazugehören.
      - mi: Das i der vorletzten Silbe ist kurz, und nur ein Konsonant folgt.
      - na: Die letzte Silbe ist fast nie betont. Prüfe die vorletzte.
 3. Rōmānus (römisch) → mā
+     - rō: Schau auf den Vokal der vorletzten Silbe.
      - ro: Schau auf den Vokal der vorletzten Silbe.
 4. legere (lesen) → le
      - ge: Das e der vorletzten Silbe ist kurz, und nur ein Konsonant folgt.
@@ -180,10 +184,11 @@ die dazugehören.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#betonung-silbe-schreiben](../?via=tutor#betonung-silbe-schreiben)
 
-### Aufgabe aussprache-cena
+### Aufgabe aussprache-praeda
 
-- Aufgabe: Die Römer sprachen das c in cēna (Mahlzeit) wie ein k.
+- Aufgabe: In praeda (Beute) sprichst du das ae in dieser App wie das ai in Mai.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
-- Erklärung: Im klassischen Latein klingt c immer wie k, auch vor e: „kehna“, mit langem e.
-- Link: [../?via=tutor#aussprache-cena](../?via=tutor#aussprache-cena)
+- Erklärung: In dieser App klingt ae wie ai: „prai-da“.
+- Tipp der App: Schau in die Tabelle, wie ae in dieser App klingt.
+- Link: [../?via=tutor#aussprache-praeda](../?via=tutor#aussprache-praeda)

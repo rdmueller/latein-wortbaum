@@ -1,6 +1,7 @@
 {
   "format": 1,
   "strand": "latein/wortschatz",
+  "recapSkip": true,
   "pages": [
     {
       "path": "lesen-lernen-ordnen/aussprache/",

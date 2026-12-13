@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Lautgesetze“
 
-Assimilation, Vokalschwächung und Rhotazismus erkennen: der Klang der Wurzel.
+Angleichung (Assimilation), Vokalschwächung und den Wechsel von s zu r (Rhotazismus) erkennen: der Klang der Wurzel.
 
 ### Warum klingt die Wurzel anders?
 
@@ -51,17 +51,17 @@ Wurzel trotzdem.
 
 ### Drei Lautgesetze
 
-- **Assimilation**: Ein Konsonant gleicht sich dem folgenden Konsonanten an, ganz oder teilweise.
+- **Angleichung (Assimilation)**: Ein Konsonant gleicht sich dem folgenden Konsonanten an, ganz oder teilweise.
 
 - **Vokalschwächung**: Ein kurzer Vokal im Wortinneren wird nach einer Vorsilbe oft zu i.
 
-- **Rhotazismus**: In alter Zeit wurde ein s zwischen zwei Vokalen zu r. Deshalb wechseln manche Wörter zwischen s und r.
+- **Wechsel von s zu r (Rhotazismus)**: In alter Zeit wurde ein s zwischen zwei Vokalen zu r. Deshalb wechseln manche Wörter zwischen s und r.
 
 So verändert sich der Klang:
 - Gesetz und was passiert | Beispiel
-- **Assimilation**: d wird vor f zu f | *afferre* aus *ad* + *ferre*
-- **Vokalschwächung**: kurzes e wird zu i | *retinēre* aus *re* + *tenēre*
-- **Rhotazismus**: altes s zwischen Vokalen wurde r | *genus, generis* (Art); *flōs, flōris* (Blume)
+- **Angleichung (Assimilation)**: d wird vor f zu f | *afferre* aus *ad* + *ferre*
+- **Vokalschwächung**: kurzes a oder e wird zu i | *retinēre* aus *re* + *tenēre*
+- **Wechsel von s zu r (Rhotazismus)**: altes s zwischen Vokalen wurde r | *genus, generis* (Art); *flōs, flōris* (Blume)
 
 Beim Rhotazismus siehst du das r in der Lernangabe: Der Genitiv hat nach dem alten s noch einen Vokal. In
 der ersten Form der Lernangabe (*genus*, *flōs*) steht das s am Ende und bleibt. Jüngere Wörter wie *rosa* haben das s
@@ -96,14 +96,14 @@ an deinem Baum neue Zweige: Vorsilben und Nachsilben, die aus einem Wort viele m
   - ✗ af- ist eine eigene Vorsilbe mit einer anderen Bedeutung. – afferre heißt herbeibringen. Die Bedeutung heran kommt von ad, nur der Klang hat sich verändert.
   - ✗ Ein Schreibfehler, der sich durchgesetzt hat. – Die Römer haben so gesprochen. Die Schreibung zeigt meistens, wie das Wort klang.
 - Lösung: Das d hat sich dem f angeglichen, weil ff leichter zu sprechen ist als df.
-- Erklärung: Das d hat sich an das folgende f angepasst. So etwas heißt Assimilation.
+- Erklärung: Das d hat sich an das folgende f angepasst. So etwas heißt Angleichung (Assimilation).
 - Link: [../?via=tutor#laut-afferre](../?via=tutor#laut-afferre)
 
 ### Aufgabe laut-benennen
 
 - Aufgabe: Welches Lautgesetz wirkt hier? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: in + pōnere → impōnere (hineinlegen) – Assimilation; in + capere → incipere (anfangen) – Vokalschwächung; mōs, mōris (Sitte) – Rhotazismus
+- Lösung: in + pōnere → impōnere (hineinlegen) – Angleichung (Assimilation); in + capere → incipere (anfangen) – Vokalschwächung; mōs, mōris (Sitte) – Wechsel von s zu r (Rhotazismus)
 - Erklärung: impōnere: n gleicht sich dem p an und wird m. incipere: das a von capere wird zu i. mōris: das alte s zwischen Vokalen wurde r.
 - Link: [../?via=tutor#laut-benennen](../?via=tutor#laut-benennen)
 
@@ -140,5 +140,5 @@ an deinem Baum neue Zweige: Vorsilben und Nachsilben, die aus einem Wort viele m
 - Aufgabe: In afferre wirkt eine Vokalschwächung.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: In afferre (ad + ferre) ändert sich kein Vokal, nur das d wird zu f. Das ist Assimilation. Vokalschwächung betrifft Vokale.
+- Erklärung: In afferre (ad + ferre) ändert sich kein Vokal, nur das d wird zu f. Das ist Angleichung (Assimilation). Vokalschwächung betrifft Vokale.
 - Link: [../?via=tutor#laut-vokal](../?via=tutor#laut-vokal)

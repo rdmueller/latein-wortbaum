@@ -110,7 +110,7 @@ Du lernst, an der Lernangabe zu erkennen, zu welcher Wortart ein Wort gehört.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Eine andere Form und das Geschlecht – Aus dux allein kannst du nicht ablesen, wie das Wort in anderen Formen heißt. Deshalb gehören solche Angaben auf die Karte.
   - ✗ Ein deutscher Satz mit dem Wort Anführer – Ein Beispielsatz kann helfen, gehört aber nicht zu den Angaben, die du lernen musst.
-  - ✗ Die Betonung des Wortes – dux hat nur eine Silbe. Die Betonung ergibt sich fast immer aus der Paenultima-Regel.
+  - ✗ Die Betonung des Wortes – dux hat nur eine Silbe. Die Betonung ergibt sich fast immer aus der Regel der vorletzten Silbe.
 - Lösung: Eine andere Form und das Geschlecht
 - Erklärung: Zu dux gehören der Genitiv ducis und das Geschlecht m. (männlich). Beides kannst du nicht raten.
 - Link: [../?via=tutor#angabe-karte](../?via=tutor#angabe-karte)
