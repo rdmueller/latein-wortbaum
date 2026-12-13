@@ -31,20 +31,20 @@ blocks:
     title: Drei Lautgesetze
     blocks:
       - type: definition
-        term: Assimilation
+        term: Angleichung (Assimilation)
         explanation: Ein Konsonant gleicht sich dem folgenden Konsonanten an, ganz oder teilweise.
       - type: definition
         term: Vokalschwächung
         explanation: Ein kurzer Vokal im Wortinneren wird nach einer Vorsilbe oft zu i.
       - type: definition
-        term: Rhotazismus
+        term: Wechsel von s zu r (Rhotazismus)
         explanation: In alter Zeit wurde ein s zwischen zwei Vokalen zu r. Deshalb wechseln manche Wörter zwischen s und r.
       - type: table
         caption: So verändert sich der Klang
         header: [Gesetz und was passiert, Beispiel]
         rows:
           - ["**Angleichung (Assimilation)**: d wird vor f zu f", "*afferre* aus *ad* + *ferre*"]
-          - ["**Vokalschwächung**: kurzes e wird zu i", "*retinēre* aus *re* + *tenēre*"]
+          - ["**Vokalschwächung**: kurzes a oder e wird zu i", "*retinēre* aus *re* + *tenēre*"]
           - [
               "**Wechsel von s zu r (Rhotazismus)**: altes s zwischen Vokalen wurde r",
               "*genus, generis* (Art); *flōs, flōris* (Blume)",
@@ -77,7 +77,7 @@ blocks:
           - left: "in + capere → incipere (anfangen)"
             right: Vokalschwächung
           - left: "mōs, mōris (Sitte)"
-            right: s wird r (Rhotazismus)
+            right: Wechsel von s zu r (Rhotazismus)
         distractors: [Regel der vorletzten Silbe]
         explanation: "impōnere: n gleicht sich dem p an und wird m. incipere: das a von capere wird zu i. mōris: das alte s zwischen Vokalen wurde r."
       - type: language-task

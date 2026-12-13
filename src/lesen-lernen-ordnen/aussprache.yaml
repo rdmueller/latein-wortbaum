@@ -20,7 +20,7 @@ blocks:
             info: "Im klassischen Latein klingt c immer wie k, auch vor e und i."
           - text: Zizero
             correct: false
-            info: "So klingt der Name in einer anderen Schulaussprache, die du weiter unten findest. Sie ist auch richtig, aber die Römer selbst sagten k."
+            info: "So klingt der Name in einer anderen Schulaussprache, die du weiter unten findest. Sie ist auch üblich, aber die Römer selbst sagten k."
           - text: Tschitschero
             correct: false
             info: "So klingt c vor e und i im Italienischen, das erst später aus dem Latein entstand."
@@ -32,8 +32,8 @@ blocks:
       - type: definition
         term: Länge
         explanation: |
-          Ein Strich über dem Vokal zeigt, dass er lang ist: *ā, ē, ī, ō, ū*. Ohne Strich
-          ist er kurz. Einen langen Vokal sprichst du gedehnt wie das a in „Bahn“, einen kurzen knapp wie das a in
+          Ein Strich über dem Vokal zeigt, dass er lang ist: *ā, ē, ī, ō, ū*. In diesen Apps ist er
+          ohne Strich kurz. Einen langen Vokal sprichst du gedehnt wie das a in „Bahn“, einen kurzen knapp wie das a in
           „Bank“.
       - type: text
         text: "Die meisten Buchstaben klingen wie im Deutschen, diese sind anders:"
@@ -47,14 +47,14 @@ blocks:
           - [au, "wie au in Baum: *aurum* (Gold)"]
           - [v, "wie das deutsche w in Wasser: *vōx* (Stimme)"]
           - [qu, "wie kw: *aqua* (Wasser)"]
-          - [s, "scharf wie in Haus, nie wie in Sonne: *rosa* (Rose)"]
+          - [s, "scharf wie in Haus, nie summend: *rosa* (Rose)"]
       - type: note
         title: Eine andere Schulaussprache
         blocks:
           - type: text
             text: |
               Manche Klassen nutzen eine andere Schulaussprache. Sie unterscheidet sich hier: c vor e, i, ae und oe wie
-              „z“ (*Cicerō* wie „Zizero“), ae wie „ä“, oe wie „ö“, ti vor einem Vokal wie „zi“. Welche Aussprache deine
+              „z“ (*Cicerō* wie „Zizero“), ae wie „ä“, oe wie „ö“, ti vor einem Vokal meist wie „zi“. Welche Aussprache deine
               Klasse nutzt, sagt dir deine Lehrkraft. Betonung und Längen sind in beiden gleich.
       - type: note
         title: Wie sprachen die Römer?
@@ -70,7 +70,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jeder Vokal und jeder Doppellaut bildet eine Silbe. Steht ein Konsonant zwischen zwei Vokalen,
+          Jeder Vokal und jeder Doppellaut bildet eine Silbe; qu zählt als ein Laut. Steht ein Konsonant zwischen zwei Vokalen,
           gehört er zur nächsten Silbe: *a-mī-cus*. Stehen zwei Konsonanten dazwischen, trennst du zwischen ihnen:
           *pu-el-la*, *ma-gis-ter*.
       - type: figure
@@ -104,7 +104,8 @@ blocks:
           - type: text
             text: |
               Folgt auf einen Vokal b, p, d, t, g oder c und danach l oder r, zählt das oft nicht als zwei Konsonanten.
-              Die Fachleute nennen das Muta cum liquida. In den Übungen spielt es keine Rolle.
+              Die Fachleute nennen das Muta cum liquida. ch, ph und th zählen als ein Konsonant, x als zwei. In den
+              Übungen spielt das keine Rolle.
   - type: section
     id: uebung
     title: Übung
