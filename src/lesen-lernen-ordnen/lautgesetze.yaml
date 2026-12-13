@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Lautgesetze
-description: "Assimilation, Vokalschwächung und Rhotazismus erkennen: der Klang der Wurzel."
+description: "Angleichung (Assimilation), Vokalschwächung und den Wechsel von s zu r (Rhotazismus) erkennen: der Klang der Wurzel."
 competencies: [lautgesetze]
 blocks:
   - type: section
@@ -25,27 +25,30 @@ blocks:
           - text: Ein Schreibfehler, der sich durchgesetzt hat.
             correct: false
             info: "Die Römer haben so gesprochen. Die Schreibung zeigt meistens, wie das Wort klang."
-        explanation: "Das d hat sich an das folgende f angepasst. So etwas heißt Assimilation."
+        explanation: "Das d hat sich an das folgende f angepasst. So etwas heißt Angleichung (Assimilation)."
   - type: section
     id: gesetze
     title: Drei Lautgesetze
     blocks:
       - type: definition
-        term: Assimilation
+        term: Angleichung (Assimilation)
         explanation: Ein Konsonant gleicht sich dem folgenden Konsonanten an, ganz oder teilweise.
       - type: definition
         term: Vokalschwächung
         explanation: Ein kurzer Vokal im Wortinneren wird nach einer Vorsilbe oft zu i.
       - type: definition
-        term: Rhotazismus
+        term: Wechsel von s zu r (Rhotazismus)
         explanation: In alter Zeit wurde ein s zwischen zwei Vokalen zu r. Deshalb wechseln manche Wörter zwischen s und r.
       - type: table
         caption: So verändert sich der Klang
         header: [Gesetz und was passiert, Beispiel]
         rows:
-          - ["**Assimilation**: d wird vor f zu f", "*afferre* aus *ad* + *ferre*"]
-          - ["**Vokalschwächung**: kurzes e wird zu i", "*retinēre* aus *re* + *tenēre*"]
-          - ["**Rhotazismus**: altes s zwischen Vokalen wurde r", "*genus, generis* (Art); *flōs, flōris* (Blume)"]
+          - ["**Angleichung (Assimilation)**: d wird vor f zu f", "*afferre* aus *ad* + *ferre*"]
+          - ["**Vokalschwächung**: kurzes a oder e wird zu i", "*retinēre* aus *re* + *tenēre*"]
+          - [
+              "**Wechsel von s zu r (Rhotazismus)**: altes s zwischen Vokalen wurde r",
+              "*genus, generis* (Art); *flōs, flōris* (Blume)",
+            ]
       - type: text
         text: |
           Beim Rhotazismus siehst du das r in der Lernangabe: Der Genitiv hat nach dem alten s noch einen Vokal. In
@@ -70,12 +73,12 @@ blocks:
         text: Welches Lautgesetz wirkt hier? Ordne zu.
         pairs:
           - left: "in + pōnere → impōnere (hineinlegen)"
-            right: Assimilation
+            right: Angleichung (Assimilation)
           - left: "in + capere → incipere (anfangen)"
             right: Vokalschwächung
           - left: "mōs, mōris (Sitte)"
-            right: Rhotazismus
-        distractors: [Paenultima-Regel]
+            right: Wechsel von s zu r (Rhotazismus)
+        distractors: [Regel der vorletzten Silbe]
         explanation: "impōnere: n gleicht sich dem p an und wird m. incipere: das a von capere wird zu i. mōris: das alte s zwischen Vokalen wurde r."
       - type: language-task
         id: laut-grundwort
@@ -118,7 +121,7 @@ blocks:
         id: laut-vokal
         text: "In afferre wirkt eine Vokalschwächung."
         answer: false
-        explanation: "In afferre (ad + ferre) ändert sich kein Vokal, nur das d wird zu f. Das ist Assimilation. Vokalschwächung betrifft Vokale."
+        explanation: "In afferre (ad + ferre) ändert sich kein Vokal, nur das d wird zu f. Das ist Angleichung (Assimilation). Vokalschwächung betrifft Vokale."
   - type: section
     id: weiter
     title: Dein Baum am Ende von „Lesen, lernen, ordnen“

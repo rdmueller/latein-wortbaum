@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wortbildung mit Präfixen
-description: "Zusammengesetzte Verben in Präfix und Grundwort zerlegen und so ihre Bedeutung erschließen."
+description: "Zusammengesetzte Verben in Vorsilbe (Präfix) und Grundwort zerlegen und so ihre Bedeutung erschließen."
 competencies: [wortbildung-praefixe]
 blocks:
   - type: section
@@ -28,17 +28,17 @@ blocks:
         explanation: "ad- gibt die Richtung heran, auf etwas zu. adīre heißt herangehen, auch: sich an jemanden wenden."
   - type: section
     id: zweige
-    title: Acht Präfixe und ihre Richtung
+    title: Acht Vorsilben (Präfixe) und ihre Richtung
     blocks:
       - type: definition
-        term: Präfix
+        term: Vorsilbe (Präfix)
         explanation: Eine Vorsilbe, die vor ein Grundwort tritt und seine Bedeutung verändert, oft seine Richtung.
       - type: definition
         term: Grundwort
         explanation: Das Wort, an das ein Präfix tritt, zum Beispiel dūcere in addūcere.
       - type: table
-        caption: Acht häufige Präfixe, mit Verben von dūcere (führen)
-        header: [Präfix und Richtung, Beispiel]
+        caption: Acht häufige Vorsilben (Präfixe), mit Verben von dūcere (führen)
+        header: [Vorsilbe (Präfix) und Richtung, Beispiel]
         rows:
           - ["**ab-**, vor m und v ā-: weg, ab", "*abdūcere* wegführen"]
           - ["**ad-**: heran, hinzu", "*addūcere* heranführen"]
